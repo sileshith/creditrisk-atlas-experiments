@@ -39,6 +39,7 @@ ATLAS_METHOD_AUDIT = {
         "extraction.json", "feature_governance.csv", "status.csv", "notebook_artifact_review.csv",
         "pipeline_summary.json", "fit_scope.csv", "preservation.json", "acceptance.json", "leakage_tests.json")),
 }
+PART_C_PREREGISTRATION = {"docs/PHASE2_PLAN.md"}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
@@ -54,6 +55,8 @@ def main():
         expected |= PHASE2_PART_B
     if tracked & ATLAS_METHOD_AUDIT:
         expected |= ATLAS_METHOD_AUDIT
+    if tracked & PART_C_PREREGISTRATION:
+        expected |= PART_C_PREREGISTRATION
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
