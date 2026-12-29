@@ -1,0 +1,197 @@
+row_index,year,field,band,column,original_value,corrected_value
+1,2007,dti,"[0,10)",rejected_minus_accepted_pp,-9.91968485,-9.919684852
+3,2007,dti,"[20,30)",rejected_minus_accepted_pp,3.4704181,3.470418103
+7,2007,employment,1-4 years,rejected_minus_accepted_pp,-3.54031889,-3.540318883
+8,2007,employment,10+ years,rejected_minus_accepted_pp,5.450562882,5.450562885
+9,2007,employment,5-9 years,rejected_minus_accepted_pp,1.35698074,1.356980739
+10,2007,employment,<1 year,rejected_minus_accepted_pp,-3.26722475,-3.267224741
+11,2007,region,Midwest,rejected_minus_accepted_pp,6.23418743,6.234187425
+14,2007,region,South,rejected_minus_accepted_pp,6.77131974,6.771319738
+15,2007,region,West,rejected_minus_accepted_pp,3.43702421,3.437024208
+17,2007,zip_first_digit,1,rejected_minus_accepted_pp,-6.08872589,-6.088725881
+18,2007,zip_first_digit,2,rejected_minus_accepted_pp,-0.87107127,-0.8710712648
+19,2007,zip_first_digit,3,rejected_minus_accepted_pp,-1.61649092,-1.616490924
+22,2007,zip_first_digit,6,rejected_minus_accepted_pp,0.656840938,0.6568409375
+23,2007,zip_first_digit,7,rejected_minus_accepted_pp,7.827189421,7.827189423
+24,2007,zip_first_digit,8,rejected_minus_accepted_pp,-1.029833767,-1.029833766
+27,2008,dti,"[0,10)",rejected_minus_accepted_pp,1.58711357,1.587113575
+28,2008,dti,"[10,20)",rejected_minus_accepted_pp,-21.54152092,-21.54152093
+29,2008,dti,"[20,30)",rejected_minus_accepted_pp,-4.32836662,-4.328366621
+33,2008,employment,1-4 years,rejected_minus_accepted_pp,0.41127476,0.4112747614
+34,2008,employment,10+ years,rejected_minus_accepted_pp,-3.60231831,-3.602318313
+35,2008,employment,5-9 years,rejected_minus_accepted_pp,-2.97857257,-2.978572572
+36,2008,employment,<1 year,rejected_minus_accepted_pp,6.16961612,6.169616124
+37,2008,region,Midwest,rejected_minus_accepted_pp,4.12938846,4.129388462
+38,2008,region,Northeast,rejected_minus_accepted_pp,-1.63279098,-1.632790981
+40,2008,region,South,rejected_minus_accepted_pp,4.17863768,4.178637677
+41,2008,region,West,rejected_minus_accepted_pp,-6.67523515,-6.675235158
+43,2008,zip_first_digit,1,rejected_minus_accepted_pp,0.39133364,0.3913336348
+44,2008,zip_first_digit,2,rejected_minus_accepted_pp,0.562388095,0.5623880992
+45,2008,zip_first_digit,3,rejected_minus_accepted_pp,1.48201397,1.482013971
+47,2008,zip_first_digit,5,rejected_minus_accepted_pp,0.88199085,0.8819908506
+48,2008,zip_first_digit,6,rejected_minus_accepted_pp,0.499072114,0.4990721145
+49,2008,zip_first_digit,7,rejected_minus_accepted_pp,1.509106673,1.509106677
+50,2008,zip_first_digit,8,rejected_minus_accepted_pp,-0.714018036,-0.7140180365
+53,2009,dti,"[0,10)",rejected_minus_accepted_pp,-2.34680841,-2.346808409
+55,2009,dti,"[20,30)",rejected_minus_accepted_pp,0.68905212,0.6890521191
+59,2009,employment,1-4 years,rejected_minus_accepted_pp,-2.8384539,-2.838453899
+60,2009,employment,10+ years,rejected_minus_accepted_pp,-3.75457072,-3.754570717
+61,2009,employment,5-9 years,rejected_minus_accepted_pp,-5.165527,-5.165527001
+62,2009,employment,<1 year,rejected_minus_accepted_pp,11.75855161,11.75855162
+63,2009,region,Midwest,rejected_minus_accepted_pp,3.48251302,3.482513015
+64,2009,region,Northeast,rejected_minus_accepted_pp,-4.38251028,-4.382510278
+66,2009,region,South,rejected_minus_accepted_pp,6.06443901,6.064439008
+67,2009,region,West,rejected_minus_accepted_pp,-5.16444175,-5.164441745
+68,2009,zip_first_digit,0,rejected_minus_accepted_pp,-2.6893545,-2.689354496
+69,2009,zip_first_digit,1,rejected_minus_accepted_pp,-1.84902973,-1.849029731
+70,2009,zip_first_digit,2,rejected_minus_accepted_pp,0.353386673,0.3533866729
+71,2009,zip_first_digit,3,rejected_minus_accepted_pp,2.68056756,2.680567558
+72,2009,zip_first_digit,4,rejected_minus_accepted_pp,2.516747289,2.516747288
+73,2009,zip_first_digit,5,rejected_minus_accepted_pp,0.756395323,0.7563953222
+74,2009,zip_first_digit,6,rejected_minus_accepted_pp,1.075366876,1.075366877
+75,2009,zip_first_digit,7,rejected_minus_accepted_pp,2.460515342,2.460515339
+76,2009,zip_first_digit,8,rejected_minus_accepted_pp,-0.815506633,-0.8155066332
+77,2009,zip_first_digit,9,rejected_minus_accepted_pp,-4.4890882,-4.489088197
+79,2010,dti,"[0,10)",rejected_minus_accepted_pp,1.35563974,1.355639742
+81,2010,dti,"[20,30)",rejected_minus_accepted_pp,0.31151469,0.3115146846
+89,2010,region,Midwest,rejected_minus_accepted_pp,2.31658842,2.316588426
+90,2010,region,Northeast,rejected_minus_accepted_pp,-2.97287111,-2.972871111
+92,2010,region,South,rejected_minus_accepted_pp,4.31275431,4.312754312
+93,2010,region,West,rejected_minus_accepted_pp,-3.65647163,-3.656471626
+94,2010,zip_first_digit,0,rejected_minus_accepted_pp,-2.357754408,-2.357754409
+95,2010,zip_first_digit,1,rejected_minus_accepted_pp,-0.62579863,-0.6257986342
+96,2010,zip_first_digit,2,rejected_minus_accepted_pp,0.09383598,0.09383597939
+97,2010,zip_first_digit,3,rejected_minus_accepted_pp,1.66226878,1.662268782
+99,2010,zip_first_digit,5,rejected_minus_accepted_pp,0.295630898,0.2956308982
+100,2010,zip_first_digit,6,rejected_minus_accepted_pp,0.479517011,0.4795170108
+101,2010,zip_first_digit,7,rejected_minus_accepted_pp,2.056346705,2.056346703
+102,2010,zip_first_digit,8,rejected_minus_accepted_pp,0.054933709,0.05493370844
+107,2011,dti,"[20,30)",rejected_minus_accepted_pp,-3.84594587,-3.845945871
+115,2011,region,Midwest,rejected_minus_accepted_pp,2.15716542,2.157165413
+116,2011,region,Northeast,rejected_minus_accepted_pp,-2.48563638,-2.485636385
+118,2011,region,South,rejected_minus_accepted_pp,5.33680058,5.336800579
+119,2011,region,West,rejected_minus_accepted_pp,-5.0083296,-5.008329607
+120,2011,zip_first_digit,0,rejected_minus_accepted_pp,-1.590115658,-1.59011566
+121,2011,zip_first_digit,1,rejected_minus_accepted_pp,-0.75157627,-0.7515762655
+122,2011,zip_first_digit,2,rejected_minus_accepted_pp,0.41415126,0.4141512573
+123,2011,zip_first_digit,3,rejected_minus_accepted_pp,1.62172061,1.621720616
+124,2011,zip_first_digit,4,rejected_minus_accepted_pp,2.233359517,2.233359516
+125,2011,zip_first_digit,5,rejected_minus_accepted_pp,0.104139105,0.1041391046
+126,2011,zip_first_digit,6,rejected_minus_accepted_pp,0.309672961,0.3096729611
+127,2011,zip_first_digit,7,rejected_minus_accepted_pp,2.743041605,2.743041608
+128,2011,zip_first_digit,8,rejected_minus_accepted_pp,-0.073273517,-0.07327351736
+140,2012,employment,<1 year,rejected_minus_accepted_pp,79.71780221,79.7178022
+141,2012,region,Midwest,rejected_minus_accepted_pp,1.6182415,1.618241504
+142,2012,region,Northeast,rejected_minus_accepted_pp,-0.61748056,-0.6174805564
+144,2012,region,South,rejected_minus_accepted_pp,4.34289624,4.342896242
+145,2012,region,West,rejected_minus_accepted_pp,-5.34365719,-5.343657189
+146,2012,zip_first_digit,0,rejected_minus_accepted_pp,-0.110935858,-0.1109358579
+147,2012,zip_first_digit,1,rejected_minus_accepted_pp,-0.35310865,-0.3531086465
+148,2012,zip_first_digit,2,rejected_minus_accepted_pp,0.71066793,0.7106679393
+149,2012,zip_first_digit,3,rejected_minus_accepted_pp,1.88146433,1.881464332
+152,2012,zip_first_digit,6,rejected_minus_accepted_pp,0.325388913,0.3253889131
+153,2012,zip_first_digit,7,rejected_minus_accepted_pp,1.23387766,1.233877661
+154,2012,zip_first_digit,8,rejected_minus_accepted_pp,-0.459207551,-0.4592075509
+155,2012,zip_first_digit,9,rejected_minus_accepted_pp,-4.92832223,-4.928322229
+160,2013,dti,"[30,40)",rejected_minus_accepted_pp,7.941857893,7.941857889
+167,2013,region,Midwest,rejected_minus_accepted_pp,0.34891345,0.3489134465
+168,2013,region,Northeast,rejected_minus_accepted_pp,-0.01505406,-0.01505405511
+170,2013,region,South,rejected_minus_accepted_pp,4.75283778,4.752837783
+171,2013,region,West,rejected_minus_accepted_pp,-5.08669717,-5.086697174
+172,2013,zip_first_digit,0,rejected_minus_accepted_pp,-0.389069213,-0.3890692131
+173,2013,zip_first_digit,1,rejected_minus_accepted_pp,0.48292398,0.4829239776
+174,2013,zip_first_digit,2,rejected_minus_accepted_pp,0.58535617,0.5853561732
+175,2013,zip_first_digit,3,rejected_minus_accepted_pp,2.2299249,2.229924896
+176,2013,zip_first_digit,4,rejected_minus_accepted_pp,1.024777811,1.02477781
+177,2013,zip_first_digit,5,rejected_minus_accepted_pp,-0.25179366,-0.2517936595
+178,2013,zip_first_digit,6,rejected_minus_accepted_pp,-0.017076724,-0.01707672428
+179,2013,zip_first_digit,7,rejected_minus_accepted_pp,1.478756,1.478755998
+181,2013,zip_first_digit,9,rejected_minus_accepted_pp,-4.03947688,-4.039476886
+186,2014,dti,"[30,40)",rejected_minus_accepted_pp,4.638016543,4.638016548
+193,2014,region,Midwest,rejected_minus_accepted_pp,-0.0946241,-0.09462409265
+194,2014,region,Northeast,rejected_minus_accepted_pp,-1.00575788,-1.005757889
+196,2014,region,South,rejected_minus_accepted_pp,4.6140014,4.614001401
+197,2014,region,West,rejected_minus_accepted_pp,-3.51361942,-3.513619419
+199,2014,zip_first_digit,1,rejected_minus_accepted_pp,0.30261846,0.3026184607
+200,2014,zip_first_digit,2,rejected_minus_accepted_pp,0.74778909,0.7477890855
+201,2014,zip_first_digit,3,rejected_minus_accepted_pp,1.79331163,1.793311633
+202,2014,zip_first_digit,4,rejected_minus_accepted_pp,0.815873539,0.8158735392
+204,2014,zip_first_digit,6,rejected_minus_accepted_pp,-0.20663607,-0.2066360697
+205,2014,zip_first_digit,7,rejected_minus_accepted_pp,1.68556652,1.685566519
+212,2015,dti,"[30,40)",rejected_minus_accepted_pp,-0.77816633,-0.7781663306
+218,2015,employment,<1 year,rejected_minus_accepted_pp,79.43584894,79.43584893
+219,2015,region,Midwest,rejected_minus_accepted_pp,-0.653449,-0.6534490011
+220,2015,region,Northeast,rejected_minus_accepted_pp,-1.50275904,-1.502759042
+222,2015,region,South,rejected_minus_accepted_pp,4.83379242,4.833792423
+224,2015,zip_first_digit,0,rejected_minus_accepted_pp,-1.248370813,-1.248370814
+225,2015,zip_first_digit,1,rejected_minus_accepted_pp,-0.17891137,-0.1789113758
+226,2015,zip_first_digit,2,rejected_minus_accepted_pp,0.35741555,0.3574155438
+227,2015,zip_first_digit,3,rejected_minus_accepted_pp,2.5623184,2.562318401
+228,2015,zip_first_digit,4,rejected_minus_accepted_pp,0.550548451,0.5505484513
+229,2015,zip_first_digit,5,rejected_minus_accepted_pp,-0.588219333,-0.5882193324
+230,2015,zip_first_digit,6,rejected_minus_accepted_pp,-0.319225067,-0.3192250666
+231,2015,zip_first_digit,7,rejected_minus_accepted_pp,1.55930483,1.559304835
+232,2015,zip_first_digit,8,rejected_minus_accepted_pp,-0.845074522,-0.8450745219
+235,2016,dti,"[0,10)",rejected_minus_accepted_pp,9.26012694,9.260126936
+236,2016,dti,"[10,20)",rejected_minus_accepted_pp,-18.36927118,-18.36927117
+238,2016,dti,"[30,40)",rejected_minus_accepted_pp,3.14827838,3.148278375
+241,2016,employment,1-4 years,rejected_minus_accepted_pp,-30.26211433,-30.26211432
+243,2016,employment,5-9 years,rejected_minus_accepted_pp,-3.14099213,-3.140992127
+244,2016,employment,<1 year,rejected_minus_accepted_pp,68.85952088,68.85952089
+245,2016,region,Midwest,rejected_minus_accepted_pp,-0.57244503,-0.5724450307
+246,2016,region,Northeast,rejected_minus_accepted_pp,-1.73592021,-1.735920212
+248,2016,region,South,rejected_minus_accepted_pp,4.65812266,4.658122656
+249,2016,region,West,rejected_minus_accepted_pp,-2.34975742,-2.349757413
+250,2016,zip_first_digit,0,rejected_minus_accepted_pp,-1.28151299,-1.281512991
+251,2016,zip_first_digit,1,rejected_minus_accepted_pp,-0.40728958,-0.4072895875
+252,2016,zip_first_digit,2,rejected_minus_accepted_pp,0.374184284,0.3741842845
+253,2016,zip_first_digit,3,rejected_minus_accepted_pp,2.56589577,2.565895771
+254,2016,zip_first_digit,4,rejected_minus_accepted_pp,0.625349533,0.6253495333
+255,2016,zip_first_digit,5,rejected_minus_accepted_pp,-0.574535121,-0.5745351208
+256,2016,zip_first_digit,6,rejected_minus_accepted_pp,-0.309013564,-0.3090135641
+257,2016,zip_first_digit,7,rejected_minus_accepted_pp,1.36435186,1.364351852
+258,2016,zip_first_digit,8,rejected_minus_accepted_pp,-0.800597199,-0.8005971995
+259,2016,zip_first_digit,9,rejected_minus_accepted_pp,-1.55683298,-1.556832978
+262,2017,dti,"[10,20)",rejected_minus_accepted_pp,-18.36850835,-18.36850834
+263,2017,dti,"[20,30)",rejected_minus_accepted_pp,-12.73469079,-12.7346908
+264,2017,dti,"[30,40)",rejected_minus_accepted_pp,2.922151007,2.922151008
+265,2017,dti,"[40,50)",rejected_minus_accepted_pp,6.768913604,6.768913603
+270,2017,employment,<1 year,rejected_minus_accepted_pp,70.95877287,70.95877288
+271,2017,region,Midwest,rejected_minus_accepted_pp,-0.03895098,-0.03895098677
+272,2017,region,Northeast,rejected_minus_accepted_pp,-2.65029607,-2.650296076
+275,2017,region,West,rejected_minus_accepted_pp,-2.78563479,-2.785634797
+276,2017,zip_first_digit,0,rejected_minus_accepted_pp,-1.658832014,-1.658832013
+277,2017,zip_first_digit,1,rejected_minus_accepted_pp,-0.90593702,-0.9059370206
+278,2017,zip_first_digit,2,rejected_minus_accepted_pp,0.655507567,0.6555075705
+280,2017,zip_first_digit,4,rejected_minus_accepted_pp,0.962445977,0.9624459772
+281,2017,zip_first_digit,5,rejected_minus_accepted_pp,-0.520741746,-0.5207417456
+284,2017,zip_first_digit,8,rejected_minus_accepted_pp,-0.762552107,-0.7625521072
+285,2017,zip_first_digit,9,rejected_minus_accepted_pp,-2.04488216,-2.044882161
+287,2018,dti,"[0,10)",rejected_minus_accepted_pp,3.93309616,3.933096159
+290,2018,dti,"[30,40)",rejected_minus_accepted_pp,0.39214122,0.3921412228
+293,2018,employment,1-4 years,rejected_minus_accepted_pp,-29.73777645,-29.73777646
+297,2018,region,Midwest,rejected_minus_accepted_pp,0.42194983,0.4219498248
+298,2018,region,Northeast,rejected_minus_accepted_pp,-2.07010817,-2.070108172
+300,2018,region,South,rejected_minus_accepted_pp,5.49417929,5.494179292
+301,2018,region,West,rejected_minus_accepted_pp,-3.84602095,-3.846020945
+303,2018,zip_first_digit,1,rejected_minus_accepted_pp,-0.61470702,-0.6147070229
+304,2018,zip_first_digit,2,rejected_minus_accepted_pp,0.402527902,0.4025279049
+305,2018,zip_first_digit,3,rejected_minus_accepted_pp,2.87043271,2.870432706
+307,2018,zip_first_digit,5,rejected_minus_accepted_pp,-0.359589888,-0.3595898878
+308,2018,zip_first_digit,6,rejected_minus_accepted_pp,-0.177537086,-0.1775370865
+309,2018,zip_first_digit,7,rejected_minus_accepted_pp,1.87132658,1.871326578
+310,2018,zip_first_digit,8,rejected_minus_accepted_pp,-1.019411791,-1.019411792
+311,2018,zip_first_digit,9,rejected_minus_accepted_pp,-2.84615116,-2.846151168
+316,ALL_DATED,dti,"[30,40)",rejected_minus_accepted_pp,2.256578435,2.256578438
+323,ALL_DATED,region,Midwest,rejected_minus_accepted_pp,0.07260685,0.07260685368
+324,ALL_DATED,region,Northeast,rejected_minus_accepted_pp,-1.98789382,-1.987893818
+326,ALL_DATED,region,South,rejected_minus_accepted_pp,5.28071241,5.280712412
+327,ALL_DATED,region,West,rejected_minus_accepted_pp,-3.36542544,-3.365425448
+329,ALL_DATED,zip_first_digit,1,rejected_minus_accepted_pp,-0.58511038,-0.5851103818
+330,ALL_DATED,zip_first_digit,2,rejected_minus_accepted_pp,0.436465281,0.4364652804
+331,ALL_DATED,zip_first_digit,3,rejected_minus_accepted_pp,2.83921597,2.839215966
+332,ALL_DATED,zip_first_digit,4,rejected_minus_accepted_pp,0.976213861,0.9762138604
+333,ALL_DATED,zip_first_digit,5,rejected_minus_accepted_pp,-0.448263164,-0.4482631635
+335,ALL_DATED,zip_first_digit,7,rejected_minus_accepted_pp,1.64856047,1.648560473
+336,ALL_DATED,zip_first_digit,8,rejected_minus_accepted_pp,-0.79893099,-0.7989309903
+337,ALL_DATED,zip_first_digit,9,rejected_minus_accepted_pp,-2.58022177,-2.580221773

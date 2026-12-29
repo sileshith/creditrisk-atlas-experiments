@@ -1,6 +1,6 @@
 # Validation record
 
-Phase 1 was executed locally on Python 3.13 using the user-supplied original gzip files. Both archive SHA-256 values, source record counts, dates, schemas and full missingness are preserved in [archive audit](../reports/tables/archive_audit.json) and [missingness](../reports/tables/missingness.csv).
+The original Phase 1 release was executed locally on Python 3.13 using the user-supplied original gzip files. Both archive SHA-256 values, source record counts, dates, schemas and full missingness are preserved in [archive audit](../reports/tables/archive_audit.json) and [missingness](../reports/tables/missingness.csv).
 
 | Check | Actual result |
 |---|---|
@@ -13,4 +13,14 @@ Phase 1 was executed locally on Python 3.13 using the user-supplied original gzi
 
 Tests verify date and score boundaries, missingness, strict DTI and employment parsing, recognized accepted footers, coarse geography, binned overlap, per-band differences and aggregate count reconciliations. Unit literals test functions only; they are not substitute lending archives. The release-scope checker validates the tracked allowlist and searches for private-path and credential-like text.
 
-PyArrow and the Jupyter kernel emitted macOS sandbox/environment warnings (hardware discovery, font cache and process enumeration during kernel shutdown). Only known hardware-discovery warning lines containing build-machine paths were removed from the published notebook output; all analytical output was retained. The archive scan and report builder exited successfully; notebook cell outputs show no execution errors. No clean environment installation or second full raw-data pass was performed. The lock records installed dependency versions. No GitHub repository, push, or hosted CI run is part of Phase 1.
+PyArrow and the Jupyter kernel emitted macOS sandbox/environment warnings (hardware discovery, font cache and process enumeration during kernel shutdown). Only known hardware-discovery warning lines containing build-machine paths were removed from the published notebook output; all analytical output was retained. The archive scan and report builder exited successfully; notebook cell outputs show no execution errors. At the original Phase 1 release, no clean environment installation or second full raw-data pass had been performed. These historical limitations were addressed in Part A as described below. The lock records installed dependency versions. No GitHub repository, push, or hosted CI run is part of Phase 1.
+
+The DTI gap may partly reflect lending rules. It is not evidence of default risk. Employment length is a data quality warning, not a population finding. Secondary sources report the November 2013 change from FICO to VantageScore. The original version-specific dictionary remains unavailable.
+
+## Part A closeout
+
+All 54 pinned dependencies were installed successfully in a fresh environment. The pipeline, original tests and notebook were rerun, and all ten reproduced numerical tables matched the original committed tables exactly before corrections. A separate pandas implementation then rescanned both raw archives without importing src/phase1.py. All 8,351 numerical claims now pass independent reconciliation. All 14 tests pass, including the regression check for count-based percentage-point calculations.
+
+The 18 original discrepancies were conclusively traced to subtracting intermediate shares serialized to ten significant digits. Each original value was exactly reproduced and its discrepancy bounded mathematically. Production differences now use underlying integer counts. All 196 resulting serialized corrections are recorded. Notebook percentage-point tables read these corrected saved results. No substantive findings changed and reconciliation tolerances were not increased.
+
+See the [complete Part A explanation](PART_A_VALIDATION.md), [independent reconciliation](../reports/tables/phase1_independent_claims.csv), [per-row rounding evidence](../reports/tables/phase1_rounding_investigation.csv), [all numerical corrections](../reports/tables/phase1_numerical_changes.csv), and [machine-readable validation](../reports/tables/part_a_validation.json). Report generation, notebook execution, PDF inspection, release verification and whitespace checks passed. Independent review confirmed the claims, corrections, explanations and tests. Part B requires explicit authorization.

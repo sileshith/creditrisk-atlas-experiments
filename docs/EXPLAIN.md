@@ -35,3 +35,5 @@ It measures how similar the two distributions are after using the same fixed cat
 **5. What does this mean for the existing model's validity?**
 
 Atlas estimates historical risk for older, resolved, accepted loans. Its held-out metrics do not establish accuracy on rejected people or on the full applicant population. I would request well-defined, representative outcome data and validated feature timing before expanding the intended use.
+
+The DTI gap may partly reflect lending rules. It is not evidence of default risk. Employment length is a data quality warning, not a population finding. Secondary sources report the November 2013 change from FICO to VantageScore. The original version-specific dictionary remains unavailable.

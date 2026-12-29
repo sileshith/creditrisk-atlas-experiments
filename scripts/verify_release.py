@@ -1,4 +1,4 @@
-"""Check the staged or committed Phase 1 tree for artifact scope and private paths."""
+"""Check explicitly approved release files for scope, private paths and prose style."""
 import argparse
 import json
 import re
@@ -13,17 +13,43 @@ ALLOWED={
     *("reports/figures/"+s for s in ("01_record_counts.png","02_dti.png","03_employment.png","04_overlap.png","05_coverage.png","06_score_availability.png")),
     *("reports/tables/"+s for s in ("archive_audit.json","band_distributions.csv","band_differences_by_year.csv","comparison_by_year.csv","format_and_policy_audit.csv","missingness.csv","rejected_score_availability_by_year.csv","rejected_score_eras.csv","summary_facts.json","year_counts.csv"))
 }
+PHASE2_PART_A = {
+    "scripts/independent_phase1_check.py",
+    "scripts/investigate_rounding.py",
+    "tests/test_rounding.py",
+    "reports/tables/phase1_rounding_investigation.csv",
+    "reports/tables/phase1_numerical_changes.csv",
+    "reports/tables/phase1_independent_claims.csv",
+    "reports/tables/part_a_validation.json",
+    "docs/PART_A_VALIDATION.md",
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--working-tree", action="store_true")
+    args = parser.parse_args()
     tracked=set(subprocess.check_output(["git","-C",str(ROOT),"ls-files","-z"]).decode().strip("\0").split("\0"))
-    if tracked!=ALLOWED:
-        raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-ALLOWED)}, missing={sorted(ALLOWED-tracked)}")
+    if args.working_tree:
+        tracked.update(subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "--others", "--exclude-standard", "-z"]).decode().strip("\0").split("\0"))
+        tracked.discard("")
+    expected = ALLOWED | PHASE2_PART_A if tracked & PHASE2_PART_A else ALLOWED
+    if tracked != expected:
+        raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
         p=ROOT/name
         if p.is_symlink() or not p.is_file():raise SystemExit("Unexpected nonregular file: "+name)
         if p.suffix in {".md",".py",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and PATH.search(p.read_bytes()):
             raise SystemExit("Private path or secret-shaped text: "+name)
+        if p.suffix in {".md", ".py", ".txt", ".csv", ".json", ".ipynb"}:
+            if chr(8212) in p.read_text():
+                raise SystemExit("Em dash found, including notebook outputs: " + name)
+        if p.suffix == ".pptx":
+            import zipfile
+            with zipfile.ZipFile(p) as archive:
+                for entry in archive.namelist():
+                    if entry.endswith(".xml") and chr(8212) in archive.read(entry).decode("utf-8"):
+                        raise SystemExit("Em dash in PowerPoint text or notes: " + name)
     nb=json.loads((ROOT/"notebooks/01_archive_comparison.ipynb").read_text())
     code=[c for c in nb["cells"] if c["cell_type"]=="code"]
     assert code and all(c["execution_count"] and not any(o["output_type"]=="error" for o in c["outputs"]) for c in code)

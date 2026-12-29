@@ -26,10 +26,10 @@ The accepted stream contained 33 recognized non-loan summary/heading records exc
 | DTI ≥ 30% | 10.89% | 34.60% | +23.71 pp |
 | Employment <1 year | 8.99% | 86.13% | +77.14 pp |
 
-- Higher recorded DTI burden appears in rejected records in every year, with a gap of 20.03 to 28.50 percentage points. Rejected DTI has 1,203,063 invalid readings (4.35% of all rejected records). The 100+% tail is 0.11% versus 8.21%; excluding this open tail still yields a gap of 17.97 pp among remaining valid values.
-- Recorded short employment differs sharply, but overlap drops from 0.882 in 2009 to 0.433 in 2010. Coding/default-value changes, measurement or archive population shift may contribute. Do not interpret this as verified employment history.
+- The DTI gap may partly reflect lending rules. It is not evidence of default risk. Higher recorded DTI burden appears in rejected records in every year, with a gap of 20.03 to 28.50 percentage points. Rejected DTI has 1,203,063 invalid readings (4.35% of all rejected records). The 100+% tail is 0.11% versus 8.21%; excluding this open tail still yields a gap of 17.97 pp among remaining valid values.
+- Employment length is a data quality warning, not a population finding. Recorded short employment differs sharply, but overlap drops from 0.882 in 2009 to 0.433 in 2010. Coding/default-value changes, measurement or archive population shift may contribute. Do not interpret this as verified employment history.
 - Pooled binned overlap: DTI 0.688, employment 0.229, broad region 0.946, ZIP first digit 0.941. Geography is a coverage diagnostic only.
-- A reproduced data dictionary reports a risk-score family change around November 5, 2013. Numeric score availability in rejected records is 97.47% before and 29.65% after that date. Availability is not score quality. Score values are excluded from all cross-source comparisons.
+- Secondary sources report a change from FICO to VantageScore around November 5, 2013. Numeric score availability in rejected records is 97.47% before and 29.65% after that date. Availability is not score quality. Score values are excluded from all cross-source comparisons.
 
 ![Archive counts by record year](reports/figures/01_record_counts.png)
 
@@ -55,7 +55,7 @@ Atlas estimates historical charge-off risk conditional on older-vintage, resolve
 - [All-column missingness](reports/tables/missingness.csv)
 - [Annual comparisons](reports/tables/comparison_by_year.csv), [bin distributions](reports/tables/band_distributions.csv), [per-band percentage-point differences](reports/tables/band_differences_by_year.csv), [year counts](reports/tables/year_counts.csv), [format and policy diagnostics](reports/tables/format_and_policy_audit.csv), [risk score eras](reports/tables/rejected_score_eras.csv), [summary calculations](reports/tables/summary_facts.json)
 
-Python 3.13; [exact dependency lock](requirements-lock.txt) reflects the tested macOS environment. A clean dependency installation is not claimed. To reproduce without overwriting the supplied results, use the original archives in a fresh copy. Adjust the two file variables to your authorized sources. The scanner refuses to overwrite a nonempty output folder.
+Python 3.13; [exact dependency lock](requirements-lock.txt) reflects the tested macOS environment. The original Phase 1 release did not verify a fresh installation or a second raw-data pass. Part A subsequently installed all 54 pinned dependencies in a fresh environment, reproduced the pipeline and notebook, and independently reconciled all 8,351 claims from the raw archives. All 14 tests pass. Gate A passes. See the [Part A validation](docs/PART_A_VALIDATION.md), [validation record](docs/VALIDATION.md), [independent reconciliation](reports/tables/phase1_independent_claims.csv), [rounding investigation](reports/tables/phase1_rounding_investigation.csv), [numerical change log](reports/tables/phase1_numerical_changes.csv), and [Gate A evidence](reports/tables/part_a_validation.json). To reproduce without overwriting the supplied results, use the original archives in a fresh copy. Adjust the two file variables to your authorized sources. The scanner refuses to overwrite a nonempty output folder.
 
     python -m pip install -r requirements-lock.txt
     export ACCEPTED_DATA="path/to/accepted_2007_to_2018Q4.csv.gz"

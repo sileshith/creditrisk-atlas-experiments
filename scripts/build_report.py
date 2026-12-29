@@ -57,7 +57,7 @@ def charts(y,b,c,sy):
     annual=c[c.year!="ALL_DATED"].copy(); annual["year"]=annual.year.astype(int)
     for field,num,title,axislabel in [
         ("dti",2,"Recorded debt-to-income ratios differ across archives","Share with DTI ≥ 30%"),
-        ("employment",3,"Recorded short employment diverges sharply after 2009","Share with <1 year employment")]:
+        ("employment",3,"Recorded employment is a data quality warning","Share with <1 year employment")]:
         fig,(ax1,ax2)=plt.subplots(1,2,figsize=(12,5),gridspec_kw={"width_ratios":[1.25,1]})
         p=annual[annual.field==field]
         for s in COLORS:
@@ -71,7 +71,7 @@ def charts(y,b,c,sy):
         ax2.set_xticks(xx,bins);ax2.set_ylim(0,1 if field=="employment" else .5);ax2.set_title("All dated records, valid values",loc="left");ax2.set_ylabel("Proportion");styling(ax2,True)
         ax1.legend(loc="upper left")
         fig.suptitle(title,x=.02,ha="left",fontsize=15,weight="bold")
-        note=("Open 100+ band retains extreme recorded values." if field=="dti" else "Sharp shift warrants investigation of coding, default values and population composition.")
+        note=("The DTI gap may partly reflect lending rules. It is not evidence of default risk." if field=="dti" else "Employment is a data quality warning, not a population finding.")
         finish(fig,f"0{num}_{field}.png",note+" Missing and invalid readings excluded from shares; annual denominators are in comparison_by_year.csv.")
     fig,ax=plt.subplots(figsize=(10.5,4.9))
     for field,color in zip(FIELDS,["#3b82a0","#b05f34","#527e54","#7d6caa"]):
@@ -99,7 +99,7 @@ def charts(y,b,c,sy):
     ax.set_xticks(years);ax.set_ylim(0,1.05);ax.set_ylabel("Numeric recorded score share")
     fig.suptitle("Rejected risk-score availability changes over time",x=.02,ha="left",fontsize=15,weight="bold")
     ax.legend(loc="upper right");styling(ax,True)
-    finish(fig,"06_score_availability.png","Definition changes around Nov 5, 2013 per reproduced dictionary; the chart measures availability only, not score values.")
+    finish(fig,"06_score_availability.png","Secondary sources report a score-family change around Nov 5, 2013; the chart measures availability only, not score values.")
 
 def pct(v,dec=2): return f"{100*v:.{dec}f}%"
 def n(v): return f"{int(v):,}"
@@ -109,7 +109,7 @@ def export_band_differences(b):
     a=p[p.source=="accepted"][["year","field","band","records","valid_records","share_valid"]]
     r=p[p.source=="rejected"][["year","field","band","records","valid_records","share_valid"]]
     matched=a.merge(r,on=["year","field","band"],how="outer",validate="one_to_one",suffixes=("_accepted","_rejected"))
-    matched["rejected_minus_accepted_pp"]=100*(matched.share_valid_rejected-matched.share_valid_accepted)
+    matched["rejected_minus_accepted_pp"]=100*(matched.records_rejected/matched.valid_records_rejected-matched.records_accepted/matched.valid_records_accepted)
     matched.to_csv(T/"band_differences_by_year.csv",index=False,float_format="%.10g")
 
 def facts(a,b,c,score):
@@ -175,10 +175,10 @@ The accepted stream contained {n(a['accepted']['recognized_nonloan_summary_recor
 | DTI ≥ 30% | {pct(s['dti_accepted_ge30'])} | {pct(s['dti_rejected_ge30'])} | {s['dti_gap_pp']:+.2f} pp |
 | Employment <1 year | {pct(s['employment_accepted_lt1'])} | {pct(s['employment_rejected_lt1'])} | {s['employment_gap_pp']:+.2f} pp |
 
-- Higher recorded DTI burden appears in rejected records in every year, with a gap of {s['dti_gap_min_pp']:.2f} to {s['dti_gap_max_pp']:.2f} percentage points. Rejected DTI has {n(s['rejected_dti_invalid'])} invalid readings ({pct(s['rejected_dti_invalid_share'])} of all rejected records). The 100+% tail is {pct(s['accepted_dti_100plus_share'])} versus {pct(s['rejected_dti_100plus_share'])}; excluding this open tail still yields a gap of {s['dti_ge30_excluding_100plus_gap_pp']:.2f} pp among remaining valid values.
-- Recorded short employment differs sharply, but overlap drops from {s['employment_overlap_2009']:.3f} in 2009 to {s['employment_overlap_2010']:.3f} in 2010. Coding/default-value changes, measurement or archive population shift may contribute. Do not interpret this as verified employment history.
+- The DTI gap may partly reflect lending rules. It is not evidence of default risk. Higher recorded DTI burden appears in rejected records in every year, with a gap of {s['dti_gap_min_pp']:.2f} to {s['dti_gap_max_pp']:.2f} percentage points. Rejected DTI has {n(s['rejected_dti_invalid'])} invalid readings ({pct(s['rejected_dti_invalid_share'])} of all rejected records). The 100+% tail is {pct(s['accepted_dti_100plus_share'])} versus {pct(s['rejected_dti_100plus_share'])}; excluding this open tail still yields a gap of {s['dti_ge30_excluding_100plus_gap_pp']:.2f} pp among remaining valid values.
+- Employment length is a data quality warning, not a population finding. Recorded short employment differs sharply, but overlap drops from {s['employment_overlap_2009']:.3f} in 2009 to {s['employment_overlap_2010']:.3f} in 2010. Coding/default-value changes, measurement or archive population shift may contribute. Do not interpret this as verified employment history.
 - Pooled binned overlap: DTI {s['overlap']['dti']:.3f}, employment {s['overlap']['employment']:.3f}, broad region {s['overlap']['region']:.3f}, ZIP first digit {s['overlap']['zip_first_digit']:.3f}. Geography is a coverage diagnostic only.
-- A reproduced data dictionary reports a risk-score family change around November 5, 2013. Numeric score availability in rejected records is {pct(s['score_numeric_before_share'])} before and {pct(s['score_numeric_after_share'])} after that date. Availability is not score quality. Score values are excluded from all cross-source comparisons.
+- Secondary sources report a change from FICO to VantageScore around November 5, 2013. Numeric score availability in rejected records is {pct(s['score_numeric_before_share'])} before and {pct(s['score_numeric_after_share'])} after that date. Availability is not score quality. Score values are excluded from all cross-source comparisons.
 
 ![Archive counts by record year](reports/figures/01_record_counts.png)
 
@@ -204,7 +204,7 @@ Atlas estimates historical charge-off risk conditional on older-vintage, resolve
 - [All-column missingness](reports/tables/missingness.csv)
 - [Annual comparisons](reports/tables/comparison_by_year.csv), [bin distributions](reports/tables/band_distributions.csv), [per-band percentage-point differences](reports/tables/band_differences_by_year.csv), [year counts](reports/tables/year_counts.csv), [format and policy diagnostics](reports/tables/format_and_policy_audit.csv), [risk score eras](reports/tables/rejected_score_eras.csv), [summary calculations](reports/tables/summary_facts.json)
 
-Python 3.13; [exact dependency lock](requirements-lock.txt) reflects the tested macOS environment. A clean dependency installation is not claimed. To reproduce without overwriting the supplied results, use the original archives in a fresh copy. Adjust the two file variables to your authorized sources. The scanner refuses to overwrite a nonempty output folder.
+Python 3.13; [exact dependency lock](requirements-lock.txt) reflects the tested macOS environment. The original Phase 1 release did not verify a fresh installation or a second raw-data pass. Part A subsequently installed all 54 pinned dependencies in a fresh environment, reproduced the pipeline and notebook, and independently reconciled all 8,351 claims from the raw archives. All 14 tests pass. Gate A passes. See the [Part A validation](docs/PART_A_VALIDATION.md), [validation record](docs/VALIDATION.md), [independent reconciliation](reports/tables/phase1_independent_claims.csv), [rounding investigation](reports/tables/phase1_rounding_investigation.csv), [numerical change log](reports/tables/phase1_numerical_changes.csv), and [Gate A evidence](reports/tables/part_a_validation.json). To reproduce without overwriting the supplied results, use the original archives in a fresh copy. Adjust the two file variables to your authorized sources. The scanner refuses to overwrite a nonempty output folder.
 
     python -m pip install -r requirements-lock.txt
     export ACCEPTED_DATA="path/to/accepted_2007_to_2018Q4.csv.gz"
@@ -249,8 +249,8 @@ def pdf(a,s):
         y-=.115
         y=para(fig,y,f"Accepted: {a['accepted']['column_count']} columns; {a['accepted']['min_parsed_date'][:7]} through {a['accepted']['max_parsed_date'][:7]} funding months. Rejected: {a['rejected']['column_count']} columns; {a['rejected']['min_parsed_date']} through {a['rejected']['max_parsed_date']} application days. All source records reconciled; {a['accepted']['recognized_nonloan_summary_records']} recognized accepted summary records excluded.")
         y=heading(fig,y,"Main findings (valid dated records)")
-        y=para(fig,y,f"DTI of 30% or more: {pct(s['dti_accepted_ge30'])} accepted vs {pct(s['dti_rejected_ge30'])} rejected, a {s['dti_gap_pp']:.2f} percentage-point gap. Yearly differences span {s['dti_gap_min_pp']:.2f} to {s['dti_gap_max_pp']:.2f} points. Rejected DTI invalid count: {n(s['rejected_dti_invalid'])} ({pct(s['rejected_dti_invalid_share'])}). Excluding the 100+% open tail leaves a {s['dti_ge30_excluding_100plus_gap_pp']:.2f}-point gap.")
-        y=para(fig,y,f"Employment below one year: {pct(s['employment_accepted_lt1'])} accepted vs {pct(s['employment_rejected_lt1'])} rejected. The marked overlap shift between 2009 ({s['employment_overlap_2009']:.3f}) and 2010 ({s['employment_overlap_2010']:.3f}) warrants investigation of coding and population changes. This is recorded employment, not verified employment history.")
+        y=para(fig,y,f"DTI of 30% or more: {pct(s['dti_accepted_ge30'])} accepted vs {pct(s['dti_rejected_ge30'])} rejected, a {s['dti_gap_pp']:.2f} percentage-point gap. The gap may partly reflect lending rules. It is not evidence of default risk. Rejected DTI invalid count: {n(s['rejected_dti_invalid'])} ({pct(s['rejected_dti_invalid_share'])}). Excluding the 100+% open tail leaves a {s['dti_ge30_excluding_100plus_gap_pp']:.2f}-point gap.")
+        y=para(fig,y,f"Employment below one year: {pct(s['employment_accepted_lt1'])} accepted vs {pct(s['employment_rejected_lt1'])} rejected. The marked overlap shift between 2009 ({s['employment_overlap_2009']:.3f}) and 2010 ({s['employment_overlap_2010']:.3f}) warrants investigation of coding and population changes. Employment is a data quality warning, not a population finding.")
         y=heading(fig,y,"Binned overlap (0 = disjoint, 1 = identical)")
         for i,(f,label) in enumerate(FIELDS.items()):
             x=.075+(i%2)*.446; yy=y-(i//2)*.039
@@ -264,7 +264,7 @@ def pdf(a,s):
         fig=base(2,"What the evidence means","Feature meaning, selective labels and limits of generalization")
         y=heading(fig,.817,"Comparability and score definition")
         y=para(fig,y,"The original dictionary workbook for this archive version was not available. Secondary dictionary reproductions support common definitions of DTI, employment duration and reported geography. Timing and data-collection equivalence remain unverified. DTI is expressed in percentage points. Geography is coarsened for coverage monitoring only.")
-        y=para(fig,y,f"A reproduced RejectStats dictionary reports FICO before November 5, 2013 and Vantage after that date. The transition day and model versions are uncertain. Numeric availability is {pct(s['score_numeric_before_share'])} before and {pct(s['score_numeric_after_share'])} after the date. No rejected score is treated as interchangeable with the accepted FICO interval. Listed accepted loan amounts can reflect a reduction, unlike requested amounts; excluded.")
+        y=para(fig,y,f"Secondary sources report FICO before November 5, 2013 and VantageScore after that date. The transition day and model versions are uncertain. Numeric availability is {pct(s['score_numeric_before_share'])} before and {pct(s['score_numeric_after_share'])} after the date. No rejected score is treated as interchangeable with the accepted FICO interval. Listed accepted loan amounts can reflect a reduction, unlike requested amounts; excluded.")
         y=heading(fig,y,"Implications for CreditRisk Atlas")
         y=para(fig,y,"Atlas predicts charge-off risk among eligible, resolved, accepted loans. Observed archive distributions differ, which warns against extrapolation to rejected applicants. The accepted archive here includes more than the Atlas model cohort. We did not estimate repayment outcomes for rejected applications or train a new model.")
         y=heading(fig,y,"Limits and recommended next checks")
@@ -307,11 +307,11 @@ def notebook(kernel):
         code("display(counts.pivot(index='year',columns='source',values='records'))\ndisplay(Image(filename=str(f/'01_record_counts.png')))"),
         md("## 3. Matched semantic fields\n\nThe field crosswalk explains all nine candidate pairs. DTI and employment length are nominally matched, not verified at the same decision time. Report DTI in percentage points and retain an open-ended tail. Use valid recorded values; separately report missing/invalid. Coarsened geography is monitoring only. Loan amount, title, policy code and risk score are excluded from comparisons. Year is a vintage proxy."),
         code("display(comp[comp.year=='ALL_DATED'].round(5))\nfor name in ('dti','employment'):\n    display(comp[(comp.field==name)&(comp.year!='ALL_DATED')][['year','accepted_valid','rejected_valid','accepted_missing','rejected_missing','accepted_invalid','rejected_invalid','accepted_focus_share','rejected_focus_share','rejected_minus_accepted_pp','binned_overlap']].round(5))\nfor name in ('02_dti.png','03_employment.png'):\n    display(Image(filename=str(f/name)))"),
-        md("Recorded employment differs sharply after 2009. A source coding/default-value change or change in archive composition could contribute. It is not verified employment history. The DTI comparison is descriptive and sensitive to extreme values."),
+        md("Employment length is a data quality warning, not a population finding. Coding or default values could contribute. The DTI gap may partly reflect lending rules. It is not evidence of default risk."),
         code("display(pd.Series({k:v for k,v in summary.items() if '100plus' in k or 'dti' in k},name='computed DTI diagnostics').to_frame())"),
         md("## 4. Overlap and data quality\n\nThe overlap coefficient is the sum of minima of the two valid-bin distributions. It is bounded by 0 and 1 and is not individual, multivariate, or causal support. Geographic distributions are coarsened. Field-level denominators and all broad-band differences remain available in the aggregate CSV."),
-        code("display(comp[comp.year!='ALL_DATED'].pivot(index='year',columns='field',values='binned_overlap').round(4))\nfor field in ('region','zip_first_digit'):\n    p=bands[(bands.field==field)&(~bands.band.isin(['missing','invalid']))].pivot(index=['year','band'],columns='source',values='share_valid')\n    p['rejected_minus_accepted_pp']=100*(p.rejected-p.accepted)\n    with pd.option_context('display.max_rows',None): display(p.round(5))\nfor name in ('04_overlap.png','05_coverage.png'): display(Image(filename=str(f/name)))"),
-        md("## 5. Risk score definition and availability\n\nA secondary reproduction of the historical dictionary reports FICO before 2013-11-05 and Vantage after. We do not know the exact archive dictionary revision, versions, or transition-day semantics. Never combine the score families. The following checks numeric availability only."),
+        code("display(comp[comp.year!='ALL_DATED'].pivot(index='year',columns='field',values='binned_overlap').round(4))\nfor field in ('region','zip_first_digit'):\n    p=pd.read_csv(t/'band_differences_by_year.csv',dtype={'year':str,'band':str})\n    p=p[p.field==field].set_index(['year','band'])[['share_valid_accepted','share_valid_rejected','rejected_minus_accepted_pp']]\n    with pd.option_context('display.max_rows',None): display(p.round(5))\nfor name in ('04_overlap.png','05_coverage.png'): display(Image(filename=str(f/name)))"),
+        md("## 5. Risk score definition and availability\n\nSecondary sources report a November 2013 change from FICO to VantageScore. We do not know the exact archive dictionary revision, versions, or transition-day semantics. Never combine the score families. The following checks numeric availability only."),
         code("p=score.pivot(index='era',columns='recorded_score_status',values='records')\np['numeric_share']=p.numeric/p.sum(axis=1)\ndisplay(p.round(5))\ndisplay(Image(filename=str(f/'06_score_availability.png')))"),
         md("## 6. Implications and limits\n\nObserved differences warn against assuming accepted-only training represents a wider population. Atlas conditions on a mature resolved cohort inside the accepted archive. Neither selective labels nor missing rejected outcomes can be solved from these CSVs alone. The files do not establish a universal approval rate, a causal effect, or a fair-lending result. No model or policy intervention is built in this phase.\n\nSee the [two-page summary](../reports/Phase_1_Summary.pdf), [full methodology and source URLs](../docs/FIELD_COMPARABILITY.md) and [interview explanations](../docs/EXPLAIN.md). AI assistance is disclosed in the README.")
     ]
