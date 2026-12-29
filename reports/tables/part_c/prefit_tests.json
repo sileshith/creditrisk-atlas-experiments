@@ -1,0 +1,19 @@
+{
+  "result": "PASS",
+  "tests": "35 passed, 253 dependency warnings in 23.29s",
+  "existing_tests": 24,
+  "part_c_tests": 11,
+  "code_sha256": {
+    "src/partc/__init__.py": "dc486b3dc0cb0bfb035a51ceed4a54ff0cfb23f6284fc7ba0af85c76b7ebae98",
+    "src/partc/core.py": "4aee64cae4b9b15ac18183f76ce7436c5e09c567295e1dc05ec784555e17dbb0",
+    "src/partc/data.py": "1bbcc1b8424c663ad9dcedf8114cd29fa48748b32f3f81673b991a906937f221",
+    "src/partc/metrics.py": "3b1499cc6f184945e12dc1072ca1815de96b9a38d9b3c10f06c0576f7e7c1967",
+    "src/partc/run.py": "22f6c26bc61d2382a28a28ecf3e23043137e742a30f21e80ee2815303f1e8963",
+    "src/partc/verify.py": "dfcf6cad5faf0ed324b4efb5c99e8ed34d5f5cf0308267434d6cabeea3862a3f"
+  },
+  "real_experimental_fitting_started": false,
+  "full_synthetic_run": "All 20 seeds, both smooth mechanisms, deterministic stress, four models, three groups and 1000 paired bootstrap draws exercised",
+  "scope": "Actual application implementation with made-up fixtures, not historical as-of or borrower-isolation proof",
+  "stationary_solution": "Unclipped matching-regularization gradient and prediction checks passed",
+  "access_boundary": "Lazy vault, rejected-label denial and pre-lock final-label denial passed"
+}

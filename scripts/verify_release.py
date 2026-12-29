@@ -40,6 +40,10 @@ ATLAS_METHOD_AUDIT = {
         "pipeline_summary.json", "fit_scope.csv", "preservation.json", "acceptance.json", "leakage_tests.json")),
 }
 PART_C_PREREGISTRATION = {"docs/PHASE2_PLAN.md"}
+PART_C_IMPLEMENTATION = {
+    "docs/PART_C_ACCESS_CLARIFICATION.md", "tests/test_partc.py", "reports/tables/part_c/prefit_tests.json",
+    *("src/partc/"+name for name in ("__init__.py","core.py","data.py","metrics.py","verify.py","run.py")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
@@ -57,6 +61,8 @@ def main():
         expected |= ATLAS_METHOD_AUDIT
     if tracked & PART_C_PREREGISTRATION:
         expected |= PART_C_PREREGISTRATION
+    if tracked & PART_C_IMPLEMENTATION:
+        expected |= PART_C_IMPLEMENTATION
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
