@@ -68,3 +68,7 @@ Compare the newly computed tables to the saved evidence. To regenerate public ar
 ## AI assistance and attribution
 
 ChatGPT assisted with conceptual review, implementation, testing, documentation and figure generation. The research question and scope were specified by Sileshi Hirpa. Numerical results come from the persisted aggregate computations, not AI-generated estimates. Dataset credit: Nathan George and LendingClub. The author is responsible for independent review of assumptions, dictionary evidence and source-use terms. Phase 1 only. No simulated intervention, predictive model, dashboard or orchestration.
+
+## Part B cohort bridge
+
+Gate B passes. The independently reproduced cohort and all five chronological split counts match Atlas exactly. See the [complete cohort bridge and validation evidence](docs/PART_B_COHORT_BRIDGE.md) for the funnel, four groups, annual missingness and invalid values, Phase 1 bands, overlap, exclusions and limits. Part C remains on hold for independent review and explicit authorization.

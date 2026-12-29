@@ -24,3 +24,7 @@ All 54 pinned dependencies were installed successfully in a fresh environment. T
 The 18 original discrepancies were conclusively traced to subtracting intermediate shares serialized to ten significant digits. Each original value was exactly reproduced and its discrepancy bounded mathematically. Production differences now use underlying integer counts. All 196 resulting serialized corrections are recorded. Notebook percentage-point tables read these corrected saved results. No substantive findings changed and reconciliation tolerances were not increased.
 
 See the [complete Part A explanation](PART_A_VALIDATION.md), [independent reconciliation](../reports/tables/phase1_independent_claims.csv), [per-row rounding evidence](../reports/tables/phase1_rounding_investigation.csv), [all numerical corrections](../reports/tables/phase1_numerical_changes.csv), and [machine-readable validation](../reports/tables/part_a_validation.json). Report generation, notebook execution, PDF inspection, release verification and whitespace checks passed. Independent review confirmed the claims, corrections, explanations and tests. Part B requires explicit authorization.
+
+## Part B cohort bridge
+
+Gate B passes. The independently reproduced cohort and all five chronological split counts match Atlas exactly. See the [complete cohort bridge and validation evidence](PART_B_COHORT_BRIDGE.md) for the funnel, four groups, annual missingness and invalid values, Phase 1 bands, overlap, exclusions and limits. Part C remains on hold for independent review and explicit authorization.

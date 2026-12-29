@@ -214,6 +214,10 @@ Python 3.13; [exact dependency lock](requirements-lock.txt) reflects the tested 
 
 Compare the newly computed tables to the saved evidence. To regenerate public artifacts from those results, put the verified aggregate tables in reports/tables in a fresh copy and run python scripts/build_report.py --kernel python3, using a Python 3.13 Jupyter kernel. Do not modify the original Atlas project or private data.
 
+## Part B cohort bridge
+
+Gate B passes. See the [complete cohort bridge and validation evidence](docs/PART_B_COHORT_BRIDGE.md) for the funnel, annual four-group comparisons and limitations. Part C remains on hold for independent review and explicit authorization.
+
 ## AI assistance and attribution
 
 ChatGPT assisted with conceptual review, implementation, testing, documentation and figure generation. The research question and scope were specified by Sileshi Hirpa. Numerical results come from the persisted aggregate computations, not AI-generated estimates. Dataset credit: Nathan George and LendingClub. The author is responsible for independent review of assumptions, dictionary evidence and source-use terms. Phase 1 only. No simulated intervention, predictive model, dashboard or orchestration.

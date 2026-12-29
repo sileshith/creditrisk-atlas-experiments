@@ -1,0 +1,1259 @@
+group,year,coverage,field,band,records,total,valid,share_all,share_valid
+accepted_all,ALL,all available months,dti,"[0,10)",407848,2260668,2258955,0.18041039197263817,0.18054719992208787
+accepted_all,ALL,all available months,dti,"[10,20)",922306,2260668,2258955,0.40797941139521593,0.408288788399946
+accepted_all,ALL,all available months,dti,"[20,30)",682770,2260668,2258955,0.3020213494418464,0.30225037683353584
+accepted_all,ALL,all available months,dti,"[30,40)",218834,2260668,2258955,0.09680059168352009,0.09687399704730727
+accepted_all,ALL,all available months,dti,"[40,50)",13446,2260668,2258955,0.005947799499970805,0.005952309806968266
+accepted_all,ALL,all available months,dti,"[50,100)",11184,2260668,2258955,0.004947210293594637,0.004950961838549241
+accepted_all,ALL,all available months,dti,100+,2567,2260668,2258955,0.0011355050807991267,0.001136366151605499
+accepted_all,ALL,all available months,dti,missing,1711,2260668,2258955,0.0007568559381563325,
+accepted_all,ALL,all available months,dti,invalid,2,2260668,2258955,8.846942585112011e-07,
+accepted_all,ALL,all available months,employment,<1 year,189988,2260668,2113761,0.08404064639301304,0.089881495590088
+accepted_all,ALL,all available months,employment,1-4 years,669438,2260668,2113761,0.2961239775146107,0.3167046794789004
+accepted_all,ALL,all available months,employment,5-9 years,506330,2260668,2113761,0.22397362195598822,0.23953985337036685
+accepted_all,ALL,all available months,employment,10+ years,748005,2260668,2113761,0.3308778644188355,0.35387397156064476
+accepted_all,ALL,all available months,employment,missing,146907,2260668,2113761,0.0649838897175525,
+accepted_all,ALL,all available months,employment,invalid,0,2260668,2113761,0.0,
+accepted_all,ALL,all available months,region,Northeast,465087,2260668,2260668,0.2057298993040995,0.2057298993040995
+accepted_all,ALL,all available months,region,Midwest,403150,2260668,2260668,0.17833224515939536,0.17833224515939536
+accepted_all,ALL,all available months,region,South,811199,2260668,2260668,0.3588315489050139,0.3588315489050139
+accepted_all,ALL,all available months,region,West,581232,2260668,2260668,0.2571063066314912,0.2571063066314912
+accepted_all,ALL,all available months,region,Other US territory,0,2260668,2260668,0.0,0.0
+accepted_all,ALL,all available months,region,missing,0,2260668,2260668,0.0,
+accepted_all,ALL,all available months,region,invalid,0,2260668,2260668,0.0,
+accepted_all,ALL,all available months,zip_first_digit,0,201936,2260668,2260667,0.08932580989335895,0.089325849406392
+accepted_all,ALL,all available months,zip_first_digit,1,269724,2260668,2260667,0.1193116370913376,0.1193116898685211
+accepted_all,ALL,all available months,zip_first_digit,2,221492,2260668,2260667,0.09797635035308148,0.09797639369265797
+accepted_all,ALL,all available months,zip_first_digit,3,311580,2260668,2260667,0.13782651853346004,0.1378265795006518
+accepted_all,ALL,all available months,zip_first_digit,4,193279,2260668,2260667,0.08549641079539322,0.08549644861450183
+accepted_all,ALL,all available months,zip_first_digit,5,83868,2260668,2260667,0.037098769036408706,0.03709878544694995
+accepted_all,ALL,all available months,zip_first_digit,6,154052,2260668,2260667,0.06814445995608377,0.06814449009960334
+accepted_all,ALL,all available months,zip_first_digit,7,249811,2260668,2260667,0.11050317870647083,0.11050322758725632
+accepted_all,ALL,all available months,zip_first_digit,8,170622,2260668,2260667,0.07547415188784908,0.07547418527363826
+accepted_all,ALL,all available months,zip_first_digit,9,404303,2260668,2260667,0.17884227139942707,0.1788423505098274
+accepted_all,ALL,all available months,zip_first_digit,missing,1,2260668,2260667,4.4234712925560056e-07,
+accepted_all,ALL,all available months,zip_first_digit,invalid,0,2260668,2260667,0.0,
+accepted_all,2007,all available months,dti,"[0,10)",291,603,603,0.48258706467661694,0.48258706467661694
+accepted_all,2007,all available months,dti,"[10,20)",237,603,603,0.39303482587064675,0.39303482587064675
+accepted_all,2007,all available months,dti,"[20,30)",75,603,603,0.12437810945273632,0.12437810945273632
+accepted_all,2007,all available months,dti,"[30,40)",0,603,603,0.0,0.0
+accepted_all,2007,all available months,dti,"[40,50)",0,603,603,0.0,0.0
+accepted_all,2007,all available months,dti,"[50,100)",0,603,603,0.0,0.0
+accepted_all,2007,all available months,dti,100+,0,603,603,0.0,0.0
+accepted_all,2007,all available months,dti,missing,0,603,603,0.0,
+accepted_all,2007,all available months,dti,invalid,0,603,603,0.0,
+accepted_all,2007,all available months,employment,<1 year,184,603,603,0.30514096185737977,0.30514096185737977
+accepted_all,2007,all available months,employment,1-4 years,277,603,603,0.4593698175787728,0.4593698175787728
+accepted_all,2007,all available months,employment,5-9 years,85,603,603,0.14096185737976782,0.14096185737976782
+accepted_all,2007,all available months,employment,10+ years,57,603,603,0.0945273631840796,0.0945273631840796
+accepted_all,2007,all available months,employment,missing,0,603,603,0.0,
+accepted_all,2007,all available months,employment,invalid,0,603,603,0.0,
+accepted_all,2007,all available months,region,Northeast,220,603,603,0.3648424543946932,0.3648424543946932
+accepted_all,2007,all available months,region,Midwest,78,603,603,0.12935323383084577,0.12935323383084577
+accepted_all,2007,all available months,region,South,233,603,603,0.3864013266998342,0.3864013266998342
+accepted_all,2007,all available months,region,West,72,603,603,0.11940298507462686,0.11940298507462686
+accepted_all,2007,all available months,region,Other US territory,0,603,603,0.0,0.0
+accepted_all,2007,all available months,region,missing,0,603,603,0.0,
+accepted_all,2007,all available months,region,invalid,0,603,603,0.0,
+accepted_all,2007,all available months,zip_first_digit,0,119,603,603,0.19734660033167495,0.19734660033167495
+accepted_all,2007,all available months,zip_first_digit,1,102,603,603,0.1691542288557214,0.1691542288557214
+accepted_all,2007,all available months,zip_first_digit,2,83,603,603,0.13764510779436154,0.13764510779436154
+accepted_all,2007,all available months,zip_first_digit,3,133,603,603,0.22056384742951907,0.22056384742951907
+accepted_all,2007,all available months,zip_first_digit,4,22,603,603,0.03648424543946932,0.03648424543946932
+accepted_all,2007,all available months,zip_first_digit,5,22,603,603,0.03648424543946932,0.03648424543946932
+accepted_all,2007,all available months,zip_first_digit,6,38,603,603,0.06301824212271974,0.06301824212271974
+accepted_all,2007,all available months,zip_first_digit,7,15,603,603,0.024875621890547265,0.024875621890547265
+accepted_all,2007,all available months,zip_first_digit,8,50,603,603,0.08291873963515754,0.08291873963515754
+accepted_all,2007,all available months,zip_first_digit,9,19,603,603,0.03150912106135987,0.03150912106135987
+accepted_all,2007,all available months,zip_first_digit,missing,0,603,603,0.0,
+accepted_all,2007,all available months,zip_first_digit,invalid,0,603,603,0.0,
+accepted_all,2008,all available months,dti,"[0,10)",853,2393,2393,0.3564563309653155,0.3564563309653155
+accepted_all,2008,all available months,dti,"[10,20)",1043,2393,2393,0.4358545758462181,0.4358545758462181
+accepted_all,2008,all available months,dti,"[20,30)",497,2393,2393,0.20768909318846637,0.20768909318846637
+accepted_all,2008,all available months,dti,"[30,40)",0,2393,2393,0.0,0.0
+accepted_all,2008,all available months,dti,"[40,50)",0,2393,2393,0.0,0.0
+accepted_all,2008,all available months,dti,"[50,100)",0,2393,2393,0.0,0.0
+accepted_all,2008,all available months,dti,100+,0,2393,2393,0.0,0.0
+accepted_all,2008,all available months,dti,missing,0,2393,2393,0.0,
+accepted_all,2008,all available months,dti,invalid,0,2393,2393,0.0,
+accepted_all,2008,all available months,employment,<1 year,477,2393,2393,0.19933138320100294,0.19933138320100294
+accepted_all,2008,all available months,employment,1-4 years,987,2393,2393,0.4124529878813205,0.4124529878813205
+accepted_all,2008,all available months,employment,5-9 years,482,2393,2393,0.2014208106978688,0.2014208106978688
+accepted_all,2008,all available months,employment,10+ years,447,2393,2393,0.18679481821980778,0.18679481821980778
+accepted_all,2008,all available months,employment,missing,0,2393,2393,0.0,
+accepted_all,2008,all available months,employment,invalid,0,2393,2393,0.0,
+accepted_all,2008,all available months,region,Northeast,494,2393,2393,0.20643543669034684,0.20643543669034684
+accepted_all,2008,all available months,region,Midwest,365,2393,2393,0.1525282072712077,0.1525282072712077
+accepted_all,2008,all available months,region,South,786,2393,2393,0.328458002507313,0.328458002507313
+accepted_all,2008,all available months,region,West,748,2393,2393,0.31257835353113245,0.31257835353113245
+accepted_all,2008,all available months,region,Other US territory,0,2393,2393,0.0,0.0
+accepted_all,2008,all available months,region,missing,0,2393,2393,0.0,
+accepted_all,2008,all available months,region,invalid,0,2393,2393,0.0,
+accepted_all,2008,all available months,zip_first_digit,0,233,2393,2393,0.09736732135394902,0.09736732135394902
+accepted_all,2008,all available months,zip_first_digit,1,269,2393,2393,0.1124111993313832,0.1124111993313832
+accepted_all,2008,all available months,zip_first_digit,2,233,2393,2393,0.09736732135394902,0.09736732135394902
+accepted_all,2008,all available months,zip_first_digit,3,320,2393,2393,0.13372335979941496,0.13372335979941496
+accepted_all,2008,all available months,zip_first_digit,4,142,2393,2393,0.05933974091099039,0.05933974091099039
+accepted_all,2008,all available months,zip_first_digit,5,85,2393,2393,0.0355202674467196,0.0355202674467196
+accepted_all,2008,all available months,zip_first_digit,6,162,2393,2393,0.06769745089845382,0.06769745089845382
+accepted_all,2008,all available months,zip_first_digit,7,211,2393,2393,0.08817384036773925,0.08817384036773925
+accepted_all,2008,all available months,zip_first_digit,8,190,2393,2393,0.07939824488090264,0.07939824488090264
+accepted_all,2008,all available months,zip_first_digit,9,548,2393,2393,0.22900125365649812,0.22900125365649812
+accepted_all,2008,all available months,zip_first_digit,missing,0,2393,2393,0.0,
+accepted_all,2008,all available months,zip_first_digit,invalid,0,2393,2393,0.0,
+accepted_all,2009,all available months,dti,"[0,10)",2005,5281,5281,0.37966294262450295,0.37966294262450295
+accepted_all,2009,all available months,dti,"[10,20)",2443,5281,5281,0.46260177996591556,0.46260177996591556
+accepted_all,2009,all available months,dti,"[20,30)",833,5281,5281,0.15773527740958151,0.15773527740958151
+accepted_all,2009,all available months,dti,"[30,40)",0,5281,5281,0.0,0.0
+accepted_all,2009,all available months,dti,"[40,50)",0,5281,5281,0.0,0.0
+accepted_all,2009,all available months,dti,"[50,100)",0,5281,5281,0.0,0.0
+accepted_all,2009,all available months,dti,100+,0,5281,5281,0.0,0.0
+accepted_all,2009,all available months,dti,missing,0,5281,5281,0.0,
+accepted_all,2009,all available months,dti,invalid,0,5281,5281,0.0,
+accepted_all,2009,all available months,employment,<1 year,910,5281,5281,0.1723158492709714,0.1723158492709714
+accepted_all,2009,all available months,employment,1-4 years,2390,5281,5281,0.45256580193145235,0.45256580193145235
+accepted_all,2009,all available months,employment,5-9 years,1133,5281,5281,0.2145427002461655,0.2145427002461655
+accepted_all,2009,all available months,employment,10+ years,848,5281,5281,0.1605756485514107,0.1605756485514107
+accepted_all,2009,all available months,employment,missing,0,5281,5281,0.0,
+accepted_all,2009,all available months,employment,invalid,0,5281,5281,0.0,
+accepted_all,2009,all available months,region,Northeast,1346,5281,5281,0.2548759704601401,0.2548759704601401
+accepted_all,2009,all available months,region,Midwest,786,5281,5281,0.14883544783185002,0.14883544783185002
+accepted_all,2009,all available months,region,South,1662,5281,5281,0.31471312251467526,0.31471312251467526
+accepted_all,2009,all available months,region,West,1487,5281,5281,0.2815754591933346,0.2815754591933346
+accepted_all,2009,all available months,region,Other US territory,0,5281,5281,0.0,0.0
+accepted_all,2009,all available months,region,missing,0,5281,5281,0.0,
+accepted_all,2009,all available months,region,invalid,0,5281,5281,0.0,
+accepted_all,2009,all available months,zip_first_digit,0,592,5281,5281,0.11209998106419239,0.11209998106419239
+accepted_all,2009,all available months,zip_first_digit,1,774,5281,5281,0.14656315091838668,0.14656315091838668
+accepted_all,2009,all available months,zip_first_digit,2,458,5281,5281,0.08672599886385154,0.08672599886385154
+accepted_all,2009,all available months,zip_first_digit,3,661,5281,5281,0.1251656883166067,0.1251656883166067
+accepted_all,2009,all available months,zip_first_digit,4,352,5281,5281,0.0666540427949252,0.0666540427949252
+accepted_all,2009,all available months,zip_first_digit,5,154,5281,5281,0.029161143722779777,0.029161143722779777
+accepted_all,2009,all available months,zip_first_digit,6,321,5281,5281,0.06078394243514486,0.06078394243514486
+accepted_all,2009,all available months,zip_first_digit,7,491,5281,5281,0.09297481537587578,0.09297481537587578
+accepted_all,2009,all available months,zip_first_digit,8,390,5281,5281,0.07384964968755918,0.07384964968755918
+accepted_all,2009,all available months,zip_first_digit,9,1088,5281,5281,0.2060215868206779,0.2060215868206779
+accepted_all,2009,all available months,zip_first_digit,missing,0,5281,5281,0.0,
+accepted_all,2009,all available months,zip_first_digit,invalid,0,5281,5281,0.0,
+accepted_all,2010,all available months,dti,"[0,10)",4213,12537,12537,0.3360453058945521,0.3360453058945521
+accepted_all,2010,all available months,dti,"[10,20)",6077,12537,12537,0.48472521336842944,0.48472521336842944
+accepted_all,2010,all available months,dti,"[20,30)",2247,12537,12537,0.17922948073701842,0.17922948073701842
+accepted_all,2010,all available months,dti,"[30,40)",0,12537,12537,0.0,0.0
+accepted_all,2010,all available months,dti,"[40,50)",0,12537,12537,0.0,0.0
+accepted_all,2010,all available months,dti,"[50,100)",0,12537,12537,0.0,0.0
+accepted_all,2010,all available months,dti,100+,0,12537,12537,0.0,0.0
+accepted_all,2010,all available months,dti,missing,0,12537,12537,0.0,
+accepted_all,2010,all available months,dti,invalid,0,12537,12537,0.0,
+accepted_all,2010,all available months,employment,<1 year,1383,12537,12184,0.11031347212251735,0.11350952068286277
+accepted_all,2010,all available months,employment,1-4 years,5018,12537,12184,0.40025524447635,0.4118516086671044
+accepted_all,2010,all available months,employment,5-9 years,3117,12537,12184,0.24862407274467577,0.2558273145108339
+accepted_all,2010,all available months,employment,10+ years,2666,12537,12184,0.21265055435909708,0.21881155613919895
+accepted_all,2010,all available months,employment,missing,353,12537,12184,0.028156656297359816,
+accepted_all,2010,all available months,employment,invalid,0,12537,12184,0.0,
+accepted_all,2010,all available months,region,Northeast,3259,12537,12537,0.2599505463827072,0.2599505463827072
+accepted_all,2010,all available months,region,Midwest,1778,12537,12537,0.14182021217197097,0.14182021217197097
+accepted_all,2010,all available months,region,South,3986,12537,12537,0.3179389008534737,0.3179389008534737
+accepted_all,2010,all available months,region,West,3514,12537,12537,0.28029034059184815,0.28029034059184815
+accepted_all,2010,all available months,region,Other US territory,0,12537,12537,0.0,0.0
+accepted_all,2010,all available months,region,missing,0,12537,12537,0.0,
+accepted_all,2010,all available months,region,invalid,0,12537,12537,0.0,
+accepted_all,2010,all available months,zip_first_digit,0,1479,12537,12537,0.11797080641301746,0.11797080641301746
+accepted_all,2010,all available months,zip_first_digit,1,1825,12537,12537,0.14556911541836165,0.14556911541836165
+accepted_all,2010,all available months,zip_first_digit,2,1181,12537,12537,0.09420116455292335,0.09420116455292335
+accepted_all,2010,all available months,zip_first_digit,3,1478,12537,12537,0.11789104251415809,0.11789104251415809
+accepted_all,2010,all available months,zip_first_digit,4,730,12537,12537,0.05822764616734466,0.05822764616734466
+accepted_all,2010,all available months,zip_first_digit,5,404,12537,12537,0.032224615139188006,0.032224615139188006
+accepted_all,2010,all available months,zip_first_digit,6,772,12537,12537,0.06157772991943846,0.06157772991943846
+accepted_all,2010,all available months,zip_first_digit,7,1182,12537,12537,0.09428092845178272,0.09428092845178272
+accepted_all,2010,all available months,zip_first_digit,8,822,12537,12537,0.06556592486240727,0.06556592486240727
+accepted_all,2010,all available months,zip_first_digit,9,2664,12537,12537,0.21249102656137833,0.21249102656137833
+accepted_all,2010,all available months,zip_first_digit,missing,0,12537,12537,0.0,
+accepted_all,2010,all available months,zip_first_digit,invalid,0,12537,12537,0.0,
+accepted_all,2011,all available months,dti,"[0,10)",6688,21721,21721,0.3079047925970259,0.3079047925970259
+accepted_all,2011,all available months,dti,"[10,20)",10466,21721,21721,0.48183785276920954,0.48183785276920954
+accepted_all,2011,all available months,dti,"[20,30)",4567,21721,21721,0.21025735463376455,0.21025735463376455
+accepted_all,2011,all available months,dti,"[30,40)",0,21721,21721,0.0,0.0
+accepted_all,2011,all available months,dti,"[40,50)",0,21721,21721,0.0,0.0
+accepted_all,2011,all available months,dti,"[50,100)",0,21721,21721,0.0,0.0
+accepted_all,2011,all available months,dti,100+,0,21721,21721,0.0,0.0
+accepted_all,2011,all available months,dti,missing,0,21721,21721,0.0,
+accepted_all,2011,all available months,dti,invalid,0,21721,21721,0.0,
+accepted_all,2011,all available months,employment,<1 year,2108,21721,20962,0.09704893881497169,0.10056292338517317
+accepted_all,2011,all available months,employment,1-4 years,7679,21721,20962,0.35352884305510796,0.3663295487071844
+accepted_all,2011,all available months,employment,5-9 years,5824,21721,20962,0.26812761843377375,0.27783608434309703
+accepted_all,2011,all available months,employment,10+ years,5351,21721,20962,0.2463514571152341,0.25527144356454534
+accepted_all,2011,all available months,employment,missing,759,21721,20962,0.03494314258091248,
+accepted_all,2011,all available months,employment,invalid,0,21721,20962,0.0,
+accepted_all,2011,all available months,region,Northeast,5095,21721,21721,0.23456562773352976,0.23456562773352976
+accepted_all,2011,all available months,region,Midwest,3130,21721,21721,0.1441001795497445,0.1441001795497445
+accepted_all,2011,all available months,region,South,7273,21721,21721,0.3348372542700612,0.3348372542700612
+accepted_all,2011,all available months,region,West,6223,21721,21721,0.2864969384466645,0.2864969384466645
+accepted_all,2011,all available months,region,Other US territory,0,21721,21721,0.0,0.0
+accepted_all,2011,all available months,region,missing,0,21721,21721,0.0,
+accepted_all,2011,all available months,region,invalid,0,21721,21721,0.0,
+accepted_all,2011,all available months,zip_first_digit,0,2282,21721,21721,0.10505961972284886,0.10505961972284886
+accepted_all,2011,all available months,zip_first_digit,1,2869,21721,21721,0.13208415818792874,0.13208415818792874
+accepted_all,2011,all available months,zip_first_digit,2,2389,21721,21721,0.10998572809723309,0.10998572809723309
+accepted_all,2011,all available months,zip_first_digit,3,2576,21721,21721,0.11859490815339993,0.11859490815339993
+accepted_all,2011,all available months,zip_first_digit,4,1266,21721,21721,0.058284609364209754,0.058284609364209754
+accepted_all,2011,all available months,zip_first_digit,5,679,21721,21721,0.031260070899129876,0.031260070899129876
+accepted_all,2011,all available months,zip_first_digit,6,1439,21721,21721,0.06624925187606463,0.06624925187606463
+accepted_all,2011,all available months,zip_first_digit,7,2048,21721,21721,0.09428663505363473,0.09428663505363473
+accepted_all,2011,all available months,zip_first_digit,8,1440,21721,21721,0.06629529027208692,0.06629529027208692
+accepted_all,2011,all available months,zip_first_digit,9,4733,21721,21721,0.21789972837346347,0.21789972837346347
+accepted_all,2011,all available months,zip_first_digit,missing,0,21721,21721,0.0,
+accepted_all,2011,all available months,zip_first_digit,invalid,0,21721,21721,0.0,
+accepted_all,2012,all available months,dti,"[0,10)",11258,53367,53367,0.2109543350759833,0.2109543350759833
+accepted_all,2012,all available months,dti,"[10,20)",24074,53367,53367,0.45110274139449474,0.45110274139449474
+accepted_all,2012,all available months,dti,"[20,30)",15564,53367,53367,0.29164090168081397,0.29164090168081397
+accepted_all,2012,all available months,dti,"[30,40)",2471,53367,53367,0.046302021848708005,0.046302021848708005
+accepted_all,2012,all available months,dti,"[40,50)",0,53367,53367,0.0,0.0
+accepted_all,2012,all available months,dti,"[50,100)",0,53367,53367,0.0,0.0
+accepted_all,2012,all available months,dti,100+,0,53367,53367,0.0,0.0
+accepted_all,2012,all available months,dti,missing,0,53367,53367,0.0,
+accepted_all,2012,all available months,dti,invalid,0,53367,53367,0.0,
+accepted_all,2012,all available months,employment,<1 year,4140,53367,51442,0.07757603013097981,0.08047898604253334
+accepted_all,2012,all available months,employment,1-4 years,16391,53367,51442,0.3071373695354807,0.3186306908751604
+accepted_all,2012,all available months,employment,5-9 years,15515,53367,51442,0.2907227312758821,0.30160180397340697
+accepted_all,2012,all available months,employment,10+ years,15396,53367,51442,0.2884928888639047,0.29928851910889936
+accepted_all,2012,all available months,employment,missing,1925,53367,51442,0.0360709801937527,
+accepted_all,2012,all available months,employment,invalid,0,53367,51442,0.0,
+accepted_all,2012,all available months,region,Northeast,11813,53367,53367,0.2213540202747016,0.2213540202747016
+accepted_all,2012,all available months,region,Midwest,7795,53367,53367,0.1460640470702869,0.1460640470702869
+accepted_all,2012,all available months,region,South,18157,53367,53367,0.34022898045608707,0.34022898045608707
+accepted_all,2012,all available months,region,West,15602,53367,53367,0.29235295219892443,0.29235295219892443
+accepted_all,2012,all available months,region,Other US territory,0,53367,53367,0.0,0.0
+accepted_all,2012,all available months,region,missing,0,53367,53367,0.0,
+accepted_all,2012,all available months,region,invalid,0,53367,53367,0.0,
+accepted_all,2012,all available months,zip_first_digit,0,4964,53367,53367,0.09301628347105889,0.09301628347105889
+accepted_all,2012,all available months,zip_first_digit,1,6970,53367,53367,0.13060505555867857,0.13060505555867857
+accepted_all,2012,all available months,zip_first_digit,2,5467,53367,53367,0.10244158375025765,0.10244158375025765
+accepted_all,2012,all available months,zip_first_digit,3,6324,53367,53367,0.11850019675080106,0.11850019675080106
+accepted_all,2012,all available months,zip_first_digit,4,3248,53367,53367,0.06086158112691364,0.06086158112691364
+accepted_all,2012,all available months,zip_first_digit,5,1774,53367,53367,0.03324151629284015,0.03324151629284015
+accepted_all,2012,all available months,zip_first_digit,6,3393,53367,53367,0.06357861599865085,0.06357861599865085
+accepted_all,2012,all available months,zip_first_digit,7,5790,53367,53367,0.10849401315419642,0.10849401315419642
+accepted_all,2012,all available months,zip_first_digit,8,3772,53367,53367,0.07068038300822606,0.07068038300822606
+accepted_all,2012,all available months,zip_first_digit,9,11665,53367,53367,0.2185807708883767,0.2185807708883767
+accepted_all,2012,all available months,zip_first_digit,missing,0,53367,53367,0.0,
+accepted_all,2012,all available months,zip_first_digit,invalid,0,53367,53367,0.0,
+accepted_all,2013,all available months,dti,"[0,10)",25706,134814,134814,0.1906775260729598,0.1906775260729598
+accepted_all,2013,all available months,dti,"[10,20)",60555,134814,134814,0.44917441808714226,0.44917441808714226
+accepted_all,2013,all available months,dti,"[20,30)",41497,134814,134814,0.30780927796816354,0.30780927796816354
+accepted_all,2013,all available months,dti,"[30,40)",7056,134814,134814,0.05233877787173439,0.05233877787173439
+accepted_all,2013,all available months,dti,"[40,50)",0,134814,134814,0.0,0.0
+accepted_all,2013,all available months,dti,"[50,100)",0,134814,134814,0.0,0.0
+accepted_all,2013,all available months,dti,100+,0,134814,134814,0.0,0.0
+accepted_all,2013,all available months,dti,missing,0,134814,134814,0.0,
+accepted_all,2013,all available months,dti,invalid,0,134814,134814,0.0,
+accepted_all,2013,all available months,employment,<1 year,9084,134814,128852,0.06738172593350839,0.07049948778443485
+accepted_all,2013,all available months,employment,1-4 years,36003,134814,128852,0.26705683385998485,0.2794135907863285
+accepted_all,2013,all available months,employment,5-9 years,37962,134814,128852,0.2815879656415506,0.294617080060845
+accepted_all,2013,all available months,employment,10+ years,45803,134814,128852,0.33974958090406043,0.35546984136839166
+accepted_all,2013,all available months,employment,missing,5962,134814,128852,0.044223893660895755,
+accepted_all,2013,all available months,employment,invalid,0,134814,128852,0.0,
+accepted_all,2013,all available months,region,Northeast,27306,134814,134814,0.20254572967199252,0.20254572967199252
+accepted_all,2013,all available months,region,Midwest,22949,134814,134814,0.1702271277463765,0.1702271277463765
+accepted_all,2013,all available months,region,South,46135,134814,134814,0.3422122331508597,0.3422122331508597
+accepted_all,2013,all available months,region,West,38424,134814,134814,0.2850149094307713,0.2850149094307713
+accepted_all,2013,all available months,region,Other US territory,0,134814,134814,0.0,0.0
+accepted_all,2013,all available months,region,missing,0,134814,134814,0.0,
+accepted_all,2013,all available months,region,invalid,0,134814,134814,0.0,
+accepted_all,2013,all available months,zip_first_digit,0,11567,134814,134814,0.08579969439375733,0.08579969439375733
+accepted_all,2013,all available months,zip_first_digit,1,16101,134814,134814,0.11943121634251636,0.11943121634251636
+accepted_all,2013,all available months,zip_first_digit,2,13608,134814,134814,0.10093907160977346,0.10093907160977346
+accepted_all,2013,all available months,zip_first_digit,3,16789,134814,134814,0.12453454389010044,0.12453454389010044
+accepted_all,2013,all available months,zip_first_digit,4,11203,134814,134814,0.08309967807497738,0.08309967807497738
+accepted_all,2013,all available months,zip_first_digit,5,4727,134814,134814,0.035063124007892355,0.035063124007892355
+accepted_all,2013,all available months,zip_first_digit,6,8664,134814,134814,0.0642663224887623,0.0642663224887623
+accepted_all,2013,all available months,zip_first_digit,7,14143,134814,134814,0.10490750218820004,0.10490750218820004
+accepted_all,2013,all available months,zip_first_digit,8,10176,134814,134814,0.07548177488984824,0.07548177488984824
+accepted_all,2013,all available months,zip_first_digit,9,27836,134814,134814,0.20647707211417213,0.20647707211417213
+accepted_all,2013,all available months,zip_first_digit,missing,0,134814,134814,0.0,
+accepted_all,2013,all available months,zip_first_digit,invalid,0,134814,134814,0.0,
+accepted_all,2014,all available months,dti,"[0,10)",40305,235629,235629,0.17105279910367568,0.17105279910367568
+accepted_all,2014,all available months,dti,"[10,20)",102268,235629,235629,0.4340212792143582,0.4340212792143582
+accepted_all,2014,all available months,dti,"[20,30)",74453,235629,235629,0.3159755378158037,0.3159755378158037
+accepted_all,2014,all available months,dti,"[30,40)",18603,235629,235629,0.07895038386616249,0.07895038386616249
+accepted_all,2014,all available months,dti,"[40,50)",0,235629,235629,0.0,0.0
+accepted_all,2014,all available months,dti,"[50,100)",0,235629,235629,0.0,0.0
+accepted_all,2014,all available months,dti,100+,0,235629,235629,0.0,0.0
+accepted_all,2014,all available months,dti,missing,0,235629,235629,0.0,
+accepted_all,2014,all available months,dti,invalid,0,235629,235629,0.0,
+accepted_all,2014,all available months,employment,<1 year,17982,235629,223610,0.07631488484015125,0.0804167971020974
+accepted_all,2014,all available months,employment,1-4 years,66875,235629,223610,0.283814810570855,0.2990698090425294
+accepted_all,2014,all available months,employment,5-9 years,59248,235629,223610,0.2514461292964788,0.26496131657797056
+accepted_all,2014,all available months,employment,10+ years,79505,235629,223610,0.3374160226457694,0.3555520772774026
+accepted_all,2014,all available months,employment,missing,12019,235629,223610,0.05100815264674552,
+accepted_all,2014,all available months,employment,invalid,0,235629,223610,0.0,
+accepted_all,2014,all available months,region,Northeast,48669,235629,235629,0.20654927873903467,0.20654927873903467
+accepted_all,2014,all available months,region,Midwest,41825,235629,235629,0.17750361797571607,0.17750361797571607
+accepted_all,2014,all available months,region,South,84011,235629,235629,0.35653930543354173,0.35653930543354173
+accepted_all,2014,all available months,region,West,61124,235629,235629,0.25940779785170753,0.25940779785170753
+accepted_all,2014,all available months,region,Other US territory,0,235629,235629,0.0,0.0
+accepted_all,2014,all available months,region,missing,0,235629,235629,0.0,
+accepted_all,2014,all available months,region,invalid,0,235629,235629,0.0,
+accepted_all,2014,all available months,zip_first_digit,0,20304,235629,235629,0.08616935945914976,0.08616935945914976
+accepted_all,2014,all available months,zip_first_digit,1,28998,235629,235629,0.12306634582330697,0.12306634582330697
+accepted_all,2014,all available months,zip_first_digit,2,23913,235629,235629,0.1014858103204614,0.1014858103204614
+accepted_all,2014,all available months,zip_first_digit,3,31426,235629,235629,0.13337068017943463,0.13337068017943463
+accepted_all,2014,all available months,zip_first_digit,4,20802,235629,235629,0.08828285143169984,0.08828285143169984
+accepted_all,2014,all available months,zip_first_digit,5,8618,235629,235629,0.03657444542055519,0.03657444542055519
+accepted_all,2014,all available months,zip_first_digit,6,15521,235629,235629,0.06587049981114379,0.06587049981114379
+accepted_all,2014,all available months,zip_first_digit,7,25657,235629,235629,0.10888727618417088,0.10888727618417088
+accepted_all,2014,all available months,zip_first_digit,8,17264,235629,235629,0.07326772171506903,0.07326772171506903
+accepted_all,2014,all available months,zip_first_digit,9,43126,235629,235629,0.1830250096550085,0.1830250096550085
+accepted_all,2014,all available months,zip_first_digit,missing,0,235629,235629,0.0,
+accepted_all,2014,all available months,zip_first_digit,invalid,0,235629,235629,0.0,
+accepted_all,2015,all available months,dti,"[0,10)",66475,421095,421093,0.15786224011208871,0.15786298988584468
+accepted_all,2015,all available months,dti,"[10,20)",168313,421095,421093,0.3997031548700412,0.399705053278017
+accepted_all,2015,all available months,dti,"[20,30)",133191,421095,421093,0.316296797634738,0.316298299900497
+accepted_all,2015,all available months,dti,"[30,40)",53026,421095,421093,0.12592407888956172,0.12592467697159535
+accepted_all,2015,all available months,dti,"[40,50)",46,421095,421093,0.00010923900782483762,0.00010923952666038143
+accepted_all,2015,all available months,dti,"[50,100)",33,421095,421093,7.836711430912265e-05,7.836748651723017e-05
+accepted_all,2015,all available months,dti,100+,9,421095,421093,2.1372849357033448e-05,2.1372950868335497e-05
+accepted_all,2015,all available months,dti,missing,2,421095,421093,4.749522079340767e-06,
+accepted_all,2015,all available months,dti,invalid,0,421095,421093,0.0,
+accepted_all,2015,all available months,employment,<1 year,34340,421095,397278,0.08154929410228096,0.08643821203288378
+accepted_all,2015,all available months,employment,1-4 years,122906,421095,397278,0.29187238034172813,0.3093702646509497
+accepted_all,2015,all available months,employment,5-9 years,98511,421095,397278,0.2339400847789691,0.24796490115234168
+accepted_all,2015,all available months,employment,10+ years,141521,421095,397278,0.3360785570951923,0.35622662216382484
+accepted_all,2015,all available months,employment,missing,23817,421095,397278,0.056559683681829516,
+accepted_all,2015,all available months,employment,invalid,0,421095,397278,0.0,
+accepted_all,2015,all available months,region,Northeast,85174,421095,421095,0.2022678967928852,0.2022678967928852
+accepted_all,2015,all available months,region,Midwest,76331,421095,421095,0.18126788491908002,0.18126788491908002
+accepted_all,2015,all available months,region,South,152684,421095,421095,0.3625880145810328,0.3625880145810328
+accepted_all,2015,all available months,region,West,106906,421095,421095,0.253876203707002,0.253876203707002
+accepted_all,2015,all available months,region,Other US territory,0,421095,421095,0.0,0.0
+accepted_all,2015,all available months,region,missing,0,421095,421095,0.0,
+accepted_all,2015,all available months,region,invalid,0,421095,421095,0.0,
+accepted_all,2015,all available months,zip_first_digit,0,36399,421095,421095,0.08643892708296227,0.08643892708296227
+accepted_all,2015,all available months,zip_first_digit,1,50035,421095,421095,0.11882116861990762,0.11882116861990762
+accepted_all,2015,all available months,zip_first_digit,2,42168,421095,421095,0.10013892352082071,0.10013892352082071
+accepted_all,2015,all available months,zip_first_digit,3,58230,421095,421095,0.13828233534000642,0.13828233534000642
+accepted_all,2015,all available months,zip_first_digit,4,37219,421095,421095,0.08838623113549199,0.08838623113549199
+accepted_all,2015,all available months,zip_first_digit,5,15943,421095,421095,0.03786081525546492,0.03786081525546492
+accepted_all,2015,all available months,zip_first_digit,6,28447,421095,421095,0.06755482729550338,0.06755482729550338
+accepted_all,2015,all available months,zip_first_digit,7,46907,421095,421095,0.11139291608781866,0.11139291608781866
+accepted_all,2015,all available months,zip_first_digit,8,30784,421095,421095,0.07310464384521308,0.07310464384521308
+accepted_all,2015,all available months,zip_first_digit,9,74963,421095,421095,0.17801921181681093,0.17801921181681093
+accepted_all,2015,all available months,zip_first_digit,missing,0,421095,421095,0.0,
+accepted_all,2015,all available months,zip_first_digit,invalid,0,421095,421095,0.0,
+accepted_all,2016,all available months,dti,"[0,10)",72086,434407,434343,0.16594115656515665,0.16596560782607295
+accepted_all,2016,all available months,dti,"[10,20)",177077,434407,434343,0.407629250909861,0.40768931466605884
+accepted_all,2016,all available months,dti,"[20,30)",136769,434407,434343,0.31484069087284505,0.3148870823289428
+accepted_all,2016,all available months,dti,"[30,40)",44669,434407,434343,0.10282753270550428,0.10284268423803307
+accepted_all,2016,all available months,dti,"[40,50)",3086,434407,434343,0.007103937091253134,0.0071049838491698955
+accepted_all,2016,all available months,dti,"[50,100)",529,434407,434343,0.0012177520159665936,0.00121793145048959
+accepted_all,2016,all available months,dti,100+,127,434407,434343,0.00029235256337950354,0.00029239564123285054
+accepted_all,2016,all available months,dti,missing,63,434407,434343,0.00014502528734573798,
+accepted_all,2016,all available months,dti,invalid,1,434407,434343,2.3019886880275872e-06,
+accepted_all,2016,all available months,employment,<1 year,31918,434407,406193,0.07347487494446452,0.07857840977072475
+accepted_all,2016,all available months,employment,1-4 years,129311,434407,406193,0.2976724592375353,0.31834866676678325
+accepted_all,2016,all available months,employment,5-9 years,94992,434407,406193,0.21867050945311656,0.23385927379349225
+accepted_all,2016,all available months,employment,10+ years,149972,434407,406193,0.34523384752087327,0.3692136496689997
+accepted_all,2016,all available months,employment,missing,28214,434407,406193,0.06494830884401034,
+accepted_all,2016,all available months,employment,invalid,0,434407,406193,0.0,
+accepted_all,2016,all available months,region,Northeast,88851,434407,434407,0.20453399691993915,0.20453399691993915
+accepted_all,2016,all available months,region,Midwest,80030,434407,434407,0.18422815470284779,0.18422815470284779
+accepted_all,2016,all available months,region,South,157805,434407,434407,0.3632653249141934,0.3632653249141934
+accepted_all,2016,all available months,region,West,107721,434407,434407,0.2479725234630197,0.2479725234630197
+accepted_all,2016,all available months,region,Other US territory,0,434407,434407,0.0,0.0
+accepted_all,2016,all available months,region,missing,0,434407,434407,0.0,
+accepted_all,2016,all available months,region,invalid,0,434407,434407,0.0,
+accepted_all,2016,all available months,zip_first_digit,0,38872,434407,434407,0.08948290428100836,0.08948290428100836
+accepted_all,2016,all available months,zip_first_digit,1,51260,434407,434407,0.11799994014829411,0.11799994014829411
+accepted_all,2016,all available months,zip_first_digit,2,41282,434407,434407,0.09503069701915484,0.09503069701915484
+accepted_all,2016,all available months,zip_first_digit,3,61650,434407,434407,0.14191760261690073,0.14191760261690073
+accepted_all,2016,all available months,zip_first_digit,4,38471,434407,434407,0.0885598068171093,0.0885598068171093
+accepted_all,2016,all available months,zip_first_digit,5,16596,434407,434407,0.03820380426650583,0.03820380426650583
+accepted_all,2016,all available months,zip_first_digit,6,30322,434407,434407,0.0698009009983725,0.0698009009983725
+accepted_all,2016,all available months,zip_first_digit,7,49414,434407,434407,0.11375046903019519,0.11375046903019519
+accepted_all,2016,all available months,zip_first_digit,8,32643,434407,434407,0.07514381674328452,0.07514381674328452
+accepted_all,2016,all available months,zip_first_digit,9,73897,434407,434407,0.1701100580791746,0.1701100580791746
+accepted_all,2016,all available months,zip_first_digit,missing,0,434407,434407,0.0,
+accepted_all,2016,all available months,zip_first_digit,invalid,0,434407,434407,0.0,
+accepted_all,2017,all available months,dti,"[0,10)",79297,443579,443064,0.17876635278045175,0.17897414369030207
+accepted_all,2017,all available months,dti,"[10,20)",178382,443579,443064,0.40214257212356763,0.4026100066807504
+accepted_all,2017,all available months,dti,"[20,30)",135754,443579,443064,0.3060424411435167,0.3063981727244822
+accepted_all,2017,all available months,dti,"[30,40)",41010,443579,443064,0.09245252818550924,0.09255999133308054
+accepted_all,2017,all available months,dti,"[40,50)",3952,443579,443064,0.008909348729313154,0.008919704602495351
+accepted_all,2017,all available months,dti,"[50,100)",3817,443579,443064,0.008605006098124573,0.008615008215517398
+accepted_all,2017,all available months,dti,100+,852,443579,443064,0.0019207401612790507,0.0019229727533719733
+accepted_all,2017,all available months,dti,missing,514,443579,443064,0.0011587563883772676,
+accepted_all,2017,all available months,dti,invalid,1,443579,443064,2.2543898606561626e-06,
+accepted_all,2017,all available months,employment,<1 year,43835,443579,411708,0.0988211795418629,0.10647109116169713
+accepted_all,2017,all available months,employment,1-4 years,131796,443579,411708,0.29711956607503964,0.3201200851088636
+accepted_all,2017,all available months,employment,5-9 years,90020,443579,411708,0.20294017525626776,0.2186501112438913
+accepted_all,2017,all available months,employment,10+ years,146057,443579,411708,0.3292694198778572,0.354758712485548
+accepted_all,2017,all available months,employment,missing,31871,443579,411708,0.07184965924897256,
+accepted_all,2017,all available months,employment,invalid,0,443579,411708,0.0,
+accepted_all,2017,all available months,region,Northeast,92824,443579,443579,0.20926148442554765,0.20926148442554765
+accepted_all,2017,all available months,region,Midwest,80523,443579,443579,0.1815302347496162,0.1815302347496162
+accepted_all,2017,all available months,region,South,158166,443579,443579,0.35656782670054266,0.35656782670054266
+accepted_all,2017,all available months,region,West,112066,443579,443579,0.25264045412429353,0.25264045412429353
+accepted_all,2017,all available months,region,Other US territory,0,443579,443579,0.0,0.0
+accepted_all,2017,all available months,region,missing,0,443579,443579,0.0,
+accepted_all,2017,all available months,region,invalid,0,443579,443579,0.0,
+accepted_all,2017,all available months,zip_first_digit,0,40641,443579,443578,0.0916206583269271,0.09162086487607592
+accepted_all,2017,all available months,zip_first_digit,1,53476,443579,443578,0.12055575218844895,0.12055602396872703
+accepted_all,2017,all available months,zip_first_digit,2,41797,443579,443578,0.09422673300584564,0.094226945430116
+accepted_all,2017,all available months,zip_first_digit,3,61310,443579,443578,0.13821664235682934,0.1382169539517289
+accepted_all,2017,all available months,zip_first_digit,4,38048,443579,443578,0.08577502541824568,0.08577521878902922
+accepted_all,2017,all available months,zip_first_digit,5,16828,443579,443578,0.037936872575121905,0.03793695809981559
+accepted_all,2017,all available months,zip_first_digit,6,31150,443579,443578,0.07022424415943947,0.07022440247262038
+accepted_all,2017,all available months,zip_first_digit,7,49488,443579,443578,0.11156524542415218,0.11156549693627728
+accepted_all,2017,all available months,zip_first_digit,8,33775,443579,443578,0.0761420175436619,0.07614218919784119
+accepted_all,2017,all available months,zip_first_digit,9,77065,443579,443578,0.17373455461146717,0.1737349462777685
+accepted_all,2017,all available months,zip_first_digit,missing,1,443579,443578,2.2543898606561626e-06,
+accepted_all,2017,all available months,zip_first_digit,invalid,0,443579,443578,0.0,
+accepted_all,2018,all available months,dti,"[0,10)",98671,495242,494110,0.19923794831617675,0.19969440003238145
+accepted_all,2018,all available months,dti,"[10,20)",191371,495242,494110,0.3864191647719701,0.38730444637833683
+accepted_all,2018,all available months,dti,"[20,30)",137323,495242,494110,0.2772846406403334,0.2779198963793487
+accepted_all,2018,all available months,dti,"[30,40)",51999,495242,494110,0.10499715290706362,0.10523770010726356
+accepted_all,2018,all available months,dti,"[40,50)",6362,495242,494110,0.012846244866146248,0.01287567545688207
+accepted_all,2018,all available months,dti,"[50,100)",6805,495242,494110,0.013740757044030999,0.01377223695128615
+accepted_all,2018,all available months,dti,100+,1579,495242,494110,0.0031883402457788313,0.0031956446945012244
+accepted_all,2018,all available months,dti,missing,1132,495242,494110,0.002285751208500087,
+accepted_all,2018,all available months,dti,invalid,0,495242,494110,0.0,
+accepted_all,2018,all available months,employment,<1 year,43627,495242,453255,0.08809228619543577,0.09625266130544616
+accepted_all,2018,all available months,employment,1-4 years,149805,495242,453255,0.3024884803792893,0.3305093159479763
+accepted_all,2018,all available months,employment,5-9 years,99441,495242,453255,0.20079274374952044,0.21939305688850647
+accepted_all,2018,all available months,employment,10+ years,160382,495242,453255,0.32384571583185595,0.35384496585807107
+accepted_all,2018,all available months,employment,missing,41987,495242,453255,0.08478077384389854,
+accepted_all,2018,all available months,employment,invalid,0,495242,453255,0.0,
+accepted_all,2018,all available months,region,Northeast,100036,495242,495242,0.20199417658437693,0.20199417658437693
+accepted_all,2018,all available months,region,Midwest,87560,495242,495242,0.176802452134512,0.176802452134512
+accepted_all,2018,all available months,region,South,180301,495242,495242,0.3640664563990938,0.3640664563990938
+accepted_all,2018,all available months,region,West,127345,495242,495242,0.2571369148820173,0.2571369148820173
+accepted_all,2018,all available months,region,Other US territory,0,495242,495242,0.0,0.0
+accepted_all,2018,all available months,region,missing,0,495242,495242,0.0,
+accepted_all,2018,all available months,region,invalid,0,495242,495242,0.0,
+accepted_all,2018,all available months,zip_first_digit,0,44484,495242,495242,0.08982275332059882,0.08982275332059882
+accepted_all,2018,all available months,zip_first_digit,1,57045,495242,495242,0.1151861110325861,0.1151861110325861
+accepted_all,2018,all available months,zip_first_digit,2,48913,495242,495242,0.09876585588459784,0.09876585588459784
+accepted_all,2018,all available months,zip_first_digit,3,70683,495242,495242,0.14272416313640604,0.14272416313640604
+accepted_all,2018,all available months,zip_first_digit,4,41776,495242,495242,0.0843547195108654,0.0843547195108654
+accepted_all,2018,all available months,zip_first_digit,5,18038,495242,495242,0.03642259743721252,0.03642259743721252
+accepted_all,2018,all available months,zip_first_digit,6,33823,495242,495242,0.06829590382075834,0.06829590382075834
+accepted_all,2018,all available months,zip_first_digit,7,54465,495242,495242,0.10997653672346044,0.10997653672346044
+accepted_all,2018,all available months,zip_first_digit,8,39316,495242,495242,0.07938745098355955,0.07938745098355955
+accepted_all,2018,all available months,zip_first_digit,9,86699,495242,495242,0.17506390814995498,0.17506390814995498
+accepted_all,2018,all available months,zip_first_digit,missing,0,495242,495242,0.0,
+accepted_all,2018,all available months,zip_first_digit,invalid,0,495242,495242,0.0,
+accepted_window,ALL,all available months,dti,"[0,10)",118670,643451,643451,0.18442740783680497,0.18442740783680497
+accepted_window,ALL,all available months,dti,"[10,20)",278700,643451,643451,0.43313321449496545,0.43313321449496545
+accepted_window,ALL,all available months,dti,"[20,30)",195904,643451,643451,0.30445830374030036,0.30445830374030036
+accepted_window,ALL,all available months,dti,"[30,40)",50177,643451,643451,0.07798107392792925,0.07798107392792925
+accepted_window,ALL,all available months,dti,"[40,50)",0,643451,643451,0.0,0.0
+accepted_window,ALL,all available months,dti,"[50,100)",0,643451,643451,0.0,0.0
+accepted_window,ALL,all available months,dti,100+,0,643451,643451,0.0,0.0
+accepted_window,ALL,all available months,dti,missing,0,643451,643451,0.0,
+accepted_window,ALL,all available months,dti,invalid,0,643451,643451,0.0,
+accepted_window,ALL,all available months,employment,<1 year,50016,643451,613023,0.07773086062497378,0.08158910840213172
+accepted_window,ALL,all available months,employment,1-4 years,187451,643451,613023,0.29132132827519114,0.3057813491500319
+accepted_window,ALL,all available months,employment,5-9 years,165899,643451,613023,0.2578269363168291,0.2706244300784799
+accepted_window,ALL,all available months,employment,10+ years,209657,643451,613023,0.32583211464431633,0.34200511236935643
+accepted_window,ALL,all available months,employment,missing,30428,643451,613023,0.047288760138689656,
+accepted_window,ALL,all available months,employment,invalid,0,643451,613023,0.0,
+accepted_window,ALL,all available months,region,Northeast,133400,643451,643451,0.20731959387738927,0.20731959387738927
+accepted_window,ALL,all available months,region,Midwest,110354,643451,643451,0.171503346797192,0.171503346797192
+accepted_window,ALL,all available months,region,South,226548,643451,643451,0.3520827537761228,0.3520827537761228
+accepted_window,ALL,all available months,region,West,173149,643451,643451,0.2690943055492959,0.2690943055492959
+accepted_window,ALL,all available months,region,Other US territory,0,643451,643451,0.0,0.0
+accepted_window,ALL,all available months,region,missing,0,643451,643451,0.0,
+accepted_window,ALL,all available months,region,invalid,0,643451,643451,0.0,
+accepted_window,ALL,all available months,zip_first_digit,0,56352,643451,643451,0.08757776427420269,0.08757776427420269
+accepted_window,ALL,all available months,zip_first_digit,1,78834,643451,643451,0.12251748773410874,0.12251748773410874
+accepted_window,ALL,all available months,zip_first_digit,2,65568,643451,643451,0.10190053321853568,0.10190053321853568
+accepted_window,ALL,all available months,zip_first_digit,3,83943,643451,643451,0.13045748627323603,0.13045748627323603
+accepted_window,ALL,all available months,zip_first_digit,4,53556,643451,643451,0.08323244505020584,0.08323244505020584
+accepted_window,ALL,all available months,zip_first_digit,5,23157,643451,643451,0.03598875438844605,0.03598875438844605
+accepted_window,ALL,all available months,zip_first_digit,6,41732,643451,643451,0.06485653142197308,0.06485653142197308
+accepted_window,ALL,all available months,zip_first_digit,7,69090,643451,643451,0.10737414348567334,0.10737414348567334
+accepted_window,ALL,all available months,zip_first_digit,8,47263,643451,643451,0.07345236855642466,0.07345236855642466
+accepted_window,ALL,all available months,zip_first_digit,9,123956,643451,643451,0.19264248559719388,0.19264248559719388
+accepted_window,ALL,all available months,zip_first_digit,missing,0,643451,643451,0.0,
+accepted_window,ALL,all available months,zip_first_digit,invalid,0,643451,643451,0.0,
+accepted_window,2009,all available months,dti,"[0,10)",2005,5281,5281,0.37966294262450295,0.37966294262450295
+accepted_window,2009,all available months,dti,"[10,20)",2443,5281,5281,0.46260177996591556,0.46260177996591556
+accepted_window,2009,all available months,dti,"[20,30)",833,5281,5281,0.15773527740958151,0.15773527740958151
+accepted_window,2009,all available months,dti,"[30,40)",0,5281,5281,0.0,0.0
+accepted_window,2009,all available months,dti,"[40,50)",0,5281,5281,0.0,0.0
+accepted_window,2009,all available months,dti,"[50,100)",0,5281,5281,0.0,0.0
+accepted_window,2009,all available months,dti,100+,0,5281,5281,0.0,0.0
+accepted_window,2009,all available months,dti,missing,0,5281,5281,0.0,
+accepted_window,2009,all available months,dti,invalid,0,5281,5281,0.0,
+accepted_window,2009,all available months,employment,<1 year,910,5281,5281,0.1723158492709714,0.1723158492709714
+accepted_window,2009,all available months,employment,1-4 years,2390,5281,5281,0.45256580193145235,0.45256580193145235
+accepted_window,2009,all available months,employment,5-9 years,1133,5281,5281,0.2145427002461655,0.2145427002461655
+accepted_window,2009,all available months,employment,10+ years,848,5281,5281,0.1605756485514107,0.1605756485514107
+accepted_window,2009,all available months,employment,missing,0,5281,5281,0.0,
+accepted_window,2009,all available months,employment,invalid,0,5281,5281,0.0,
+accepted_window,2009,all available months,region,Northeast,1346,5281,5281,0.2548759704601401,0.2548759704601401
+accepted_window,2009,all available months,region,Midwest,786,5281,5281,0.14883544783185002,0.14883544783185002
+accepted_window,2009,all available months,region,South,1662,5281,5281,0.31471312251467526,0.31471312251467526
+accepted_window,2009,all available months,region,West,1487,5281,5281,0.2815754591933346,0.2815754591933346
+accepted_window,2009,all available months,region,Other US territory,0,5281,5281,0.0,0.0
+accepted_window,2009,all available months,region,missing,0,5281,5281,0.0,
+accepted_window,2009,all available months,region,invalid,0,5281,5281,0.0,
+accepted_window,2009,all available months,zip_first_digit,0,592,5281,5281,0.11209998106419239,0.11209998106419239
+accepted_window,2009,all available months,zip_first_digit,1,774,5281,5281,0.14656315091838668,0.14656315091838668
+accepted_window,2009,all available months,zip_first_digit,2,458,5281,5281,0.08672599886385154,0.08672599886385154
+accepted_window,2009,all available months,zip_first_digit,3,661,5281,5281,0.1251656883166067,0.1251656883166067
+accepted_window,2009,all available months,zip_first_digit,4,352,5281,5281,0.0666540427949252,0.0666540427949252
+accepted_window,2009,all available months,zip_first_digit,5,154,5281,5281,0.029161143722779777,0.029161143722779777
+accepted_window,2009,all available months,zip_first_digit,6,321,5281,5281,0.06078394243514486,0.06078394243514486
+accepted_window,2009,all available months,zip_first_digit,7,491,5281,5281,0.09297481537587578,0.09297481537587578
+accepted_window,2009,all available months,zip_first_digit,8,390,5281,5281,0.07384964968755918,0.07384964968755918
+accepted_window,2009,all available months,zip_first_digit,9,1088,5281,5281,0.2060215868206779,0.2060215868206779
+accepted_window,2009,all available months,zip_first_digit,missing,0,5281,5281,0.0,
+accepted_window,2009,all available months,zip_first_digit,invalid,0,5281,5281,0.0,
+accepted_window,2010,all available months,dti,"[0,10)",4213,12537,12537,0.3360453058945521,0.3360453058945521
+accepted_window,2010,all available months,dti,"[10,20)",6077,12537,12537,0.48472521336842944,0.48472521336842944
+accepted_window,2010,all available months,dti,"[20,30)",2247,12537,12537,0.17922948073701842,0.17922948073701842
+accepted_window,2010,all available months,dti,"[30,40)",0,12537,12537,0.0,0.0
+accepted_window,2010,all available months,dti,"[40,50)",0,12537,12537,0.0,0.0
+accepted_window,2010,all available months,dti,"[50,100)",0,12537,12537,0.0,0.0
+accepted_window,2010,all available months,dti,100+,0,12537,12537,0.0,0.0
+accepted_window,2010,all available months,dti,missing,0,12537,12537,0.0,
+accepted_window,2010,all available months,dti,invalid,0,12537,12537,0.0,
+accepted_window,2010,all available months,employment,<1 year,1383,12537,12184,0.11031347212251735,0.11350952068286277
+accepted_window,2010,all available months,employment,1-4 years,5018,12537,12184,0.40025524447635,0.4118516086671044
+accepted_window,2010,all available months,employment,5-9 years,3117,12537,12184,0.24862407274467577,0.2558273145108339
+accepted_window,2010,all available months,employment,10+ years,2666,12537,12184,0.21265055435909708,0.21881155613919895
+accepted_window,2010,all available months,employment,missing,353,12537,12184,0.028156656297359816,
+accepted_window,2010,all available months,employment,invalid,0,12537,12184,0.0,
+accepted_window,2010,all available months,region,Northeast,3259,12537,12537,0.2599505463827072,0.2599505463827072
+accepted_window,2010,all available months,region,Midwest,1778,12537,12537,0.14182021217197097,0.14182021217197097
+accepted_window,2010,all available months,region,South,3986,12537,12537,0.3179389008534737,0.3179389008534737
+accepted_window,2010,all available months,region,West,3514,12537,12537,0.28029034059184815,0.28029034059184815
+accepted_window,2010,all available months,region,Other US territory,0,12537,12537,0.0,0.0
+accepted_window,2010,all available months,region,missing,0,12537,12537,0.0,
+accepted_window,2010,all available months,region,invalid,0,12537,12537,0.0,
+accepted_window,2010,all available months,zip_first_digit,0,1479,12537,12537,0.11797080641301746,0.11797080641301746
+accepted_window,2010,all available months,zip_first_digit,1,1825,12537,12537,0.14556911541836165,0.14556911541836165
+accepted_window,2010,all available months,zip_first_digit,2,1181,12537,12537,0.09420116455292335,0.09420116455292335
+accepted_window,2010,all available months,zip_first_digit,3,1478,12537,12537,0.11789104251415809,0.11789104251415809
+accepted_window,2010,all available months,zip_first_digit,4,730,12537,12537,0.05822764616734466,0.05822764616734466
+accepted_window,2010,all available months,zip_first_digit,5,404,12537,12537,0.032224615139188006,0.032224615139188006
+accepted_window,2010,all available months,zip_first_digit,6,772,12537,12537,0.06157772991943846,0.06157772991943846
+accepted_window,2010,all available months,zip_first_digit,7,1182,12537,12537,0.09428092845178272,0.09428092845178272
+accepted_window,2010,all available months,zip_first_digit,8,822,12537,12537,0.06556592486240727,0.06556592486240727
+accepted_window,2010,all available months,zip_first_digit,9,2664,12537,12537,0.21249102656137833,0.21249102656137833
+accepted_window,2010,all available months,zip_first_digit,missing,0,12537,12537,0.0,
+accepted_window,2010,all available months,zip_first_digit,invalid,0,12537,12537,0.0,
+accepted_window,2011,all available months,dti,"[0,10)",6688,21721,21721,0.3079047925970259,0.3079047925970259
+accepted_window,2011,all available months,dti,"[10,20)",10466,21721,21721,0.48183785276920954,0.48183785276920954
+accepted_window,2011,all available months,dti,"[20,30)",4567,21721,21721,0.21025735463376455,0.21025735463376455
+accepted_window,2011,all available months,dti,"[30,40)",0,21721,21721,0.0,0.0
+accepted_window,2011,all available months,dti,"[40,50)",0,21721,21721,0.0,0.0
+accepted_window,2011,all available months,dti,"[50,100)",0,21721,21721,0.0,0.0
+accepted_window,2011,all available months,dti,100+,0,21721,21721,0.0,0.0
+accepted_window,2011,all available months,dti,missing,0,21721,21721,0.0,
+accepted_window,2011,all available months,dti,invalid,0,21721,21721,0.0,
+accepted_window,2011,all available months,employment,<1 year,2108,21721,20962,0.09704893881497169,0.10056292338517317
+accepted_window,2011,all available months,employment,1-4 years,7679,21721,20962,0.35352884305510796,0.3663295487071844
+accepted_window,2011,all available months,employment,5-9 years,5824,21721,20962,0.26812761843377375,0.27783608434309703
+accepted_window,2011,all available months,employment,10+ years,5351,21721,20962,0.2463514571152341,0.25527144356454534
+accepted_window,2011,all available months,employment,missing,759,21721,20962,0.03494314258091248,
+accepted_window,2011,all available months,employment,invalid,0,21721,20962,0.0,
+accepted_window,2011,all available months,region,Northeast,5095,21721,21721,0.23456562773352976,0.23456562773352976
+accepted_window,2011,all available months,region,Midwest,3130,21721,21721,0.1441001795497445,0.1441001795497445
+accepted_window,2011,all available months,region,South,7273,21721,21721,0.3348372542700612,0.3348372542700612
+accepted_window,2011,all available months,region,West,6223,21721,21721,0.2864969384466645,0.2864969384466645
+accepted_window,2011,all available months,region,Other US territory,0,21721,21721,0.0,0.0
+accepted_window,2011,all available months,region,missing,0,21721,21721,0.0,
+accepted_window,2011,all available months,region,invalid,0,21721,21721,0.0,
+accepted_window,2011,all available months,zip_first_digit,0,2282,21721,21721,0.10505961972284886,0.10505961972284886
+accepted_window,2011,all available months,zip_first_digit,1,2869,21721,21721,0.13208415818792874,0.13208415818792874
+accepted_window,2011,all available months,zip_first_digit,2,2389,21721,21721,0.10998572809723309,0.10998572809723309
+accepted_window,2011,all available months,zip_first_digit,3,2576,21721,21721,0.11859490815339993,0.11859490815339993
+accepted_window,2011,all available months,zip_first_digit,4,1266,21721,21721,0.058284609364209754,0.058284609364209754
+accepted_window,2011,all available months,zip_first_digit,5,679,21721,21721,0.031260070899129876,0.031260070899129876
+accepted_window,2011,all available months,zip_first_digit,6,1439,21721,21721,0.06624925187606463,0.06624925187606463
+accepted_window,2011,all available months,zip_first_digit,7,2048,21721,21721,0.09428663505363473,0.09428663505363473
+accepted_window,2011,all available months,zip_first_digit,8,1440,21721,21721,0.06629529027208692,0.06629529027208692
+accepted_window,2011,all available months,zip_first_digit,9,4733,21721,21721,0.21789972837346347,0.21789972837346347
+accepted_window,2011,all available months,zip_first_digit,missing,0,21721,21721,0.0,
+accepted_window,2011,all available months,zip_first_digit,invalid,0,21721,21721,0.0,
+accepted_window,2012,all available months,dti,"[0,10)",11258,53367,53367,0.2109543350759833,0.2109543350759833
+accepted_window,2012,all available months,dti,"[10,20)",24074,53367,53367,0.45110274139449474,0.45110274139449474
+accepted_window,2012,all available months,dti,"[20,30)",15564,53367,53367,0.29164090168081397,0.29164090168081397
+accepted_window,2012,all available months,dti,"[30,40)",2471,53367,53367,0.046302021848708005,0.046302021848708005
+accepted_window,2012,all available months,dti,"[40,50)",0,53367,53367,0.0,0.0
+accepted_window,2012,all available months,dti,"[50,100)",0,53367,53367,0.0,0.0
+accepted_window,2012,all available months,dti,100+,0,53367,53367,0.0,0.0
+accepted_window,2012,all available months,dti,missing,0,53367,53367,0.0,
+accepted_window,2012,all available months,dti,invalid,0,53367,53367,0.0,
+accepted_window,2012,all available months,employment,<1 year,4140,53367,51442,0.07757603013097981,0.08047898604253334
+accepted_window,2012,all available months,employment,1-4 years,16391,53367,51442,0.3071373695354807,0.3186306908751604
+accepted_window,2012,all available months,employment,5-9 years,15515,53367,51442,0.2907227312758821,0.30160180397340697
+accepted_window,2012,all available months,employment,10+ years,15396,53367,51442,0.2884928888639047,0.29928851910889936
+accepted_window,2012,all available months,employment,missing,1925,53367,51442,0.0360709801937527,
+accepted_window,2012,all available months,employment,invalid,0,53367,51442,0.0,
+accepted_window,2012,all available months,region,Northeast,11813,53367,53367,0.2213540202747016,0.2213540202747016
+accepted_window,2012,all available months,region,Midwest,7795,53367,53367,0.1460640470702869,0.1460640470702869
+accepted_window,2012,all available months,region,South,18157,53367,53367,0.34022898045608707,0.34022898045608707
+accepted_window,2012,all available months,region,West,15602,53367,53367,0.29235295219892443,0.29235295219892443
+accepted_window,2012,all available months,region,Other US territory,0,53367,53367,0.0,0.0
+accepted_window,2012,all available months,region,missing,0,53367,53367,0.0,
+accepted_window,2012,all available months,region,invalid,0,53367,53367,0.0,
+accepted_window,2012,all available months,zip_first_digit,0,4964,53367,53367,0.09301628347105889,0.09301628347105889
+accepted_window,2012,all available months,zip_first_digit,1,6970,53367,53367,0.13060505555867857,0.13060505555867857
+accepted_window,2012,all available months,zip_first_digit,2,5467,53367,53367,0.10244158375025765,0.10244158375025765
+accepted_window,2012,all available months,zip_first_digit,3,6324,53367,53367,0.11850019675080106,0.11850019675080106
+accepted_window,2012,all available months,zip_first_digit,4,3248,53367,53367,0.06086158112691364,0.06086158112691364
+accepted_window,2012,all available months,zip_first_digit,5,1774,53367,53367,0.03324151629284015,0.03324151629284015
+accepted_window,2012,all available months,zip_first_digit,6,3393,53367,53367,0.06357861599865085,0.06357861599865085
+accepted_window,2012,all available months,zip_first_digit,7,5790,53367,53367,0.10849401315419642,0.10849401315419642
+accepted_window,2012,all available months,zip_first_digit,8,3772,53367,53367,0.07068038300822606,0.07068038300822606
+accepted_window,2012,all available months,zip_first_digit,9,11665,53367,53367,0.2185807708883767,0.2185807708883767
+accepted_window,2012,all available months,zip_first_digit,missing,0,53367,53367,0.0,
+accepted_window,2012,all available months,zip_first_digit,invalid,0,53367,53367,0.0,
+accepted_window,2013,all available months,dti,"[0,10)",25706,134814,134814,0.1906775260729598,0.1906775260729598
+accepted_window,2013,all available months,dti,"[10,20)",60555,134814,134814,0.44917441808714226,0.44917441808714226
+accepted_window,2013,all available months,dti,"[20,30)",41497,134814,134814,0.30780927796816354,0.30780927796816354
+accepted_window,2013,all available months,dti,"[30,40)",7056,134814,134814,0.05233877787173439,0.05233877787173439
+accepted_window,2013,all available months,dti,"[40,50)",0,134814,134814,0.0,0.0
+accepted_window,2013,all available months,dti,"[50,100)",0,134814,134814,0.0,0.0
+accepted_window,2013,all available months,dti,100+,0,134814,134814,0.0,0.0
+accepted_window,2013,all available months,dti,missing,0,134814,134814,0.0,
+accepted_window,2013,all available months,dti,invalid,0,134814,134814,0.0,
+accepted_window,2013,all available months,employment,<1 year,9084,134814,128852,0.06738172593350839,0.07049948778443485
+accepted_window,2013,all available months,employment,1-4 years,36003,134814,128852,0.26705683385998485,0.2794135907863285
+accepted_window,2013,all available months,employment,5-9 years,37962,134814,128852,0.2815879656415506,0.294617080060845
+accepted_window,2013,all available months,employment,10+ years,45803,134814,128852,0.33974958090406043,0.35546984136839166
+accepted_window,2013,all available months,employment,missing,5962,134814,128852,0.044223893660895755,
+accepted_window,2013,all available months,employment,invalid,0,134814,128852,0.0,
+accepted_window,2013,all available months,region,Northeast,27306,134814,134814,0.20254572967199252,0.20254572967199252
+accepted_window,2013,all available months,region,Midwest,22949,134814,134814,0.1702271277463765,0.1702271277463765
+accepted_window,2013,all available months,region,South,46135,134814,134814,0.3422122331508597,0.3422122331508597
+accepted_window,2013,all available months,region,West,38424,134814,134814,0.2850149094307713,0.2850149094307713
+accepted_window,2013,all available months,region,Other US territory,0,134814,134814,0.0,0.0
+accepted_window,2013,all available months,region,missing,0,134814,134814,0.0,
+accepted_window,2013,all available months,region,invalid,0,134814,134814,0.0,
+accepted_window,2013,all available months,zip_first_digit,0,11567,134814,134814,0.08579969439375733,0.08579969439375733
+accepted_window,2013,all available months,zip_first_digit,1,16101,134814,134814,0.11943121634251636,0.11943121634251636
+accepted_window,2013,all available months,zip_first_digit,2,13608,134814,134814,0.10093907160977346,0.10093907160977346
+accepted_window,2013,all available months,zip_first_digit,3,16789,134814,134814,0.12453454389010044,0.12453454389010044
+accepted_window,2013,all available months,zip_first_digit,4,11203,134814,134814,0.08309967807497738,0.08309967807497738
+accepted_window,2013,all available months,zip_first_digit,5,4727,134814,134814,0.035063124007892355,0.035063124007892355
+accepted_window,2013,all available months,zip_first_digit,6,8664,134814,134814,0.0642663224887623,0.0642663224887623
+accepted_window,2013,all available months,zip_first_digit,7,14143,134814,134814,0.10490750218820004,0.10490750218820004
+accepted_window,2013,all available months,zip_first_digit,8,10176,134814,134814,0.07548177488984824,0.07548177488984824
+accepted_window,2013,all available months,zip_first_digit,9,27836,134814,134814,0.20647707211417213,0.20647707211417213
+accepted_window,2013,all available months,zip_first_digit,missing,0,134814,134814,0.0,
+accepted_window,2013,all available months,zip_first_digit,invalid,0,134814,134814,0.0,
+accepted_window,2014,all available months,dti,"[0,10)",40305,235629,235629,0.17105279910367568,0.17105279910367568
+accepted_window,2014,all available months,dti,"[10,20)",102268,235629,235629,0.4340212792143582,0.4340212792143582
+accepted_window,2014,all available months,dti,"[20,30)",74453,235629,235629,0.3159755378158037,0.3159755378158037
+accepted_window,2014,all available months,dti,"[30,40)",18603,235629,235629,0.07895038386616249,0.07895038386616249
+accepted_window,2014,all available months,dti,"[40,50)",0,235629,235629,0.0,0.0
+accepted_window,2014,all available months,dti,"[50,100)",0,235629,235629,0.0,0.0
+accepted_window,2014,all available months,dti,100+,0,235629,235629,0.0,0.0
+accepted_window,2014,all available months,dti,missing,0,235629,235629,0.0,
+accepted_window,2014,all available months,dti,invalid,0,235629,235629,0.0,
+accepted_window,2014,all available months,employment,<1 year,17982,235629,223610,0.07631488484015125,0.0804167971020974
+accepted_window,2014,all available months,employment,1-4 years,66875,235629,223610,0.283814810570855,0.2990698090425294
+accepted_window,2014,all available months,employment,5-9 years,59248,235629,223610,0.2514461292964788,0.26496131657797056
+accepted_window,2014,all available months,employment,10+ years,79505,235629,223610,0.3374160226457694,0.3555520772774026
+accepted_window,2014,all available months,employment,missing,12019,235629,223610,0.05100815264674552,
+accepted_window,2014,all available months,employment,invalid,0,235629,223610,0.0,
+accepted_window,2014,all available months,region,Northeast,48669,235629,235629,0.20654927873903467,0.20654927873903467
+accepted_window,2014,all available months,region,Midwest,41825,235629,235629,0.17750361797571607,0.17750361797571607
+accepted_window,2014,all available months,region,South,84011,235629,235629,0.35653930543354173,0.35653930543354173
+accepted_window,2014,all available months,region,West,61124,235629,235629,0.25940779785170753,0.25940779785170753
+accepted_window,2014,all available months,region,Other US territory,0,235629,235629,0.0,0.0
+accepted_window,2014,all available months,region,missing,0,235629,235629,0.0,
+accepted_window,2014,all available months,region,invalid,0,235629,235629,0.0,
+accepted_window,2014,all available months,zip_first_digit,0,20304,235629,235629,0.08616935945914976,0.08616935945914976
+accepted_window,2014,all available months,zip_first_digit,1,28998,235629,235629,0.12306634582330697,0.12306634582330697
+accepted_window,2014,all available months,zip_first_digit,2,23913,235629,235629,0.1014858103204614,0.1014858103204614
+accepted_window,2014,all available months,zip_first_digit,3,31426,235629,235629,0.13337068017943463,0.13337068017943463
+accepted_window,2014,all available months,zip_first_digit,4,20802,235629,235629,0.08828285143169984,0.08828285143169984
+accepted_window,2014,all available months,zip_first_digit,5,8618,235629,235629,0.03657444542055519,0.03657444542055519
+accepted_window,2014,all available months,zip_first_digit,6,15521,235629,235629,0.06587049981114379,0.06587049981114379
+accepted_window,2014,all available months,zip_first_digit,7,25657,235629,235629,0.10888727618417088,0.10888727618417088
+accepted_window,2014,all available months,zip_first_digit,8,17264,235629,235629,0.07326772171506903,0.07326772171506903
+accepted_window,2014,all available months,zip_first_digit,9,43126,235629,235629,0.1830250096550085,0.1830250096550085
+accepted_window,2014,all available months,zip_first_digit,missing,0,235629,235629,0.0,
+accepted_window,2014,all available months,zip_first_digit,invalid,0,235629,235629,0.0,
+accepted_window,2015,January to June,dti,"[0,10)",28495,180102,180102,0.15821589987895748,0.15821589987895748
+accepted_window,2015,January to June,dti,"[10,20)",72817,180102,180102,0.4043097800135479,0.4043097800135479
+accepted_window,2015,January to June,dti,"[20,30)",56743,180102,180102,0.31506035468789906,0.31506035468789906
+accepted_window,2015,January to June,dti,"[30,40)",22047,180102,180102,0.12241396541959557,0.12241396541959557
+accepted_window,2015,January to June,dti,"[40,50)",0,180102,180102,0.0,0.0
+accepted_window,2015,January to June,dti,"[50,100)",0,180102,180102,0.0,0.0
+accepted_window,2015,January to June,dti,100+,0,180102,180102,0.0,0.0
+accepted_window,2015,January to June,dti,missing,0,180102,180102,0.0,
+accepted_window,2015,January to June,dti,invalid,0,180102,180102,0.0,
+accepted_window,2015,January to June,employment,<1 year,14409,180102,170692,0.08000466402371989,0.08441520399315726
+accepted_window,2015,January to June,employment,1-4 years,53095,180102,170692,0.2948051659615107,0.3110573430506409
+accepted_window,2015,January to June,employment,5-9 years,43100,180102,170692,0.2393088361039855,0.2525015817964521
+accepted_window,2015,January to June,employment,10+ years,60088,180102,170692,0.33363316342961213,0.3520258711597497
+accepted_window,2015,January to June,employment,missing,9410,180102,170692,0.05224817048117178,
+accepted_window,2015,January to June,employment,invalid,0,180102,170692,0.0,
+accepted_window,2015,January to June,region,Northeast,35912,180102,180102,0.19939811884376632,0.19939811884376632
+accepted_window,2015,January to June,region,Midwest,32091,180102,180102,0.17818236332744777,0.17818236332744777
+accepted_window,2015,January to June,region,South,65324,180102,180102,0.36270557795027264,0.36270557795027264
+accepted_window,2015,January to June,region,West,46775,180102,180102,0.25971393987851327,0.25971393987851327
+accepted_window,2015,January to June,region,Other US territory,0,180102,180102,0.0,0.0
+accepted_window,2015,January to June,region,missing,0,180102,180102,0.0,
+accepted_window,2015,January to June,region,invalid,0,180102,180102,0.0,
+accepted_window,2015,January to June,zip_first_digit,0,15164,180102,180102,0.0841967329624324,0.0841967329624324
+accepted_window,2015,January to June,zip_first_digit,1,21297,180102,180102,0.11824965852683479,0.11824965852683479
+accepted_window,2015,January to June,zip_first_digit,2,18552,180102,180102,0.10300829529933038,0.10300829529933038
+accepted_window,2015,January to June,zip_first_digit,3,24689,180102,180102,0.13708343050049415,0.13708343050049415
+accepted_window,2015,January to June,zip_first_digit,4,15955,180102,180102,0.08858868863199743,0.08858868863199743
+accepted_window,2015,January to June,zip_first_digit,5,6801,180102,180102,0.03776193490355465,0.03776193490355465
+accepted_window,2015,January to June,zip_first_digit,6,11622,180102,180102,0.06453009961022088,0.06453009961022088
+accepted_window,2015,January to June,zip_first_digit,7,19779,180102,180102,0.10982110137588699,0.10982110137588699
+accepted_window,2015,January to June,zip_first_digit,8,13399,180102,180102,0.07439673074146873,0.07439673074146873
+accepted_window,2015,January to June,zip_first_digit,9,32844,180102,180102,0.18236332744777958,0.18236332744777958
+accepted_window,2015,January to June,zip_first_digit,missing,0,180102,180102,0.0,
+accepted_window,2015,January to June,zip_first_digit,invalid,0,180102,180102,0.0,
+atlas,ALL,all available months,dti,"[0,10)",92347,454535,454535,0.2031680728656759,0.2031680728656759
+atlas,ALL,all available months,dti,"[10,20)",198462,454535,454535,0.4366264424081754,0.4366264424081754
+atlas,ALL,all available months,dti,"[20,30)",132128,454535,454535,0.2906882858305741,0.2906882858305741
+atlas,ALL,all available months,dti,"[30,40)",31598,454535,454535,0.0695171988955746,0.0695171988955746
+atlas,ALL,all available months,dti,"[40,50)",0,454535,454535,0.0,0.0
+atlas,ALL,all available months,dti,"[50,100)",0,454535,454535,0.0,0.0
+atlas,ALL,all available months,dti,100+,0,454535,454535,0.0,0.0
+atlas,ALL,all available months,dti,missing,0,454535,454535,0.0,
+atlas,ALL,all available months,dti,invalid,0,454535,454535,0.0,
+atlas,ALL,all available months,employment,<1 year,37238,454535,429835,0.08192548428613858,0.08663324298858864
+atlas,ALL,all available months,employment,1-4 years,137595,454535,429835,0.3027159624671367,0.3201112054625612
+atlas,ALL,all available months,employment,5-9 years,116821,454535,429835,0.2570121112785594,0.2717810322565636
+atlas,ALL,all available months,employment,10+ years,138181,454535,429835,0.30400519211941873,0.3214745192922866
+atlas,ALL,all available months,employment,missing,24700,454535,429835,0.05434124984874652,
+atlas,ALL,all available months,employment,invalid,0,454535,429835,0.0,
+atlas,ALL,all available months,region,Northeast,93757,454535,454535,0.2062701442133169,0.2062701442133169
+atlas,ALL,all available months,region,Midwest,76407,454535,454535,0.16809926628312452,0.16809926628312452
+atlas,ALL,all available months,region,South,157144,454535,454535,0.3457247516692884,0.3457247516692884
+atlas,ALL,all available months,region,West,127227,454535,454535,0.2799058378342702,0.2799058378342702
+atlas,ALL,all available months,region,Other US territory,0,454535,454535,0.0,0.0
+atlas,ALL,all available months,region,missing,0,454535,454535,0.0,
+atlas,ALL,all available months,region,invalid,0,454535,454535,0.0,
+atlas,ALL,all available months,zip_first_digit,0,39215,454535,454535,0.08627498432463947,0.08627498432463947
+atlas,ALL,all available months,zip_first_digit,1,55712,454535,454535,0.12256921909203912,0.12256921909203912
+atlas,ALL,all available months,zip_first_digit,2,43955,454535,454535,0.096703224174156,0.096703224174156
+atlas,ALL,all available months,zip_first_digit,3,59016,454535,454535,0.1298381862782844,0.1298381862782844
+atlas,ALL,all available months,zip_first_digit,4,36201,454535,454535,0.07964403181273169,0.07964403181273169
+atlas,ALL,all available months,zip_first_digit,5,16242,454535,454535,0.035733221864102875,0.035733221864102875
+atlas,ALL,all available months,zip_first_digit,6,29379,454535,454535,0.06463528661159207,0.06463528661159207
+atlas,ALL,all available months,zip_first_digit,7,48947,454535,454535,0.10768587677516583,0.10768587677516583
+atlas,ALL,all available months,zip_first_digit,8,33621,454535,454535,0.07396790126172902,0.07396790126172902
+atlas,ALL,all available months,zip_first_digit,9,92247,454535,454535,0.20294806780555952,0.20294806780555952
+atlas,ALL,all available months,zip_first_digit,missing,0,454535,454535,0.0,
+atlas,ALL,all available months,zip_first_digit,invalid,0,454535,454535,0.0,
+atlas,2009,all available months,dti,"[0,10)",1811,4716,4716,0.3840118744698897,0.3840118744698897
+atlas,2009,all available months,dti,"[10,20)",2182,4716,4716,0.4626802374893978,0.4626802374893978
+atlas,2009,all available months,dti,"[20,30)",723,4716,4716,0.15330788804071246,0.15330788804071246
+atlas,2009,all available months,dti,"[30,40)",0,4716,4716,0.0,0.0
+atlas,2009,all available months,dti,"[40,50)",0,4716,4716,0.0,0.0
+atlas,2009,all available months,dti,"[50,100)",0,4716,4716,0.0,0.0
+atlas,2009,all available months,dti,100+,0,4716,4716,0.0,0.0
+atlas,2009,all available months,dti,missing,0,4716,4716,0.0,
+atlas,2009,all available months,dti,invalid,0,4716,4716,0.0,
+atlas,2009,all available months,employment,<1 year,812,4716,4716,0.17217981340118746,0.17217981340118746
+atlas,2009,all available months,employment,1-4 years,2144,4716,4716,0.4546225614927905,0.4546225614927905
+atlas,2009,all available months,employment,5-9 years,1009,4716,4716,0.21395250212044106,0.21395250212044106
+atlas,2009,all available months,employment,10+ years,751,4716,4716,0.159245122985581,0.159245122985581
+atlas,2009,all available months,employment,missing,0,4716,4716,0.0,
+atlas,2009,all available months,employment,invalid,0,4716,4716,0.0,
+atlas,2009,all available months,region,Northeast,1190,4716,4716,0.25233248515691264,0.25233248515691264
+atlas,2009,all available months,region,Midwest,675,4716,4716,0.1431297709923664,0.1431297709923664
+atlas,2009,all available months,region,South,1475,4716,4716,0.31276505513146735,0.31276505513146735
+atlas,2009,all available months,region,West,1376,4716,4716,0.2917726887192536,0.2917726887192536
+atlas,2009,all available months,region,Other US territory,0,4716,4716,0.0,0.0
+atlas,2009,all available months,region,missing,0,4716,4716,0.0,
+atlas,2009,all available months,region,invalid,0,4716,4716,0.0,
+atlas,2009,all available months,zip_first_digit,0,536,4716,4716,0.11365564037319763,0.11365564037319763
+atlas,2009,all available months,zip_first_digit,1,669,4716,4716,0.14185750636132316,0.14185750636132316
+atlas,2009,all available months,zip_first_digit,2,403,4716,4716,0.0854537743850721,0.0854537743850721
+atlas,2009,all available months,zip_first_digit,3,588,4716,4716,0.12468193384223919,0.12468193384223919
+atlas,2009,all available months,zip_first_digit,4,301,4716,4716,0.06382527565733673,0.06382527565733673
+atlas,2009,all available months,zip_first_digit,5,137,4716,4716,0.029050042408821034,0.029050042408821034
+atlas,2009,all available months,zip_first_digit,6,273,4716,4716,0.05788804071246819,0.05788804071246819
+atlas,2009,all available months,zip_first_digit,7,442,4716,4716,0.09372349448685327,0.09372349448685327
+atlas,2009,all available months,zip_first_digit,8,355,4716,4716,0.07527565733672605,0.07527565733672605
+atlas,2009,all available months,zip_first_digit,9,1012,4716,4716,0.21458863443596268,0.21458863443596268
+atlas,2009,all available months,zip_first_digit,missing,0,4716,4716,0.0,
+atlas,2009,all available months,zip_first_digit,invalid,0,4716,4716,0.0,
+atlas,2010,all available months,dti,"[0,10)",3043,8466,8466,0.35943775100401604,0.35943775100401604
+atlas,2010,all available months,dti,"[10,20)",4011,8466,8466,0.47377746279234584,0.47377746279234584
+atlas,2010,all available months,dti,"[20,30)",1412,8466,8466,0.16678478620363807,0.16678478620363807
+atlas,2010,all available months,dti,"[30,40)",0,8466,8466,0.0,0.0
+atlas,2010,all available months,dti,"[40,50)",0,8466,8466,0.0,0.0
+atlas,2010,all available months,dti,"[50,100)",0,8466,8466,0.0,0.0
+atlas,2010,all available months,dti,100+,0,8466,8466,0.0,0.0
+atlas,2010,all available months,dti,missing,0,8466,8466,0.0,
+atlas,2010,all available months,dti,invalid,0,8466,8466,0.0,
+atlas,2010,all available months,employment,<1 year,997,8466,8212,0.11776517836050082,0.12140769605455431
+atlas,2010,all available months,employment,1-4 years,3497,8466,8212,0.41306402078903853,0.425840233804189
+atlas,2010,all available months,employment,5-9 years,2058,8466,8212,0.2430900070871722,0.2506088650754993
+atlas,2010,all available months,employment,10+ years,1660,8466,8212,0.19607843137254902,0.20214320506575742
+atlas,2010,all available months,employment,missing,254,8466,8212,0.030002362390739428,
+atlas,2010,all available months,employment,invalid,0,8466,8212,0.0,
+atlas,2010,all available months,region,Northeast,2239,8466,8466,0.26446964327899836,0.26446964327899836
+atlas,2010,all available months,region,Midwest,1099,8466,8466,0.12981337113158517,0.12981337113158517
+atlas,2010,all available months,region,South,2677,8466,8466,0.31620600047247815,0.31620600047247815
+atlas,2010,all available months,region,West,2451,8466,8466,0.28951098511693835,0.28951098511693835
+atlas,2010,all available months,region,Other US territory,0,8466,8466,0.0,0.0
+atlas,2010,all available months,region,missing,0,8466,8466,0.0,
+atlas,2010,all available months,region,invalid,0,8466,8466,0.0,
+atlas,2010,all available months,zip_first_digit,0,1011,8466,8466,0.11941885187810064,0.11941885187810064
+atlas,2010,all available months,zip_first_digit,1,1252,8466,8466,0.14788566028821168,0.14788566028821168
+atlas,2010,all available months,zip_first_digit,2,799,8466,8466,0.09437751004016064,0.09437751004016064
+atlas,2010,all available months,zip_first_digit,3,998,8466,8466,0.11788329789747225,0.11788329789747225
+atlas,2010,all available months,zip_first_digit,4,445,8466,8466,0.05256319395227971,0.05256319395227971
+atlas,2010,all available months,zip_first_digit,5,257,8466,8466,0.030356721001653673,0.030356721001653673
+atlas,2010,all available months,zip_first_digit,6,481,8466,8466,0.05681549728325065,0.05681549728325065
+atlas,2010,all available months,zip_first_digit,7,791,8466,8466,0.09343255374438932,0.09343255374438932
+atlas,2010,all available months,zip_first_digit,8,549,8466,8466,0.06484762579730688,0.06484762579730688
+atlas,2010,all available months,zip_first_digit,9,1883,8466,8466,0.2224190881171746,0.2224190881171746
+atlas,2010,all available months,zip_first_digit,missing,0,8466,8466,0.0,
+atlas,2010,all available months,zip_first_digit,invalid,0,8466,8466,0.0,
+atlas,2011,all available months,dti,"[0,10)",4652,14101,14101,0.3299056804481952,0.3299056804481952
+atlas,2011,all available months,dti,"[10,20)",6676,14101,14101,0.4734415998865329,0.4734415998865329
+atlas,2011,all available months,dti,"[20,30)",2773,14101,14101,0.19665271966527198,0.19665271966527198
+atlas,2011,all available months,dti,"[30,40)",0,14101,14101,0.0,0.0
+atlas,2011,all available months,dti,"[40,50)",0,14101,14101,0.0,0.0
+atlas,2011,all available months,dti,"[50,100)",0,14101,14101,0.0,0.0
+atlas,2011,all available months,dti,100+,0,14101,14101,0.0,0.0
+atlas,2011,all available months,dti,missing,0,14101,14101,0.0,
+atlas,2011,all available months,dti,invalid,0,14101,14101,0.0,
+atlas,2011,all available months,employment,<1 year,1478,14101,13546,0.10481526132898376,0.10910970028052562
+atlas,2011,all available months,employment,1-4 years,5268,14101,13546,0.3735905254946458,0.38889709139229295
+atlas,2011,all available months,employment,5-9 years,3703,14101,13546,0.2626054889724133,0.27336483094640485
+atlas,2011,all available months,employment,10+ years,3097,14101,13546,0.21962981348840507,0.22862837738077663
+atlas,2011,all available months,employment,missing,555,14101,13546,0.03935891071555209,
+atlas,2011,all available months,employment,invalid,0,14101,13546,0.0,
+atlas,2011,all available months,region,Northeast,3303,14101,14101,0.23423870647471812,0.23423870647471812
+atlas,2011,all available months,region,Midwest,1988,14101,14101,0.14098290901354513,0.14098290901354513
+atlas,2011,all available months,region,South,4664,14101,14101,0.330756683923126,0.330756683923126
+atlas,2011,all available months,region,West,4146,14101,14101,0.2940217005886107,0.2940217005886107
+atlas,2011,all available months,region,Other US territory,0,14101,14101,0.0,0.0
+atlas,2011,all available months,region,missing,0,14101,14101,0.0,
+atlas,2011,all available months,region,invalid,0,14101,14101,0.0,
+atlas,2011,all available months,zip_first_digit,0,1462,14101,14101,0.10368059002907595,0.10368059002907595
+atlas,2011,all available months,zip_first_digit,1,1880,14101,14101,0.13332387773916743,0.13332387773916743
+atlas,2011,all available months,zip_first_digit,2,1480,14101,14101,0.10495709524147223,0.10495709524147223
+atlas,2011,all available months,zip_first_digit,3,1668,14101,14101,0.11828948301538898,0.11828948301538898
+atlas,2011,all available months,zip_first_digit,4,752,14101,14101,0.05332955109566698,0.05332955109566698
+atlas,2011,all available months,zip_first_digit,5,429,14101,14101,0.0304233742287781,0.0304233742287781
+atlas,2011,all available months,zip_first_digit,6,949,14101,14101,0.06730019147578185,0.06730019147578185
+atlas,2011,all available months,zip_first_digit,7,1358,14101,14101,0.0963052265796752,0.0963052265796752
+atlas,2011,all available months,zip_first_digit,8,898,14101,14101,0.06368342670732573,0.06368342670732573
+atlas,2011,all available months,zip_first_digit,9,3225,14101,14101,0.22870718388766753,0.22870718388766753
+atlas,2011,all available months,zip_first_digit,missing,0,14101,14101,0.0,
+atlas,2011,all available months,zip_first_digit,invalid,0,14101,14101,0.0,
+atlas,2012,all available months,dti,"[0,10)",9647,43470,43470,0.22192316540142626,0.22192316540142626
+atlas,2012,all available months,dti,"[10,20)",19582,43470,43470,0.4504715896020244,0.4504715896020244
+atlas,2012,all available months,dti,"[20,30)",12304,43470,43470,0.2830457786979526,0.2830457786979526
+atlas,2012,all available months,dti,"[30,40)",1937,43470,43470,0.04455946629859674,0.04455946629859674
+atlas,2012,all available months,dti,"[40,50)",0,43470,43470,0.0,0.0
+atlas,2012,all available months,dti,"[50,100)",0,43470,43470,0.0,0.0
+atlas,2012,all available months,dti,100+,0,43470,43470,0.0,0.0
+atlas,2012,all available months,dti,missing,0,43470,43470,0.0,
+atlas,2012,all available months,dti,invalid,0,43470,43470,0.0,
+atlas,2012,all available months,employment,<1 year,3502,43470,41741,0.08056130664826316,0.08389832538750869
+atlas,2012,all available months,employment,1-4 years,13837,43470,41741,0.3183114791810444,0.33149661004767494
+atlas,2012,all available months,employment,5-9 years,12576,43470,41741,0.2893029675638371,0.30128650487530245
+atlas,2012,all available months,employment,10+ years,11826,43470,41741,0.2720496894409938,0.2833185596895139
+atlas,2012,all available months,employment,missing,1729,43470,41741,0.039774557165861514,
+atlas,2012,all available months,employment,invalid,0,43470,41741,0.0,
+atlas,2012,all available months,region,Northeast,9499,43470,43470,0.21851851851851853,0.21851851851851853
+atlas,2012,all available months,region,Midwest,6213,43470,43470,0.14292615596963423,0.14292615596963423
+atlas,2012,all available months,region,South,14627,43470,43470,0.33648493213710606,0.33648493213710606
+atlas,2012,all available months,region,West,13131,43470,43470,0.3020703933747412,0.3020703933747412
+atlas,2012,all available months,region,Other US territory,0,43470,43470,0.0,0.0
+atlas,2012,all available months,region,missing,0,43470,43470,0.0,
+atlas,2012,all available months,region,invalid,0,43470,43470,0.0,
+atlas,2012,all available months,zip_first_digit,0,3976,43470,43470,0.09146537842190017,0.09146537842190017
+atlas,2012,all available months,zip_first_digit,1,5614,43470,43470,0.12914653784219002,0.12914653784219002
+atlas,2012,all available months,zip_first_digit,2,4303,43470,43470,0.09898780768345986,0.09898780768345986
+atlas,2012,all available months,zip_first_digit,3,5141,43470,43470,0.11826547043938349,0.11826547043938349
+atlas,2012,all available months,zip_first_digit,4,2570,43470,43470,0.059121233034276514,0.059121233034276514
+atlas,2012,all available months,zip_first_digit,5,1438,43470,43470,0.033080285254198295,0.033080285254198295
+atlas,2012,all available months,zip_first_digit,6,2700,43470,43470,0.062111801242236024,0.062111801242236024
+atlas,2012,all available months,zip_first_digit,7,4735,43470,43470,0.10892569588221762,0.10892569588221762
+atlas,2012,all available months,zip_first_digit,8,3129,43470,43470,0.07198067632850241,0.07198067632850241
+atlas,2012,all available months,zip_first_digit,9,9864,43470,43470,0.2269151138716356,0.2269151138716356
+atlas,2012,all available months,zip_first_digit,missing,0,43470,43470,0.0,
+atlas,2012,all available months,zip_first_digit,invalid,0,43470,43470,0.0,
+atlas,2013,all available months,dti,"[0,10)",20871,100422,100422,0.20783294497221724,0.20783294497221724
+atlas,2013,all available months,dti,"[10,20)",45165,100422,100422,0.44975204636434246,0.44975204636434246
+atlas,2013,all available months,dti,"[20,30)",29516,100422,100422,0.29391965903885603,0.29391965903885603
+atlas,2013,all available months,dti,"[30,40)",4870,100422,100422,0.04849534962458425,0.04849534962458425
+atlas,2013,all available months,dti,"[40,50)",0,100422,100422,0.0,0.0
+atlas,2013,all available months,dti,"[50,100)",0,100422,100422,0.0,0.0
+atlas,2013,all available months,dti,100+,0,100422,100422,0.0,0.0
+atlas,2013,all available months,dti,missing,0,100422,100422,0.0,
+atlas,2013,all available months,dti,invalid,0,100422,100422,0.0,
+atlas,2013,all available months,employment,<1 year,7160,100422,95427,0.07129911772320806,0.0750311756630723
+atlas,2013,all available months,employment,1-4 years,28114,100422,95427,0.2799585748142837,0.2946126358368177
+atlas,2013,all available months,employment,5-9 years,28268,100422,95427,0.28149210332397284,0.2962264348664424
+atlas,2013,all available months,employment,10+ years,31885,100422,95427,0.3175101073469957,0.33412975363366765
+atlas,2013,all available months,employment,missing,4995,100422,95427,0.0497400967915397,
+atlas,2013,all available months,employment,invalid,0,100422,95427,0.0,
+atlas,2013,all available months,region,Northeast,20224,100422,100422,0.20139013363605585,0.20139013363605585
+atlas,2013,all available months,region,Midwest,16773,100422,100422,0.16702515385074984,0.16702515385074984
+atlas,2013,all available months,region,South,33701,100422,100422,0.3355937941885244,0.3355937941885244
+atlas,2013,all available months,region,West,29724,100422,100422,0.2959909183246699,0.2959909183246699
+atlas,2013,all available months,region,Other US territory,0,100422,100422,0.0,0.0
+atlas,2013,all available months,region,missing,0,100422,100422,0.0,
+atlas,2013,all available months,region,invalid,0,100422,100422,0.0,
+atlas,2013,all available months,zip_first_digit,0,8435,100422,100422,0.08399553882615363,0.08399553882615363
+atlas,2013,all available months,zip_first_digit,1,12047,100422,100422,0.11996375296249825,0.11996375296249825
+atlas,2013,all available months,zip_first_digit,2,9580,100422,100422,0.09539742287546553,0.09539742287546553
+atlas,2013,all available months,zip_first_digit,3,12551,100422,100422,0.12498257353966262,0.12498257353966262
+atlas,2013,all available months,zip_first_digit,4,8024,100422,100422,0.07990281014120412,0.07990281014120412
+atlas,2013,all available months,zip_first_digit,5,3480,100422,100422,0.034653761128039674,0.034653761128039674
+atlas,2013,all available months,zip_first_digit,6,6447,100422,100422,0.06419907988289418,0.06419907988289418
+atlas,2013,all available months,zip_first_digit,7,10446,100422,100422,0.10402103124813288,0.10402103124813288
+atlas,2013,all available months,zip_first_digit,8,7643,100422,100422,0.07610882077632392,0.07610882077632392
+atlas,2013,all available months,zip_first_digit,9,21769,100422,100422,0.21677520861962518,0.21677520861962518
+atlas,2013,all available months,zip_first_digit,missing,0,100422,100422,0.0,
+atlas,2013,all available months,zip_first_digit,invalid,0,100422,100422,0.0,
+atlas,2014,all available months,dti,"[0,10)",30853,162570,162570,0.18978286276680814,0.18978286276680814
+atlas,2014,all available months,dti,"[10,20)",71218,162570,162570,0.43807590576367106,0.43807590576367106
+atlas,2014,all available months,dti,"[20,30)",48797,162570,162570,0.3001599311066002,0.3001599311066002
+atlas,2014,all available months,dti,"[30,40)",11702,162570,162570,0.0719813003629206,0.0719813003629206
+atlas,2014,all available months,dti,"[40,50)",0,162570,162570,0.0,0.0
+atlas,2014,all available months,dti,"[50,100)",0,162570,162570,0.0,0.0
+atlas,2014,all available months,dti,100+,0,162570,162570,0.0,0.0
+atlas,2014,all available months,dti,missing,0,162570,162570,0.0,
+atlas,2014,all available months,dti,invalid,0,162570,162570,0.0,
+atlas,2014,all available months,employment,<1 year,13056,162570,152924,0.08031002029894814,0.08537574219873924
+atlas,2014,all available months,employment,1-4 years,48016,162570,152924,0.2953558467121855,0.3139860322774712
+atlas,2014,all available months,employment,5-9 years,40706,162570,152924,0.25039060097188903,0.26618450995265625
+atlas,2014,all available months,employment,10+ years,51146,162570,152924,0.3146090914682906,0.33445371557113335
+atlas,2014,all available months,employment,missing,9646,162570,152924,0.059334440548686716,
+atlas,2014,all available months,employment,invalid,0,162570,152924,0.0,
+atlas,2014,all available months,region,Northeast,33297,162570,162570,0.2048163867872301,0.2048163867872301
+atlas,2014,all available months,region,Midwest,28391,162570,162570,0.17463861721104754,0.17463861721104754
+atlas,2014,all available months,region,South,57067,162570,162570,0.35103032539829,0.35103032539829
+atlas,2014,all available months,region,West,43815,162570,162570,0.26951467060343237,0.26951467060343237
+atlas,2014,all available months,region,Other US territory,0,162570,162570,0.0,0.0
+atlas,2014,all available months,region,missing,0,162570,162570,0.0,
+atlas,2014,all available months,region,invalid,0,162570,162570,0.0,
+atlas,2014,all available months,zip_first_digit,0,13704,162570,162570,0.0842959955711386,0.0842959955711386
+atlas,2014,all available months,zip_first_digit,1,19989,162570,162570,0.12295626499354124,0.12295626499354124
+atlas,2014,all available months,zip_first_digit,2,15672,162570,162570,0.09640155010149475,0.09640155010149475
+atlas,2014,all available months,zip_first_digit,3,21598,162570,162570,0.13285354001353264,0.13285354001353264
+atlas,2014,all available months,zip_first_digit,4,13803,162570,162570,0.08490496401550102,0.08490496401550102
+atlas,2014,all available months,zip_first_digit,5,5955,162570,162570,0.03663037460786123,0.03663037460786123
+atlas,2014,all available months,zip_first_digit,6,10646,162570,162570,0.06548563695638802,0.06548563695638802
+atlas,2014,all available months,zip_first_digit,7,17884,162570,162570,0.11000799655533001,0.11000799655533001
+atlas,2014,all available months,zip_first_digit,8,12085,162570,162570,0.07433720858707019,0.07433720858707019
+atlas,2014,all available months,zip_first_digit,9,31234,162570,162570,0.19212646859814234,0.19212646859814234
+atlas,2014,all available months,zip_first_digit,missing,0,162570,162570,0.0,
+atlas,2014,all available months,zip_first_digit,invalid,0,162570,162570,0.0,
+atlas,2015,January to June,dti,"[0,10)",21470,120790,120790,0.1777465021938902,0.1777465021938902
+atlas,2015,January to June,dti,"[10,20)",49628,120790,120790,0.410861826310125,0.410861826310125
+atlas,2015,January to June,dti,"[20,30)",36603,120790,120790,0.3030300521566355,0.3030300521566355
+atlas,2015,January to June,dti,"[30,40)",13089,120790,120790,0.10836161933934928,0.10836161933934928
+atlas,2015,January to June,dti,"[40,50)",0,120790,120790,0.0,0.0
+atlas,2015,January to June,dti,"[50,100)",0,120790,120790,0.0,0.0
+atlas,2015,January to June,dti,100+,0,120790,120790,0.0,0.0
+atlas,2015,January to June,dti,missing,0,120790,120790,0.0,
+atlas,2015,January to June,dti,invalid,0,120790,120790,0.0,
+atlas,2015,January to June,employment,<1 year,10233,120790,113269,0.08471727792035764,0.09034245910178425
+atlas,2015,January to June,employment,1-4 years,36719,120790,113269,0.3039903965560063,0.3241751935657594
+atlas,2015,January to June,employment,5-9 years,28501,120790,113269,0.23595496315920192,0.2516222443916694
+atlas,2015,January to June,employment,10+ years,37816,120790,113269,0.3130722741948837,0.333860102940787
+atlas,2015,January to June,employment,missing,7521,120790,113269,0.06226508816955046,
+atlas,2015,January to June,employment,invalid,0,120790,113269,0.0,
+atlas,2015,January to June,region,Northeast,24005,120790,120790,0.198733338852554,0.198733338852554
+atlas,2015,January to June,region,Midwest,21268,120790,120790,0.17607417832602038,0.17607417832602038
+atlas,2015,January to June,region,South,42933,120790,120790,0.35543505257057706,0.35543505257057706
+atlas,2015,January to June,region,West,32584,120790,120790,0.2697574302508486,0.2697574302508486
+atlas,2015,January to June,region,Other US territory,0,120790,120790,0.0,0.0
+atlas,2015,January to June,region,missing,0,120790,120790,0.0,
+atlas,2015,January to June,region,invalid,0,120790,120790,0.0,
+atlas,2015,January to June,zip_first_digit,0,10091,120790,120790,0.08354168391423131,0.08354168391423131
+atlas,2015,January to June,zip_first_digit,1,14261,120790,120790,0.11806440930540607,0.11806440930540607
+atlas,2015,January to June,zip_first_digit,2,11718,120790,120790,0.0970113419985098,0.0970113419985098
+atlas,2015,January to June,zip_first_digit,3,16472,120790,120790,0.13636890471065485,0.13636890471065485
+atlas,2015,January to June,zip_first_digit,4,10306,120790,120790,0.08532163258547892,0.08532163258547892
+atlas,2015,January to June,zip_first_digit,5,4546,120790,120790,0.037635565858100836,0.037635565858100836
+atlas,2015,January to June,zip_first_digit,6,7883,120790,120790,0.0652620250020697,0.0652620250020697
+atlas,2015,January to June,zip_first_digit,7,13291,120790,120790,0.11003394320721914,0.11003394320721914
+atlas,2015,January to June,zip_first_digit,8,8962,120790,120790,0.07419488368242404,0.07419488368242404
+atlas,2015,January to June,zip_first_digit,9,23260,120790,120790,0.19256560973590528,0.19256560973590528
+atlas,2015,January to June,zip_first_digit,missing,0,120790,120790,0.0,
+atlas,2015,January to June,zip_first_digit,invalid,0,120790,120790,0.0,
+rejected_window,ALL,all available months,dti,"[0,10)",1278547,4648609,4281747,0.2750386190793848,0.2986040511034398
+rejected_window,ALL,all available months,dti,"[10,20)",990810,4648609,4281747,0.21314117836109683,0.23140320995145205
+rejected_window,ALL,all available months,dti,"[20,30)",737848,4648609,4281747,0.15872447005114865,0.17232405370985254
+rejected_window,ALL,all available months,dti,"[30,40)",526444,4648609,4281747,0.11324764031562991,0.12295074884153594
+rejected_window,ALL,all available months,dti,"[40,50)",317663,4648609,4281747,0.06833506539267983,0.07419004439075919
+rejected_window,ALL,all available months,dti,"[50,100)",300146,4648609,4281747,0.06456684139276932,0.07009895727141281
+rejected_window,ALL,all available months,dti,100+,130289,4648609,4281747,0.02802752393242796,0.03042893473154766
+rejected_window,ALL,all available months,dti,missing,0,4648609,4281747,0.0,
+rejected_window,ALL,all available months,dti,invalid,366862,4648609,4281747,0.07891866147486269,
+rejected_window,ALL,all available months,employment,<1 year,3989610,4648609,4571453,0.8582373781060098,0.872722523889013
+rejected_window,ALL,all available months,employment,1-4 years,160407,4648609,4571453,0.03450645128467462,0.035088843743991245
+rejected_window,ALL,all available months,employment,5-9 years,289251,4648609,4571453,0.06222312954262232,0.06327331813320622
+rejected_window,ALL,all available months,employment,10+ years,132185,4648609,4571453,0.02843538787624427,0.02891531423378956
+rejected_window,ALL,all available months,employment,missing,77156,4648609,4571453,0.016597653190449015,
+rejected_window,ALL,all available months,employment,invalid,0,4648609,4571453,0.0,
+rejected_window,ALL,all available months,region,Northeast,922701,4648609,4648609,0.1984896987464422,0.1984896987464422
+rejected_window,ALL,all available months,region,Midwest,804965,4648609,4648609,0.1731625524968867,0.1731625524968867
+rejected_window,ALL,all available months,region,South,1849169,4648609,4648609,0.39778974742767137,0.39778974742767137
+rejected_window,ALL,all available months,region,West,1071774,4648609,4648609,0.2305580013289997,0.2305580013289997
+rejected_window,ALL,all available months,region,Other US territory,0,4648609,4648609,0.0,0.0
+rejected_window,ALL,all available months,region,missing,0,4648609,4648609,0.0,
+rejected_window,ALL,all available months,region,invalid,0,4648609,4648609,0.0,
+rejected_window,ALL,all available months,zip_first_digit,0,362153,4648609,4648607,0.07790567027685055,0.07790570379470667
+rejected_window,ALL,all available months,zip_first_digit,1,577673,4648609,4648607,0.12426792616888192,0.1242679796334687
+rejected_window,ALL,all available months,zip_first_digit,2,498534,4648609,4648607,0.10724369375871363,0.10724373989885572
+rejected_window,ALL,all available months,zip_first_digit,3,700541,4648609,4648607,0.15069905857859847,0.15069912341482083
+rejected_window,ALL,all available months,zip_first_digit,4,431599,4648609,4648607,0.0928447628096921,0.0928448027548898
+rejected_window,ALL,all available months,zip_first_digit,5,149922,4648609,4648607,0.03225093786119676,0.03225095173672457
+rejected_window,ALL,all available months,zip_first_digit,6,297165,4648609,4648607,0.06392557429545054,0.0639256017985603
+rejected_window,ALL,all available months,zip_first_digit,7,573769,4648609,4648607,0.12342810505250065,0.1234281581557658
+rejected_window,ALL,all available months,zip_first_digit,8,296772,4648609,4648607,0.06384103287671646,0.06384106034345342
+rejected_window,ALL,all available months,zip_first_digit,9,760479,4648609,4648607,0.1635928080851713,0.1635928784687542
+rejected_window,ALL,all available months,zip_first_digit,missing,2,4648609,4648607,4.30236227654337e-07,
+rejected_window,ALL,all available months,zip_first_digit,invalid,0,4648609,4648607,0.0,
+rejected_window,2009,all available months,dti,"[0,10)",18733,56991,52592,0.32870102296853887,0.35619485853361726
+rejected_window,2009,all available months,dti,"[10,20)",10210,56991,52592,0.17915109403239107,0.19413599026467904
+rejected_window,2009,all available months,dti,"[20,30)",8658,56991,52592,0.15191872400905407,0.1646257986005476
+rejected_window,2009,all available months,dti,"[30,40)",5570,56991,52592,0.09773473004509484,0.10590964405232735
+rejected_window,2009,all available months,dti,"[40,50)",2615,56991,52592,0.045884437893702515,0.049722391238211136
+rejected_window,2009,all available months,dti,"[50,100)",2877,56991,52592,0.050481654998157606,0.05470413751140858
+rejected_window,2009,all available months,dti,100+,3929,56991,52592,0.06894070993665667,0.074707179799209
+rejected_window,2009,all available months,dti,missing,0,56991,52592,0.0,
+rejected_window,2009,all available months,dti,invalid,4399,56991,52592,0.07718762611640434,
+rejected_window,2009,all available months,employment,<1 year,16518,56991,56978,0.28983523714270676,0.28990136543929235
+rejected_window,2009,all available months,employment,1-4 years,24169,56991,56978,0.42408450457089714,0.42418126294359226
+rejected_window,2009,all available months,employment,5-9 years,9281,56991,56978,0.16285027460476215,0.16288743023623153
+rejected_window,2009,all available months,employment,10+ years,7010,56991,56978,0.12300187748942816,0.12302994138088386
+rejected_window,2009,all available months,employment,missing,13,56991,56978,0.00022810619220578688,
+rejected_window,2009,all available months,employment,invalid,0,56991,56978,0.0,
+rejected_window,2009,all available months,region,Northeast,12028,56991,56991,0.2110508676808619,0.2110508676808619
+rejected_window,2009,all available months,region,Midwest,10467,56991,56991,0.1836605779859978,0.1836605779859978
+rejected_window,2009,all available months,region,South,21392,56991,56991,0.3753575125897071,0.3753575125897071
+rejected_window,2009,all available months,region,West,13104,56991,56991,0.22993104174343318,0.22993104174343318
+rejected_window,2009,all available months,region,Other US territory,0,56991,56991,0.0,0.0
+rejected_window,2009,all available months,region,missing,0,56991,56991,0.0,
+rejected_window,2009,all available months,region,invalid,0,56991,56991,0.0,
+rejected_window,2009,all available months,zip_first_digit,0,4856,56991,56991,0.08520643610394624,0.08520643610394624
+rejected_window,2009,all available months,zip_first_digit,1,7299,56991,56991,0.1280728536084645,0.1280728536084645
+rejected_window,2009,all available months,zip_first_digit,2,5144,56991,56991,0.0902598655928129,0.0902598655928129
+rejected_window,2009,all available months,zip_first_digit,3,8661,56991,56991,0.1519713638995631,0.1519713638995631
+rejected_window,2009,all available months,zip_first_digit,4,5233,56991,56991,0.09182151567791405,0.09182151567791405
+rejected_window,2009,all available months,zip_first_digit,5,2093,56991,56991,0.03672509694513169,0.03672509694513169
+rejected_window,2009,all available months,zip_first_digit,6,4077,56991,56991,0.0715376112017687,0.0715376112017687
+rejected_window,2009,all available months,zip_first_digit,7,6701,56991,56991,0.11757996876699829,0.11757996876699829
+rejected_window,2009,all available months,zip_first_digit,8,3744,56991,56991,0.06569458335526662,0.06569458335526662
+rejected_window,2009,all available months,zip_first_digit,9,9183,56991,56991,0.1611307048481339,0.1611307048481339
+rejected_window,2009,all available months,zip_first_digit,missing,0,56991,56991,0.0,
+rejected_window,2009,all available months,zip_first_digit,invalid,0,56991,56991,0.0,
+rejected_window,2010,all available months,dti,"[0,10)",38094,112561,108964,0.3384298291593003,0.3496017033148563
+rejected_window,2010,all available months,dti,"[10,20)",21579,112561,108964,0.19170938424498715,0.19803788407180353
+rejected_window,2010,all available months,dti,"[20,30)",19869,112561,108964,0.17651762155631168,0.18234462758342204
+rejected_window,2010,all available months,dti,"[30,40)",13620,112561,108964,0.12100105720453798,0.12499541132851216
+rejected_window,2010,all available months,dti,"[40,50)",6294,112561,108964,0.05591634758042306,0.05776219668881465
+rejected_window,2010,all available months,dti,"[50,100)",6722,112561,108964,0.05971873028846581,0.061690099482397856
+rejected_window,2010,all available months,dti,100+,2786,112561,108964,0.02475102388926893,0.025568077530193457
+rejected_window,2010,all available months,dti,missing,0,112561,108964,0.0,
+rejected_window,2010,all available months,dti,invalid,3597,112561,108964,0.031956006076705075,
+rejected_window,2010,all available months,employment,<1 year,74803,112561,109945,0.6645552189479482,0.6803674564555005
+rejected_window,2010,all available months,employment,1-4 years,17832,112561,109945,0.15842076740611757,0.16219018600209195
+rejected_window,2010,all available months,employment,5-9 years,9423,112561,109945,0.08371460807917484,0.08570648960844059
+rejected_window,2010,all available months,employment,10+ years,7887,112561,109945,0.07006867387461022,0.07173586793396698
+rejected_window,2010,all available months,employment,missing,2616,112561,109945,0.023240731692149144,
+rejected_window,2010,all available months,employment,invalid,0,112561,109945,0.0,
+rejected_window,2010,all available months,region,Northeast,25914,112561,112561,0.23022183527154166,0.23022183527154166
+rejected_window,2010,all available months,region,Midwest,18571,112561,112561,0.16498609642771475,0.16498609642771475
+rejected_window,2010,all available months,region,South,40642,112561,112561,0.3610664439726015,0.3610664439726015
+rejected_window,2010,all available months,region,West,27434,112561,112561,0.24372562432814207,0.24372562432814207
+rejected_window,2010,all available months,region,Other US territory,0,112561,112561,0.0,0.0
+rejected_window,2010,all available months,region,missing,0,112561,112561,0.0,
+rejected_window,2010,all available months,region,invalid,0,112561,112561,0.0,
+rejected_window,2010,all available months,zip_first_digit,0,10625,112561,112561,0.0943932623199865,0.0943932623199865
+rejected_window,2010,all available months,zip_first_digit,1,15681,112561,112561,0.13931112907667842,0.13931112907667842
+rejected_window,2010,all available months,zip_first_digit,2,10709,112561,112561,0.09513952434679862,0.09513952434679862
+rejected_window,2010,all available months,zip_first_digit,3,15141,112561,112561,0.13451373033288616,0.13451373033288616
+rejected_window,2010,all available months,zip_first_digit,4,8959,112561,112561,0.07959239878821261,0.07959239878821261
+rejected_window,2010,all available months,zip_first_digit,5,3960,112561,112561,0.0351809241211432,0.0351809241211432
+rejected_window,2010,all available months,zip_first_digit,6,7471,112561,112561,0.06637290002754062,0.06637290002754062
+rejected_window,2010,all available months,zip_first_digit,7,12927,112561,112561,0.11484439548333793,0.11484439548333793
+rejected_window,2010,all available months,zip_first_digit,8,7442,112561,112561,0.06611526194685548,0.06611526194685548
+rejected_window,2010,all available months,zip_first_digit,9,19646,112561,112561,0.17453647355656043,0.17453647355656043
+rejected_window,2010,all available months,zip_first_digit,missing,0,112561,112561,0.0,
+rejected_window,2010,all available months,zip_first_digit,invalid,0,112561,112561,0.0,
+rejected_window,2011,all available months,dti,"[0,10)",76798,217792,211970,0.3526208492506612,0.3623059866962306
+rejected_window,2011,all available months,dti,"[10,20)",46431,217792,211970,0.21318964883925948,0.2190451478982875
+rejected_window,2011,all available months,dti,"[20,30)",36416,217792,211970,0.16720540699382896,0.17179789592866915
+rejected_window,2011,all available months,dti,"[30,40)",23799,217792,211970,0.10927398618865707,0.1122753219795254
+rejected_window,2011,all available months,dti,"[40,50)",10918,217792,211970,0.05013039964736997,0.05150728876727839
+rejected_window,2011,all available months,dti,"[50,100)",11089,217792,211970,0.05091555245371731,0.05231400669906119
+rejected_window,2011,all available months,dti,100+,6519,217792,211970,0.02993222891566265,0.030754352030947774
+rejected_window,2011,all available months,dti,missing,0,217792,211970,0.0,
+rejected_window,2011,all available months,dti,invalid,5822,217792,211970,0.026731927710843373,
+rejected_window,2011,all available months,employment,<1 year,181787,217792,215876,0.8346817146635321,0.8420899034630992
+rejected_window,2011,all available months,employment,1-4 years,15791,217792,215876,0.07250495885982956,0.07314847412403416
+rejected_window,2011,all available months,employment,5-9 years,10077,217792,215876,0.0462689171319424,0.04667957531175304
+rejected_window,2011,all available months,employment,10+ years,8221,217792,215876,0.037747024684102265,0.038082047101113604
+rejected_window,2011,all available months,employment,missing,1916,217792,215876,0.008797384660593594,
+rejected_window,2011,all available months,employment,invalid,0,217792,215876,0.0,
+rejected_window,2011,all available months,region,Northeast,45673,217792,217792,0.2097092638848075,0.2097092638848075
+rejected_window,2011,all available months,region,Midwest,36082,217792,217792,0.16567183367616808,0.16567183367616808
+rejected_window,2011,all available months,region,South,84548,217792,217792,0.38820526006464884,0.38820526006464884
+rejected_window,2011,all available months,region,West,51489,217792,217792,0.23641364237437554,0.23641364237437554
+rejected_window,2011,all available months,region,Other US territory,0,217792,217792,0.0,0.0
+rejected_window,2011,all available months,region,missing,0,217792,217792,0.0,
+rejected_window,2011,all available months,region,invalid,0,217792,217792,0.0,
+rejected_window,2011,all available months,zip_first_digit,0,19418,217792,217792,0.08915846312077579,0.08915846312077579
+rejected_window,2011,all available months,zip_first_digit,1,27130,217792,217792,0.12456839553335293,0.12456839553335293
+rejected_window,2011,all available months,zip_first_digit,2,24856,217792,217792,0.11412724066999706,0.11412724066999706
+rejected_window,2011,all available months,zip_first_digit,3,29361,217792,217792,0.13481211431090215,0.13481211431090215
+rejected_window,2011,all available months,zip_first_digit,4,17558,217792,217792,0.08061820452541875,0.08061820452541875
+rejected_window,2011,all available months,zip_first_digit,5,7035,217792,217792,0.03230146194534234,0.03230146194534234
+rejected_window,2011,all available months,zip_first_digit,6,15103,217792,217792,0.06934598148692331,0.06934598148692331
+rejected_window,2011,all available months,zip_first_digit,7,26509,217792,217792,0.12171705113135468,0.12171705113135468
+rejected_window,2011,all available months,zip_first_digit,8,14279,217792,217792,0.06556255509844255,0.06556255509844255
+rejected_window,2011,all available months,zip_first_digit,9,36543,217792,217792,0.16778853217749046,0.16778853217749046
+rejected_window,2011,all available months,zip_first_digit,missing,0,217792,217792,0.0,
+rejected_window,2011,all available months,zip_first_digit,invalid,0,217792,217792,0.0,
+rejected_window,2012,all available months,dti,"[0,10)",103914,337277,333051,0.3080969055109005,0.31200626931010567
+rejected_window,2012,all available months,dti,"[10,20)",80581,337277,333051,0.2389163803046161,0.24194792989662245
+rejected_window,2012,all available months,dti,"[20,30)",59737,337277,333051,0.17711554597556312,0.17936292039357335
+rejected_window,2012,all available months,dti,"[30,40)",40835,337277,333051,0.12107259018551517,0.12260884969569225
+rejected_window,2012,all available months,dti,"[40,50)",21309,337277,333051,0.06317952306264583,0.06398119206968302
+rejected_window,2012,all available months,dti,"[50,100)",19785,337277,333051,0.05866098192287052,0.059405316302908566
+rejected_window,2012,all available months,dti,100+,6890,337277,333051,0.020428312633236183,0.020687522331414708
+rejected_window,2012,all available months,dti,missing,0,337277,333051,0.0,
+rejected_window,2012,all available months,dti,invalid,4226,337277,333051,0.012529760404652555,
+rejected_window,2012,all available months,employment,<1 year,292868,337277,333693,0.86833077855887,0.8776570080882727
+rejected_window,2012,all available months,employment,1-4 years,17215,337277,333693,0.05104113236301319,0.051589335107419095
+rejected_window,2012,all available months,employment,5-9 years,13049,337277,333693,0.038689267278824234,0.039104805914418346
+rejected_window,2012,all available months,employment,10+ years,10561,337277,333693,0.031312541323600486,0.03164885088988981
+rejected_window,2012,all available months,employment,missing,3584,337277,333693,0.010626280475692087,
+rejected_window,2012,all available months,employment,invalid,0,337277,333693,0.0,
+rejected_window,2012,all available months,region,Northeast,72575,337277,337277,0.21517921471075704,0.21517921471075704
+rejected_window,2012,all available months,region,Midwest,54722,337277,337277,0.1622464621068143,0.1622464621068143
+rejected_window,2012,all available months,region,South,129399,337277,337277,0.3836579428778126,0.3836579428778126
+rejected_window,2012,all available months,region,West,80581,337277,337277,0.2389163803046161,0.2389163803046161
+rejected_window,2012,all available months,region,Other US territory,0,337277,337277,0.0,0.0
+rejected_window,2012,all available months,region,missing,0,337277,337277,0.0,
+rejected_window,2012,all available months,region,invalid,0,337277,337277,0.0,
+rejected_window,2012,all available months,zip_first_digit,0,30998,337277,337276,0.09190665239550874,0.09190692489237301
+rejected_window,2012,all available months,zip_first_digit,1,42859,337277,337276,0.12707359232915377,0.12707396909356136
+rejected_window,2012,all available months,zip_first_digit,2,36948,337277,337276,0.10954793834148192,0.10954826314353823
+rejected_window,2012,all available months,zip_first_digit,3,46313,337277,337276,0.1373144329438414,0.13731484007163272
+rejected_window,2012,all available months,zip_first_digit,4,26762,337277,337276,0.07934724277077891,0.07934747802986278
+rejected_window,2012,all available months,zip_first_digit,5,10711,337277,337276,0.03175727962475947,0.031757373782895906
+rejected_window,2012,all available months,zip_first_digit,6,22541,337277,337276,0.06683230697616499,0.06683250512933028
+rejected_window,2012,all available months,zip_first_digit,7,40754,337277,337276,0.12083243150288932,0.12083278976268694
+rejected_window,2012,all available months,zip_first_digit,8,22290,337277,337276,0.06608811155222562,0.06608830749890297
+rejected_window,2012,all available months,zip_first_digit,9,57100,337277,337276,0.1692970466411881,0.16929754859521579
+rejected_window,2012,all available months,zip_first_digit,missing,1,337277,337276,2.9649220077265866e-06,
+rejected_window,2012,all available months,zip_first_digit,invalid,0,337277,337276,0.0,
+rejected_window,2013,all available months,dti,"[0,10)",226551,760942,748869,0.297724399494311,0.3025242065034071
+rejected_window,2013,all available months,dti,"[10,20)",175034,760942,748869,0.23002278754491143,0.23373113321555572
+rejected_window,2013,all available months,dti,"[20,30)",129824,760942,748869,0.17060958653879008,0.17336009368794808
+rejected_window,2013,all available months,dti,"[30,40)",98669,760942,748869,0.12966691285275356,0.13175735676066175
+rejected_window,2013,all available months,dti,"[40,50)",53720,760942,748869,0.07059670776484936,0.07173484280962358
+rejected_window,2013,all available months,dti,"[50,100)",47579,760942,748869,0.0625264474821997,0.06353447665746613
+rejected_window,2013,all available months,dti,100+,17492,760942,748869,0.02298729732358051,0.023357890365337596
+rejected_window,2013,all available months,dti,missing,0,760942,748869,0.0,
+rejected_window,2013,all available months,dti,invalid,12073,760942,748869,0.01586586099860436,
+rejected_window,2013,all available months,employment,<1 year,651240,760942,749793,0.855833953179086,0.8685597224834054
+rejected_window,2013,all available months,employment,1-4 years,28621,760942,749793,0.03761259070993584,0.03817186876911361
+rejected_window,2013,all available months,employment,5-9 years,41226,760942,749793,0.054177585151036475,0.054983175356398364
+rejected_window,2013,all available months,employment,10+ years,28706,760942,749793,0.037724294361462504,0.038285233391082606
+rejected_window,2013,all available months,employment,missing,11149,760942,749793,0.014651576598479253,
+rejected_window,2013,all available months,employment,invalid,0,760942,749793,0.0,
+rejected_window,2013,all available months,region,Northeast,154011,760942,760942,0.20239518912085283,0.20239518912085283
+rejected_window,2013,all available months,region,Midwest,132188,760942,760942,0.17371626221183745,0.17371626221183745
+rejected_window,2013,all available months,region,South,296570,760942,760942,0.38974061097954904,0.38974061097954904
+rejected_window,2013,all available months,region,West,178173,760942,760942,0.2341479376877607,0.2341479376877607
+rejected_window,2013,all available months,region,Other US territory,0,760942,760942,0.0,0.0
+rejected_window,2013,all available months,region,missing,0,760942,760942,0.0,
+rejected_window,2013,all available months,region,invalid,0,760942,760942,0.0,
+rejected_window,2013,all available months,zip_first_digit,0,62328,760942,760942,0.08190900226298456,0.08190900226298456
+rejected_window,2013,all available months,zip_first_digit,1,94555,760942,760942,0.1242604561188632,0.1242604561188632
+rejected_window,2013,all available months,zip_first_digit,2,81263,760942,760942,0.10679263334130591,0.10679263334130591
+rejected_window,2013,all available months,zip_first_digit,3,111732,760942,760942,0.14683379285149198,0.14683379285149198
+rejected_window,2013,all available months,zip_first_digit,4,71032,760942,760942,0.09334745617931459,0.09334745617931459
+rejected_window,2013,all available months,zip_first_digit,5,24765,760942,760942,0.03254518741244405,0.03254518741244405
+rejected_window,2013,all available months,zip_first_digit,6,48773,760942,760942,0.06409555524599772,0.06409555524599772
+rejected_window,2013,all available months,zip_first_digit,7,91081,760942,760942,0.11969506217293828,0.11969506217293828
+rejected_window,2013,all available months,zip_first_digit,8,49034,760942,760942,0.06443855116421487,0.06443855116421487
+rejected_window,2013,all available months,zip_first_digit,9,126379,760942,760942,0.16608230325044485,0.16608230325044485
+rejected_window,2013,all available months,zip_first_digit,missing,0,760942,760942,0.0,
+rejected_window,2013,all available months,zip_first_digit,invalid,0,760942,760942,0.0,
+rejected_window,2014,all available months,dti,"[0,10)",502648,1933700,1700200,0.2599410456637534,0.29564051288083754
+rejected_window,2014,all available months,dti,"[10,20)",394679,1933700,1700200,0.20410560066194341,0.23213680743441947
+rejected_window,2014,all available months,dti,"[20,30)",290255,1933700,1700200,0.15010342866008172,0.17071815080578756
+rejected_window,2014,all available months,dti,"[30,40)",213087,1933700,1700200,0.11019651445415525,0.12533054934713564
+rejected_window,2014,all available months,dti,"[40,50)",125537,1933700,1700200,0.06492061850338729,0.07383660745794612
+rejected_window,2014,all available months,dti,"[50,100)",119196,1933700,1700200,0.06164141283549671,0.07010704622985531
+rejected_window,2014,all available months,dti,100+,54798,1933700,1700200,0.02833841857578735,0.03223032584401835
+rejected_window,2014,all available months,dti,missing,0,1933700,1700200,0.0,
+rejected_window,2014,all available months,dti,invalid,233500,1933700,1700200,0.12075296064539484,
+rejected_window,2014,all available months,employment,<1 year,1698015,1933700,1901919,0.8781170812432125,0.8927903869723158
+rejected_window,2014,all available months,employment,1-4 years,33571,1933700,1901919,0.017361017738015204,0.01765111973748619
+rejected_window,2014,all available months,employment,5-9 years,124158,1933700,1901919,0.0642074778921239,0.06528038260304461
+rejected_window,2014,all available months,employment,10+ years,46175,1933700,1901919,0.023879091896364484,0.024278110687153343
+rejected_window,2014,all available months,employment,missing,31781,1933700,1901919,0.01643533123028391,
+rejected_window,2014,all available months,employment,invalid,0,1933700,1901919,0.0,
+rejected_window,2014,all available months,region,Northeast,379956,1933700,1933700,0.19649169985002846,0.19649169985002846
+rejected_window,2014,all available months,region,Midwest,341409,1933700,1933700,0.17655737704918031,0.17655737704918031
+rejected_window,2014,all available months,region,South,778661,1933700,1933700,0.40267931943941665,0.40267931943941665
+rejected_window,2014,all available months,region,West,433674,1933700,1933700,0.22427160366137458,0.22427160366137458
+rejected_window,2014,all available months,region,Other US territory,0,1933700,1933700,0.0,0.0
+rejected_window,2014,all available months,region,missing,0,1933700,1933700,0.0,
+rejected_window,2014,all available months,region,invalid,0,1933700,1933700,0.0,
+rejected_window,2014,all available months,zip_first_digit,0,143111,1933700,1933699,0.07400889486476703,0.07400893313799096
+rejected_window,2014,all available months,zip_first_digit,1,243825,1933700,1933699,0.12609246522211304,0.1260925304300204
+rejected_window,2014,all available months,zip_first_digit,2,210703,1933700,1933699,0.10896364482598128,0.10896370117582933
+rejected_window,2014,all available months,zip_first_digit,3,292576,1933700,1933699,0.15130371826032993,0.15130379650607462
+rejected_window,2014,all available months,zip_first_digit,4,186489,1933700,1933699,0.09644153694988881,0.09644158682400931
+rejected_window,2014,all available months,zip_first_digit,5,62346,1933700,1933699,0.03224181620727103,0.032241832880918905
+rejected_window,2014,all available months,zip_first_digit,6,123378,1933700,1933699,0.06380410611780524,0.06380413911368832
+rejected_window,2014,all available months,zip_first_digit,7,243149,1933700,1933699,0.12574287635103687,0.1257429413781566
+rejected_window,2014,all available months,zip_first_digit,8,120038,1933700,1933699,0.06207684749444071,0.06207687959708311
+rejected_window,2014,all available months,zip_first_digit,9,308084,1933700,1933699,0.15932357656306562,0.15932365895622846
+rejected_window,2014,all available months,zip_first_digit,missing,1,1933700,1933699,5.171433004085432e-07,
+rejected_window,2014,all available months,zip_first_digit,invalid,0,1933700,1933699,0.0,
+rejected_window,2015,January to June,dti,"[0,10)",311809,1229346,1126101,0.2536381132732363,0.27689257002702244
+rejected_window,2015,January to June,dti,"[10,20)",262296,1229346,1126101,0.2133622267449522,0.23292404500129207
+rejected_window,2015,January to June,dti,"[20,30)",193089,1229346,1126101,0.15706644020479182,0.17146685776853055
+rejected_window,2015,January to June,dti,"[30,40)",130864,1229346,1126101,0.106450096230028,0.11620982487361257
+rejected_window,2015,January to June,dti,"[40,50)",97270,1229346,1126101,0.07912337128847372,0.08637768725895813
+rejected_window,2015,January to June,dti,"[50,100)",92898,1229346,1126101,0.07556700879980087,0.08249526463434452
+rejected_window,2015,January to June,dti,100+,37875,1229346,1126101,0.030809064331766646,0.033633750436239736
+rejected_window,2015,January to June,dti,missing,0,1229346,1126101,0.0,
+rejected_window,2015,January to June,dti,invalid,103245,1229346,1126101,0.08398367912695043,
+rejected_window,2015,January to June,employment,<1 year,1074379,1229346,1203249,0.8739435439656533,0.8928983111558788
+rejected_window,2015,January to June,employment,1-4 years,23208,1229346,1203249,0.01887833042935024,0.01928777834014406
+rejected_window,2015,January to June,employment,5-9 years,82037,1229346,1203249,0.06673222998244595,0.06817957047959317
+rejected_window,2015,January to June,employment,10+ years,23625,1229346,1203249,0.01921753517724058,0.01963434002438398
+rejected_window,2015,January to June,employment,missing,26097,1229346,1203249,0.021228360445309947,
+rejected_window,2015,January to June,employment,invalid,0,1229346,1203249,0.0,
+rejected_window,2015,January to June,region,Northeast,232544,1229346,1229346,0.18916074075158662,0.18916074075158662
+rejected_window,2015,January to June,region,Midwest,211526,1229346,1229346,0.17206384532914248,0.17206384532914248
+rejected_window,2015,January to June,region,South,497957,1229346,1229346,0.40505846197897094,0.40505846197897094
+rejected_window,2015,January to June,region,West,287319,1229346,1229346,0.23371695194029996,0.23371695194029996
+rejected_window,2015,January to June,region,Other US territory,0,1229346,1229346,0.0,0.0
+rejected_window,2015,January to June,region,missing,0,1229346,1229346,0.0,
+rejected_window,2015,January to June,region,invalid,0,1229346,1229346,0.0,
+rejected_window,2015,January to June,zip_first_digit,0,90817,1229346,1229346,0.07387423882291885,0.07387423882291885
+rejected_window,2015,January to June,zip_first_digit,1,146324,1229346,1229346,0.11902588856188576,0.11902588856188576
+rejected_window,2015,January to June,zip_first_digit,2,128911,1229346,1229346,0.10486144665537611,0.10486144665537611
+rejected_window,2015,January to June,zip_first_digit,3,196757,1229346,1229346,0.16005014048119895,0.16005014048119895
+rejected_window,2015,January to June,zip_first_digit,4,115566,1229346,1229346,0.09400608128224275,0.09400608128224275
+rejected_window,2015,January to June,zip_first_digit,5,39012,1229346,1229346,0.03173394634220146,0.03173394634220146
+rejected_window,2015,January to June,zip_first_digit,6,75822,1229346,1229346,0.06167669638978774,0.06167669638978774
+rejected_window,2015,January to June,zip_first_digit,7,152648,1229346,1229346,0.12417008718456805,0.12417008718456805
+rejected_window,2015,January to June,zip_first_digit,8,79945,1229346,1229346,0.06503051215849728,0.06503051215849728
+rejected_window,2015,January to June,zip_first_digit,9,203544,1229346,1229346,0.16557096212132305,0.16557096212132305
+rejected_window,2015,January to June,zip_first_digit,missing,0,1229346,1229346,0.0,
+rejected_window,2015,January to June,zip_first_digit,invalid,0,1229346,1229346,0.0,

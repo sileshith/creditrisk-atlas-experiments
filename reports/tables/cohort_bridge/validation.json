@@ -1,0 +1,31 @@
+{
+  "gate_b": "PASS",
+  "raw_sha256": {
+    "accepted": "55c16f75120f897683f02e7aabcf080d0e4a20c4832feb1d592cfa941bd62a2d",
+    "rejected": "c1f9f2a4ec5537ef0af44b24b2fb2f41f58fcaec45363ef32c6a2fb27347f6c5"
+  },
+  "atlas_reference_sha256": {
+    "src/creditrisk/cohort.py": "0657af813be332ab88aa1338a26e17f2a7d6552ea177963d2e51a3fe6f232a9e",
+    "scripts/prepare_lendingclub.py": "520a41cf341bc9be2eb2639695fd066a8c2a99e851a8ad6069101ae6e8c39ff6",
+    "configs/research_protocol.json": "d9faf0cfdaa9748ebd2d657fa9a1b8a4ded08bfacad1276fcb7b5327e34feb4a",
+    "reports/public/tables/split_design.json": "f598e92be897f431e762e6c461df5c6ec52aa74b1fc9ebf3486b33691b042826"
+  },
+  "splits": {
+    "train": 70753,
+    "tune": 41124,
+    "calibration": 59298,
+    "policy": 71955,
+    "holdout": 211405
+  },
+  "groups": {
+    "accepted_all": 2260668,
+    "accepted_window": 643451,
+    "atlas": 454535,
+    "rejected_window": 4648609
+  },
+  "tests": "18 passed, 15 dependency warnings in 1.59s",
+  "release_verification": "PASS, 46 explicitly allowlisted files",
+  "whitespace_check": "PASS",
+  "repeatability": "Two raw archive passes produced byte-identical aggregate outputs. The final implementation reproduces the Atlas term parser.",
+  "part_c_started": false
+}

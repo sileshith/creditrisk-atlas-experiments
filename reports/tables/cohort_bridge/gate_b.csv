@@ -1,0 +1,10 @@
+check,observed,expected,status
+source_rows,2260668,2260668,PASS
+eligible_before_status_filter,455791,455791,PASS
+resolved_rows,454535,454535,PASS
+excluded_status_or_legacy,1256,1256,PASS
+train,70753,70753,PASS
+tune,41124,41124,PASS
+calibration,59298,59298,PASS
+policy,71955,71955,PASS
+holdout,211405,211405,PASS

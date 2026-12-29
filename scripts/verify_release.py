@@ -23,6 +23,12 @@ PHASE2_PART_A = {
     "reports/tables/part_a_validation.json",
     "docs/PART_A_VALIDATION.md",
 }
+PHASE2_PART_B = {
+    "src/cohort_bridge.py", "tests/test_cohort_bridge.py", "scripts/build_bridge_report.py",
+    "docs/PART_B_COHORT_BRIDGE.md",
+    *("reports/tables/cohort_bridge/" + name for name in (
+        "gate_b.csv", "funnel.csv", "excluded_statuses.csv", "distributions.csv", "comparisons.csv", "validation.json")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
@@ -34,6 +40,8 @@ def main():
         tracked.update(subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "--others", "--exclude-standard", "-z"]).decode().strip("\0").split("\0"))
         tracked.discard("")
     expected = ALLOWED | PHASE2_PART_A if tracked & PHASE2_PART_A else ALLOWED
+    if tracked & PHASE2_PART_B:
+        expected |= PHASE2_PART_B
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
