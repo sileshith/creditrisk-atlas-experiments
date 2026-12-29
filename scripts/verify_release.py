@@ -32,6 +32,8 @@ PHASE2_PART_B = {
 ATLAS_METHOD_AUDIT = {
     "docs/ATLAS_METHOD_AUDIT.md", "scripts/audit_atlas_method.py", "scripts/build_atlas_audit.py",
     "tests/test_atlas_method_audit.py", "requirements-audit.txt",
+    "src/atlas_artifact_review.py", "tests/test_atlas_artifact_review.py",
+    "reports/tables/atlas_method_audit/artifact_closeout.json",
     *("reports/tables/atlas_method_audit/" + name for name in (
         "periods.csv", "feature_missingness.csv", "staging_fields.csv", "notebook_inventory.csv",
         "extraction.json", "feature_governance.csv", "status.csv", "notebook_artifact_review.csv",

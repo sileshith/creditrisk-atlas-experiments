@@ -60,45 +60,13 @@ items=[
 ('Synthetic leakage tests','Verified','tests/test_atlas_method_audit.py','Actual read-only Atlas functions, altered later data and labels, contaminated-refit positive controls','Test frozen APIs and train orchestration locally','Reduced tree counts and mocked partition loader. No proof of full real-data or historical as-of leakage prevention'),
 ('New untouched evaluation data','Missing','evaluate.py:evaluate; executed notebook section 6','Original holdout metrics already reported','Would provide new confirmatory evidence','Original final period cannot be described as newly untouched')]
 status=pd.DataFrame([dict(item=k,status=st,what_and_evidence=ev,why=why,source=src,remaining_limitations=lim) for k,st,src,ev,why,lim in items]);status.to_csv(T/'status.csv',index=False)
-# Artifact-level review for every actual helper display and custom display.
+# Every empirical display is annotated explicitly, separate from loader references.
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from src.atlas_artifact_review import build_review
 inventory=pd.read_csv(T/'notebook_inventory.csv')
-reviews=[]
-for row in inventory.itertuples():
- name=row.artifact
- if row.kind=='figure':
-  number=int(name[:2]); producer='src/creditrisk/figures.py:make' if number<=15 else 'src/creditrisk/extension_figures.py:make'
-  scopes={1:'All accepted source and cohort splits',2:'All accepted source, all vintages and terms',3:'All accepted source amounts and volume',4:'Development: train+tune+calibration+policy',5:'Development: train+tune+calibration+policy',6:'Development: train+tune+calibration+policy',7:'Missingness on development, correlations on train+tune',8:'Final evaluation',9:'Final evaluation',10:'Final evaluation',11:'Final evaluation with frozen policy thresholds',12:'WoE train+tune, permutation policy',13:'Train+tune reference versus final evaluation, monthly final evaluation',14:'Final evaluation paired issue-month bootstrap',15:'Final evaluation hypothetical principal exposure',16:'Full source 36-month loans by vintage, includes later outcomes',17:'Development',18:'Development',19:'Development broad regions',20:'Final evaluation',21:'Final evaluation diagnostic calibration fits',22:'Train+tune fit, reused policy validation',23:'Final evaluation income monitoring'}
-  scope=scopes[number]
-  files=[]
-  text=(a.atlas/producer.split(':')[0]).read_text()
-  # Figure save blocks contain their aggregate read calls. Names remain exact producer references.
-  saves=list(re.finditer(r'save\(f,root,["\']([^"\']+)["\']\)',text))
-  previous=text.index('def make(')
-  for match in saves:
-   if match.group(1)==name:
-    chunk=text[previous:match.end()]
-    files=re.findall(r'D\(["\']([^"\']+)["\']\)',chunk)
-    break
-   previous=match.end()
-  evidence=', '.join(files) if files else 'See exact producer block and its shared aggregate inputs'
- else:
-  producer='src/creditrisk/models.py:train' if name in ['tuning_log','calibration_selection','train_feature_quality','A_scorecard_information_value','negative_control'] else 'src/creditrisk/eda.py:generate' if name.startswith('risk_by') or name in ['purpose_pricing','seasoned_term_comparison'] else 'src/creditrisk/evaluate.py:evaluate' if name.startswith('holdout') or name in ['risk_deciles','feature_drift','score_drift','age_margin_sensitivity','paired_bootstrap','scenario_exposure'] else 'src/creditrisk/extensions.py:run' if name in ['vintage_label_comparison','income_purpose_risk','region_monitoring','extended_threshold_metrics','calibration_diagnostics','income_monitoring_holdout','development_challengers'] else 'src/creditrisk/sensitivity.py:run' if name=='development_sensitivity' else 'scripts/build_notebook.py:build and referenced JSON or CSV'
-  scope='Development only' if 'eda.py' in producer or 'models.py' in producer or 'sensitivity.py' in producer or name in ['income_purpose_risk','region_monitoring','development_challengers'] else 'Full source by vintage' if name=='vintage_label_comparison' else 'See adjacent notebook population definition and exact artifact producer'
-  evidence=name
- # Recover direct artifact summaries from aggregate files, never from individual records.
- aggregate=a.atlas/'reports/public/tables'/(name+'.csv')
- finding='Documentation or diagnostic display. Its context does not establish a performance or causal result.'
- if aggregate.is_file():
-  table=pd.read_csv(aggregate)
-  candidates=[k for k in ['observed_rate','roc_auc','ap','brier','missing_fraction','psi','information_value','prevalence','n'] if k in table]
-  if candidates:
-   key=candidates[0];values=pd.to_numeric(table[key],errors='coerce').dropna()
-   if len(values):finding=f'Saved aggregate {key} ranges from {values.min():.8g} to {values.max():.8g} across displayed source rows before optional notebook query filtering.'
- if row.kind=='figure':
-  finding=str(row.accompanying_interpretation)
-  if finding=='nan':finding='See source aggregate and preceding notebook narrative. No standalone interpretation established.'
- reviews.append(dict(cell_index_zero_based=row.cell_index_zero_based,artifact=name,kind=row.kind,population_and_periods=scope,producer=producer,aggregate_source=evidence,question='See section_question in notebook_inventory.csv for the exact adjacent question',main_finding=finding,does_not_establish='Causality, live PD validity, original decision-time availability or an untouched future test',interpretation_accompanies='Adjacent markdown exists, item-specific strength requires reading both preceding and following entries',flag='Train-only wording is broader than actual train+tune association fit' if name=='07_missingness_and_associations' else 'Broad outcome population includes later periods, generated after evaluation guard' if name in ['02_origination_and_censoring','16_label_and_vintage','seasoned_term_comparison'] else 'Generic adjacent text or custom display, inspect context' if row.kind=='custom_display' else 'No specific causal claim identified in adjacent prose'))
-review=pd.DataFrame(reviews);review.to_csv(T/'notebook_artifact_review.csv',index=False)
+review=build_review(a.atlas,inventory)
+review.to_csv(T/'notebook_artifact_review.csv',index=False)
 periods=pd.read_csv(T/'periods.csv')
 staging=json.loads((a.atlas/'reports/audit/staging_manifest.json').read_text())
 (T/'pipeline_summary.json').write_text(json.dumps({k:staging[k] for k in ['source_sha256','parsed_nonblank_source_records','recognized_nonloan_footer_records','recognized_nonloan_record_types','retained_loan_rows','unique_loan_ids','duplicate_id_occurrences','parse_failures','candidate_terminal_labels','checks']},indent=2)+'\n')
@@ -166,7 +134,7 @@ The executed notebook is an aggregate presentation of saved artifacts. [notebook
 
 Outcome-based borrower/purpose/grade and affordability segment tables in eda.generate use only train, tune, calibration and policy. Source-wide resolution, term and label diagnostics do include later loans. The EDA generator requires evaluation_complete.json. extensions.run verifies the lock chain before its post-hoc holdout diagnostics and fits its challengers on train plus tune with policy evaluation only. This supports implemented ordering, not a claim that all notebook EDA predates modeling. The notebook's display order is not treated as execution chronology of the underlying analytical pipeline.
 
-Most substantive figures have explanatory prose with appropriate descriptive limits. Tables sometimes share interpretation with an adjacent chart rather than receiving an individual interpretation. A heading alone is insufficient. The data-quality figure's broad train-only title is imprecise: correlations use train plus tune and missingness covers development. The model code itself comments train-only while using finaltrain for the association diagnostics. This is a naming/documentation discrepancy, not evidence that holdout fed those calculations. The title about policy indicators helping explain risk should be read as predictive association, not causation. No explicit unjustified causal effect claim was established in the inspected adjacent narrative. Dynamic artifact provenance that is not uniquely captured by a literal source read is marked for context review rather than inferred as certain.
+The artifact review now separates internal data-loading references from actual displays. Every substantive chart and analytical table has an explicit question, population and periods, source and aggregate evidence, computed finding, practical implication, limitation and interpretation assessment. Two combined displays are reviewed separately from their internal JSON lookups. Reference tables are classified as documentation rather than empirical findings. The original adjacent prose is assessed by topic rather than assumed adequate merely because text follows a cell. Tables can share interpretation with a relevant preceding chart. A heading alone is insufficient. The data-quality figure's broad train-only title is imprecise: correlations use train plus tune and missingness covers development. The model code itself comments train-only while using finaltrain for the association diagnostics. This is a naming/documentation discrepancy, not evidence that holdout fed those calculations. The title about policy indicators helping explain risk should be read as predictive association, not causation. No explicit unjustified causal effect claim was established in the inspected adjacent narrative. Literal aggregate sources and the original plotting filters were inspected directly, including dynamic driver-table names, model filters and the top-purpose subset. Findings are recomputed from the actual saved aggregate rows rather than copied from adjacent narrative. Original notebook interpretation is rated separately from the new audit explanation.
 
 ## Leakage fixture evidence and actual scope
 
@@ -223,5 +191,13 @@ Saved extraction, preservation and acceptance results are in the audit table dir
 '''
 if (T/'acceptance.json').exists():
     acceptance=json.loads((T/'acceptance.json').read_text())
-    text+='\nFinal acceptance: '+acceptance['tests']+'. Release verification: '+acceptance['release_verification']+'. Whitespace: '+acceptance['whitespace']+'. Complete fitted preprocessing and scorecard state and all synthetic model artifact hashes were unchanged in their fixture comparisons. See [acceptance.json](../reports/tables/atlas_method_audit/acceptance.json) and [leakage_tests.json](../reports/tables/atlas_method_audit/leakage_tests.json).\n'
+    text+='\nOriginal Stage 1 acceptance: '+acceptance['tests']+'. Release verification: '+acceptance['release_verification']+'. Whitespace: '+acceptance['whitespace']+'. Complete fitted preprocessing and scorecard state and all synthetic model artifact hashes were unchanged in their fixture comparisons. See [acceptance.json](../reports/tables/atlas_method_audit/acceptance.json) and [leakage_tests.json](../reports/tables/atlas_method_audit/leakage_tests.json).\n'
+text+='\n## Artifact interpretation closeout\n\nThe review labels internal_load entries as references, not extra displayed analytical artifacts. cohort_summary and partition_table represent the actual combined displays in cells 1 and 6. displayed_reference entries document design, registry or terminology. displayed_validation entries describe numerical reproduction scope. All substantive displayed_analytical and displayed_design entries contain artifact-specific findings and practical implications. Aggregate evidence filenames below are relative to the original reports/public/tables directory unless an explicit relative path is given. Cell indices are zero based.\n\n'
+text+=md(review.groupby('artifact_role').size().rename('entries').reset_index())+'\n\n'
+text+='The complete per-artifact review is saved in [notebook_artifact_review.csv](../reports/tables/atlas_method_audit/notebook_artifact_review.csv). The following summary exposes each displayed result and the judgment of its original interpretation. Full populations, code functions, evidence and limits are retained in the CSV.\n\n'
+shown=review[review.artifact_role!='internal_load'][['cell_index_zero_based','artifact','main_finding','credit_risk_implication','original_interpretation','interpretation_evidence']]
+text+=md(shown)+'\n'
+if (T/'artifact_closeout.json').exists():
+    closeout=json.loads((T/'artifact_closeout.json').read_text())
+    text+='\nCloseout validation: '+closeout['tests']+'. Release verification: '+closeout['release_verification']+'. Preservation: '+closeout['preservation']+'. No experimental model was fitted, and Part C remains unstarted. See [artifact_closeout.json](../reports/tables/atlas_method_audit/artifact_closeout.json).\n'
 Path('docs/ATLAS_METHOD_AUDIT.md').write_text(text)
