@@ -28,3 +28,7 @@ See the [complete Part A explanation](PART_A_VALIDATION.md), [independent reconc
 ## Part B cohort bridge
 
 Gate B passes. The independently reproduced cohort and all five chronological split counts match Atlas exactly. See the [complete cohort bridge and validation evidence](PART_B_COHORT_BRIDGE.md) for the funnel, four groups, annual missingness and invalid values, Phase 1 bands, overlap, exclusions and limits. Part C remains on hold for independent review and explicit authorization.
+
+## Supplementary Atlas methodology audit
+
+The [independent methodology audit](ATLAS_METHOD_AUDIT.md) distinguishes implemented practices from incomplete documentation and missing historical evidence. It includes the complete status table, feature governance, fitting periods, gaps, recommendations and exact leakage-test scope. The [audit evidence directory](../reports/tables/atlas_method_audit) contains aggregate period membership checks, feature missingness, staging fields, notebook inventory and preservation results. The actual Atlas imports were read only with bytecode disabled. All added modeling fixtures are explicitly made up. No Part C modeling was begun.

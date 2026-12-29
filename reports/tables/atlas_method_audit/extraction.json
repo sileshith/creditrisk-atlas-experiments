@@ -1,0 +1,10 @@
+{
+  "split_hashes_verified": true,
+  "partition_membership_disjoint": true,
+  "raw_staging_reengineering_matches_all_protocol_a_values": true,
+  "feature_count": 14,
+  "feature_period_rows": 70,
+  "notebook_cells": 89,
+  "inventory_rows": 64,
+  "protocol_sha256": "d9faf0cfdaa9748ebd2d657fa9a1b8a4ded08bfacad1276fcb7b5327e34feb4a"
+}

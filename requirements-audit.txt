@@ -1,0 +1,8 @@
+# Optional read-only Atlas method-audit test dependencies, Python 3.13.
+# Versions used by the successful local audit. No new installation is claimed.
+-r requirements-lock.txt
+scikit-learn==1.7.1
+scipy==1.17.1
+joblib==1.5.3
+threadpoolctl==3.6.0
+lightgbm==4.6.0

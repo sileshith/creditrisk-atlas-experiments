@@ -1,0 +1,11 @@
+{
+  "stage": "Stage 1 only",
+  "baseline": "79d40fa891cd920408ec88545d8af8409365286b",
+  "tests": "22 passed, 253 dependency warnings in 9.84s",
+  "actual_atlas_fixture_tests": 4,
+  "original_lock_chain": "Verified staging, protocol, five partitions, ten models, and locked evaluation table",
+  "original_source_notebook_raw_and_existing_evidence": "All unchanged, see preservation.json",
+  "release_verification": "PASS, 64 explicitly allowlisted files",
+  "whitespace": "PASS",
+  "part_c_started": false
+}

@@ -29,6 +29,14 @@ PHASE2_PART_B = {
     *("reports/tables/cohort_bridge/" + name for name in (
         "gate_b.csv", "funnel.csv", "excluded_statuses.csv", "distributions.csv", "comparisons.csv", "validation.json")),
 }
+ATLAS_METHOD_AUDIT = {
+    "docs/ATLAS_METHOD_AUDIT.md", "scripts/audit_atlas_method.py", "scripts/build_atlas_audit.py",
+    "tests/test_atlas_method_audit.py", "requirements-audit.txt",
+    *("reports/tables/atlas_method_audit/" + name for name in (
+        "periods.csv", "feature_missingness.csv", "staging_fields.csv", "notebook_inventory.csv",
+        "extraction.json", "feature_governance.csv", "status.csv", "notebook_artifact_review.csv",
+        "pipeline_summary.json", "fit_scope.csv", "preservation.json", "acceptance.json", "leakage_tests.json")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
@@ -42,6 +50,8 @@ def main():
     expected = ALLOWED | PHASE2_PART_A if tracked & PHASE2_PART_A else ALLOWED
     if tracked & PHASE2_PART_B:
         expected |= PHASE2_PART_B
+    if tracked & ATLAS_METHOD_AUDIT:
+        expected |= ATLAS_METHOD_AUDIT
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):

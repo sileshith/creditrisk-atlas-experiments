@@ -1,0 +1,31 @@
+{
+  "suite": "tests/test_atlas_method_audit.py",
+  "result": "4 passed within complete 22-test suite",
+  "actual_atlas_imports": true,
+  "synthetic_only": true,
+  "tests": [
+    {
+      "test": "row_local_features_and_governance",
+      "scope": "Earlier row features unchanged when later rows and labels change. Exact A schema rejects FICO."
+    },
+    {
+      "test": "frozen_preprocessing_and_scorecard",
+      "scope": "Transforming later data does not change fitted imputation or WoE state. Intentionally contaminated refits change encoded width/values and coefficients. Complete serialized fitted transformer and scorecard state also remains byte-identical after scoring."
+    },
+    {
+      "test": "calibration_frozen_after_fit",
+      "scope": "Scoring does not change fitted sigmoid. Corrupted-label refit changes parameters."
+    },
+    {
+      "test": "train_orchestration_never_reads_holdout",
+      "scope": "Actual train runs twice with production grid/folds, reduced synthetic tree counts, mocked partition loader. Holdout read fails the test. Altered holdout features/outcomes leave locked decisions identical. All fitted synthetic model artifact hashes are identical between runs."
+    }
+  ],
+  "limitations": [
+    "No complete real-data end-to-end leakage proof",
+    "No historical as-of feature or outcome availability proof",
+    "No person-level borrower-isolation proof",
+    "Optional tests skip without explicit ATLAS_READ_ONLY_DIR"
+  ],
+  "initial_test_fix": "Contaminated category fit changed encoded width. Positive-control assertion was corrected to detect width or value changes."
+}

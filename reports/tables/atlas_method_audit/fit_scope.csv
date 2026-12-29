@@ -1,0 +1,10 @@
+operation,initial_fit,final_fit,source
+Row-local features,No fitted population statistics,Same row-local rule on every period,features.py:engineer
+Median imputation and missing flags,"Pre-2012 in inner fold, all train in train/tune fold",Train plus tune,"models.py:prep, train"
+Scaling,Same candidate fit fold as imputation,Train plus tune,"models.py:prep, train"
+Category grouping,Same candidate fit fold as imputation,Train plus tune,"models.py:prep, train"
+WoE bins and weights,"Scorecard is singleton, no tuning candidate fit",Train plus tune for singleton final fit,"scorecard.py:WoeScorecard.fit, models.py:train"
+Model coefficients and trees,Fold fit for multi-candidate models,Train plus tune after selection,models.py:train
+Calibration maps,Calibration period only,Selected map remains fitted on calibration,"models.py:calibrator_fit, train"
+Calibration method selection,Policy Brier comparison,"Selected on policy, no holdout refit",models.py:train
+Review threshold,Policy prediction quantile,Frozen at evaluation,"models.py:train, evaluate.py:evaluate"
