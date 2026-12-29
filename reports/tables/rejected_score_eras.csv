@@ -1,0 +1,13 @@
+era,recorded_score_status,records
+before_2013_11_05,missing,35468
+before_2013_11_05,numeric,1366571
+before_2013_11_05,non_numeric,0
+on_2013_11_05,missing,309
+on_2013_11_05,numeric,3338
+on_2013_11_05,non_numeric,0
+after_2013_11_05,missing,18461853
+after_2013_11_05,numeric,7781202
+after_2013_11_05,non_numeric,0
+unknown_date,missing,0
+unknown_date,numeric,0
+unknown_date,non_numeric,0

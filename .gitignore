@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+data/
+private/
+*.csv.gz
+*.parquet
+*.joblib
+.env
+.DS_Store

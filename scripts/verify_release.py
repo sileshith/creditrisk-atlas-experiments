@@ -1,0 +1,31 @@
+"""Check the staged or committed Phase 1 tree for artifact scope and private paths."""
+import argparse
+import json
+import re
+import subprocess
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+ALLOWED={
+    ".gitignore","README.md","requirements-lock.txt","docs/FIELD_COMPARABILITY.md","docs/EXPLAIN.md","docs/VALIDATION.md",
+    "src/phase1.py","scripts/build_report.py","scripts/verify_release.py","tests/test_phase1.py",
+    "notebooks/01_archive_comparison.ipynb","reports/Phase_1_Summary.pdf",
+    *("reports/figures/"+s for s in ("01_record_counts.png","02_dti.png","03_employment.png","04_overlap.png","05_coverage.png","06_score_availability.png")),
+    *("reports/tables/"+s for s in ("archive_audit.json","band_distributions.csv","band_differences_by_year.csv","comparison_by_year.csv","format_and_policy_audit.csv","missingness.csv","rejected_score_availability_by_year.csv","rejected_score_eras.csv","summary_facts.json","year_counts.csv"))
+}
+# Construct the checks without embedding any path or credential examples.
+PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
+def main():
+    tracked=set(subprocess.check_output(["git","-C",str(ROOT),"ls-files","-z"]).decode().strip("\0").split("\0"))
+    if tracked!=ALLOWED:
+        raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-ALLOWED)}, missing={sorted(ALLOWED-tracked)}")
+    for name in sorted(tracked):
+        p=ROOT/name
+        if p.is_symlink() or not p.is_file():raise SystemExit("Unexpected nonregular file: "+name)
+        if p.suffix in {".md",".py",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and PATH.search(p.read_bytes()):
+            raise SystemExit("Private path or secret-shaped text: "+name)
+    nb=json.loads((ROOT/"notebooks/01_archive_comparison.ipynb").read_text())
+    code=[c for c in nb["cells"] if c["cell_type"]=="code"]
+    assert code and all(c["execution_count"] and not any(o["output_type"]=="error" for o in c["outputs"]) for c in code)
+    print(f"Release-scope check passed: {len(tracked)} allowlisted files; executed aggregate notebook, no raw/row-level artifacts or detected private paths.")
+if __name__=="__main__": main()

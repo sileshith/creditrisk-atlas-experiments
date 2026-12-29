@@ -1,0 +1,31 @@
+{
+  "accepted_records": 2260668,
+  "rejected_records": 27648741,
+  "total_records": 29909409,
+  "dti_accepted_ge30": 0.1089136348,
+  "dti_rejected_ge30": 0.3460312494,
+  "dti_gap_pp": 23.71176146,
+  "dti_gap_min_pp": 20.03230342,
+  "dti_gap_max_pp": 28.50433526,
+  "rejected_dti_invalid": 1203063,
+  "rejected_dti_invalid_share": 0.0435123971829314,
+  "accepted_dti_100plus_share": 0.001136366152,
+  "rejected_dti_100plus_share": 0.08207492355,
+  "dti_ge30_excluding_100plus_accepted": 0.10789988246702252,
+  "dti_ge30_excluding_100plus_rejected": 0.28755759335956343,
+  "dti_ge30_excluding_100plus_gap_pp": 17.96577108925409,
+  "employment_accepted_lt1": 0.08988149559,
+  "employment_rejected_lt1": 0.8612946226,
+  "employment_gap_pp": 77.1413127,
+  "employment_overlap_2009": 0.8824144838,
+  "employment_overlap_2010": 0.4331420642,
+  "employment_overlap_2011": 0.2584730199,
+  "overlap": {
+    "dti": 0.6878161728,
+    "employment": 0.228586873,
+    "region": 0.9464668073,
+    "zip_first_digit": 0.9409954442
+  },
+  "score_numeric_before_share": 0.9747025582027319,
+  "score_numeric_after_share": 0.2965051896587497
+}
