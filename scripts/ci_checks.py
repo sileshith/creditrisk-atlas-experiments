@@ -7,7 +7,7 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 TESTS=['test_phase1.py','test_rounding.py','test_cohort_bridge.py','test_partc.py',
        'test_partc_results.py','test_figure_validation.py','test_partd.py','test_parte.py',
-       'test_partf.py','test_partg.py']
+       'test_partf.py','test_partg.py','test_numerical_environment.py']
 
 
 def main():

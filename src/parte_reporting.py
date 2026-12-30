@@ -116,13 +116,14 @@ This is retrospective charge-off analysis among resolved accepted loans, not a f
 Use Python {claim('python',js(D+'validation.json','python_version'),'s')} and the pinned [base](requirements-lock.txt) and [audit/model](requirements-audit.txt) requirements. Obtain authorized local copies of `accepted_2007_to_2018Q4.csv.gz` and `rejected_2007_to_2018Q4.csv.gz`. Set `LENDINGCLUB_DATA_DIR` to their directory and `ATLAS_READ_ONLY_DIR` to the preserved original Atlas project. Its saved partitions are read-only verification references, not fitted inputs to the new experiment. Raw files, private rows, predictions and fitted real-data models stay out of Git.
 
 ```sh
-python -m pip install -r requirements-release.txt
+python scripts/create_reference_environment.py --prefix private/reference-environment --cache private/reference-packages
+conda activate "$PWD/private/reference-environment"
 export LENDINGCLUB_DATA_DIR="path/to/original-archives"
 export ATLAS_READ_ONLY_DIR="path/to/read-only-credit-risk-atlas"
 python scripts/reproduce_all.py
 ```
 
-The command runs fresh raw-data notebook reproduction in an ignored disposable execution checkout, including the frozen registered fitting procedure, and stops on a mismatch. It preserves committed results and historical validation evidence. See [reproduction requirements and platform limits](docs/REPRODUCIBILITY.md). Recorded raw reproduction times were:
+Exact scientific reproduction requires the locked [reference numerical environment](docs/NUMERICAL_ENVIRONMENT.md). Package-version pins alone support portable synthetic testing, not exact fitted-artifact reproduction. The command runs fresh raw-data notebook reproduction in an ignored disposable execution checkout, including the frozen registered fitting procedure, and stops on a mismatch. It preserves committed results and historical validation evidence. See [reproduction requirements and platform limits](docs/REPRODUCIBILITY.md). Recorded raw reproduction times were:
 
 | Notebook | Seconds |
 |---|---:|

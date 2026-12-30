@@ -1,0 +1,819 @@
+{
+  "status": "CONTROLLED_DIAGNOSTIC_PASS_FULL_GATE_PENDING",
+  "hypothesis": "Numerical backend and package build discrepancy",
+  "established": "Matching the required Conda builds and loaded OpenBLAS/OpenMP binaries restores exact development packet, benchmark and selection hashes in a fresh isolated environment.",
+  "causal_scope": "This changes the numerical build environment as a whole. It does not isolate every compiler, BLAS or solver-binary contribution, or explain every failed evaluation value individually.",
+  "original_control": {
+    "status": "PASS",
+    "checks": [
+      {
+        "file": "s1_1001.pkl",
+        "expected_sha256": "bf0f4633124eed081e4f61166589f6340518282ac65874d78adca63700468b5a",
+        "actual_sha256": "bf0f4633124eed081e4f61166589f6340518282ac65874d78adca63700468b5a",
+        "match": true
+      },
+      {
+        "file": "benchmark.pkl",
+        "expected_sha256": "3501e9fe5d0ce73708ea3a5f47c44de1ff9f5d27d9d93bf21c06d2de7c14d36e",
+        "actual_sha256": "3501e9fe5d0ce73708ea3a5f47c44de1ff9f5d27d9d93bf21c06d2de7c14d36e",
+        "match": true
+      },
+      {
+        "file": "selection.pkl",
+        "expected_sha256": "61a00465c60578f4e93ad1f3cb8abe68f97b149e3ef925452dbac8b30d209e1b",
+        "actual_sha256": "61a00465c60578f4e93ad1f3cb8abe68f97b149e3ef925452dbac8b30d209e1b",
+        "match": true
+      }
+    ],
+    "elapsed_seconds": 7.336171429007663,
+    "development_periods": [
+      "train",
+      "tune",
+      "calibration"
+    ],
+    "evaluation_features_or_outcomes_opened": false,
+    "selected_C": {
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.1
+    },
+    "benchmark_C": 1.0
+  },
+  "isolated_control": {
+    "status": "PASS",
+    "checks": [
+      {
+        "file": "s1_1001.pkl",
+        "expected_sha256": "bf0f4633124eed081e4f61166589f6340518282ac65874d78adca63700468b5a",
+        "actual_sha256": "bf0f4633124eed081e4f61166589f6340518282ac65874d78adca63700468b5a",
+        "match": true
+      },
+      {
+        "file": "benchmark.pkl",
+        "expected_sha256": "3501e9fe5d0ce73708ea3a5f47c44de1ff9f5d27d9d93bf21c06d2de7c14d36e",
+        "actual_sha256": "3501e9fe5d0ce73708ea3a5f47c44de1ff9f5d27d9d93bf21c06d2de7c14d36e",
+        "match": true
+      },
+      {
+        "file": "selection.pkl",
+        "expected_sha256": "61a00465c60578f4e93ad1f3cb8abe68f97b149e3ef925452dbac8b30d209e1b",
+        "actual_sha256": "61a00465c60578f4e93ad1f3cb8abe68f97b149e3ef925452dbac8b30d209e1b",
+        "match": true
+      }
+    ],
+    "elapsed_seconds": 11.600020906000282,
+    "development_periods": [
+      "train",
+      "tune",
+      "calibration"
+    ],
+    "evaluation_features_or_outcomes_opened": false,
+    "selected_C": {
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.1
+    },
+    "benchmark_C": 1.0
+  },
+  "parameter_comparison": {
+    "scenario": "s1",
+    "seed": 1001,
+    "components": [
+      {
+        "component": "model2_bins",
+        "equal": true
+      },
+      {
+        "component": "model2_woe0",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe1",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe2",
+        "shape": [
+          5
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe3",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe4",
+        "shape": [
+          2
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe5",
+        "shape": [
+          4
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe6",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe7",
+        "shape": [
+          2
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe8",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe9",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe10",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe11",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe12",
+        "shape": [
+          5
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_woe13",
+        "shape": [
+          15
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model2_coef_",
+        "shape": [
+          1,
+          14
+        ],
+        "equal": false,
+        "max_absolute_difference": 6.81805410740477e-10,
+        "changed_elements": 14
+      },
+      {
+        "component": "model2_calibration_coef_",
+        "shape": [
+          1,
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 4.1985304122249545e-11,
+        "changed_elements": 1
+      },
+      {
+        "component": "model2_intercept_",
+        "shape": [
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 5.469358299592386e-11,
+        "changed_elements": 1
+      },
+      {
+        "component": "model2_calibration_intercept_",
+        "shape": [
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.3070915183543974e-10,
+        "changed_elements": 1
+      },
+      {
+        "component": "model2_C",
+        "equal": true
+      },
+      {
+        "component": "model3_bins",
+        "equal": true
+      },
+      {
+        "component": "model3_woe0",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 5.070079625579815e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe1",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 2.1486765162254118e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe2",
+        "shape": [
+          5
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.0111270809520789e-07,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe3",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 4.373025311310563e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe4",
+        "shape": [
+          2
+        ],
+        "equal": false,
+        "max_absolute_difference": 2.636567139201358e-12,
+        "changed_elements": 1
+      },
+      {
+        "component": "model3_woe5",
+        "shape": [
+          4
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.4493953232053158e-08,
+        "changed_elements": 3
+      },
+      {
+        "component": "model3_woe6",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 3.71611038607611e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe7",
+        "shape": [
+          2
+        ],
+        "equal": false,
+        "max_absolute_difference": 2.636567139201358e-12,
+        "changed_elements": 1
+      },
+      {
+        "component": "model3_woe8",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 5.7578620760168064e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe9",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 2.795741302907828e-07,
+        "changed_elements": 6
+      },
+      {
+        "component": "model3_woe10",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 7.450924117968771e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe11",
+        "shape": [
+          6
+        ],
+        "equal": false,
+        "max_absolute_difference": 5.0444854515774296e-08,
+        "changed_elements": 5
+      },
+      {
+        "component": "model3_woe12",
+        "shape": [
+          5
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.2142570223611093e-07,
+        "changed_elements": 4
+      },
+      {
+        "component": "model3_woe13",
+        "shape": [
+          15
+        ],
+        "equal": false,
+        "max_absolute_difference": 5.909864252418018e-07,
+        "changed_elements": 14
+      },
+      {
+        "component": "model3_coef_",
+        "shape": [
+          1,
+          14
+        ],
+        "equal": false,
+        "max_absolute_difference": 7.999358489774178e-07,
+        "changed_elements": 14
+      },
+      {
+        "component": "model3_calibration_coef_",
+        "shape": [
+          1,
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 2.232793228085228e-08,
+        "changed_elements": 1
+      },
+      {
+        "component": "model3_intercept_",
+        "shape": [
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 4.252969554308095e-08,
+        "changed_elements": 1
+      },
+      {
+        "component": "model3_calibration_intercept_",
+        "shape": [
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 5.0124410844176737e-08,
+        "changed_elements": 1
+      },
+      {
+        "component": "model3_C",
+        "equal": true
+      },
+      {
+        "component": "model4_bins",
+        "equal": true
+      },
+      {
+        "component": "model4_woe0",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe1",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe2",
+        "shape": [
+          5
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe3",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe4",
+        "shape": [
+          2
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe5",
+        "shape": [
+          4
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe6",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe7",
+        "shape": [
+          2
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe8",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe9",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe10",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe11",
+        "shape": [
+          6
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe12",
+        "shape": [
+          5
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_woe13",
+        "shape": [
+          15
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "model4_coef_",
+        "shape": [
+          1,
+          14
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.458028753287266e-09,
+        "changed_elements": 14
+      },
+      {
+        "component": "model4_calibration_coef_",
+        "shape": [
+          1,
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 3.420275174192966e-11,
+        "changed_elements": 1
+      },
+      {
+        "component": "model4_intercept_",
+        "shape": [
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 2.035891455420824e-10,
+        "changed_elements": 1
+      },
+      {
+        "component": "model4_calibration_intercept_",
+        "shape": [
+          1
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.4631030761935726e-10,
+        "changed_elements": 1
+      },
+      {
+        "component": "model4_C",
+        "equal": true
+      },
+      {
+        "component": "propensity_coef",
+        "shape": [
+          1,
+          46
+        ],
+        "equal": false,
+        "max_absolute_difference": 4.624253620449936e-05,
+        "changed_elements": 33
+      },
+      {
+        "component": "propensity_scaler_mean",
+        "shape": [
+          24
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "propensity_scaler_scale",
+        "shape": [
+          24
+        ],
+        "equal": true,
+        "max_absolute_difference": 0.0,
+        "changed_elements": 0
+      },
+      {
+        "component": "fuzzy_training_probabilities",
+        "shape": [
+          70753
+        ],
+        "equal": false,
+        "max_absolute_difference": 1.508539404504461e-10,
+        "changed_elements": 70753
+      }
+    ],
+    "scope": "Frozen versus failed representative development fit. No evaluation outcomes opened. Aggregate differences only."
+  },
+  "linkage": {
+    "reference": [
+      {
+        "component": "numpy_core",
+        "filename": "_multiarray_umath.cpython-313-darwin.so",
+        "sha256": "a7e14699b47b4934ca3ef6c6f50b7723d3d33e55a99b9cd41ba8cdbd9efa9e64",
+        "linked_libraries": [
+          "@rpath/libopenblas.0.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libc++.1.dylib (compatibility version 1.0.0, current version 1.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1281.0.0)"
+        ]
+      },
+      {
+        "component": "numpy_linalg",
+        "filename": "_umath_linalg.cpython-313-darwin.so",
+        "sha256": "2dbdfc1cd148bf69307303e7b89277d4051b58793c9e80fc0163d565b8862f1c",
+        "linked_libraries": [
+          "@rpath/libopenblas.0.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1281.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_blas",
+        "filename": "_fblas.cpython-313-darwin.so",
+        "sha256": "bf0a1c6ac18c505d2c9ef11c5a136d09f7221d479d2500e6d0c7c7f2d3cbba43",
+        "linked_libraries": [
+          "@rpath/liblapack.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libblas.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libcblas.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_lapack",
+        "filename": "_flapack.cpython-313-darwin.so",
+        "sha256": "755d053e807c2d327166cc67ecb43d112849de20b8d21ae1cdc2fa72ba025cc2",
+        "linked_libraries": [
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)",
+          "@rpath/liblapack.3.dylib (compatibility version 0.0.0, current version 0.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_lbfgsb",
+        "filename": "_lbfgsb.cpython-313-darwin.so",
+        "sha256": "6fc074e5c84fb8496fbdb74ab8767c68793cb0ac78724432d74155e80786830b",
+        "linked_libraries": [
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)",
+          "@rpath/liblapack.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libblas.3.dylib (compatibility version 0.0.0, current version 0.0.0)"
+        ]
+      }
+    ],
+    "isolated": [
+      {
+        "component": "numpy_core",
+        "filename": "_multiarray_umath.cpython-313-darwin.so",
+        "sha256": "a7e14699b47b4934ca3ef6c6f50b7723d3d33e55a99b9cd41ba8cdbd9efa9e64",
+        "linked_libraries": [
+          "@rpath/libopenblas.0.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libc++.1.dylib (compatibility version 1.0.0, current version 1.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1281.0.0)"
+        ]
+      },
+      {
+        "component": "numpy_linalg",
+        "filename": "_umath_linalg.cpython-313-darwin.so",
+        "sha256": "2dbdfc1cd148bf69307303e7b89277d4051b58793c9e80fc0163d565b8862f1c",
+        "linked_libraries": [
+          "@rpath/libopenblas.0.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1281.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_blas",
+        "filename": "_fblas.cpython-313-darwin.so",
+        "sha256": "bf0a1c6ac18c505d2c9ef11c5a136d09f7221d479d2500e6d0c7c7f2d3cbba43",
+        "linked_libraries": [
+          "@rpath/liblapack.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libblas.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libcblas.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_lapack",
+        "filename": "_flapack.cpython-313-darwin.so",
+        "sha256": "755d053e807c2d327166cc67ecb43d112849de20b8d21ae1cdc2fa72ba025cc2",
+        "linked_libraries": [
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)",
+          "@rpath/liblapack.3.dylib (compatibility version 0.0.0, current version 0.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_lbfgsb",
+        "filename": "_lbfgsb.cpython-313-darwin.so",
+        "sha256": "6fc074e5c84fb8496fbdb74ab8767c68793cb0ac78724432d74155e80786830b",
+        "linked_libraries": [
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)",
+          "@rpath/liblapack.3.dylib (compatibility version 0.0.0, current version 0.0.0)",
+          "@rpath/libblas.3.dylib (compatibility version 0.0.0, current version 0.0.0)"
+        ]
+      }
+    ],
+    "failed": [
+      {
+        "component": "numpy_core",
+        "filename": "_multiarray_umath.cpython-313-darwin.so",
+        "sha256": "67b5af43a34013c75fa55743dbb43302c23d0b22a4838ff5a2dcd72560aeff93",
+        "linked_libraries": [
+          "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)",
+          "/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1600.157.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1336.61.1)"
+        ]
+      },
+      {
+        "component": "numpy_linalg",
+        "filename": "_umath_linalg.cpython-313-darwin.so",
+        "sha256": "8a2c6dcf5d29c36647bf13499f9498a853eb4f7a0bcbcca2da654573c85a05a7",
+        "linked_libraries": [
+          "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)",
+          "/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1600.157.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1336.61.1)"
+        ]
+      },
+      {
+        "component": "scipy_blas",
+        "filename": "_fblas.cpython-313-darwin.so",
+        "sha256": "db1d959e41eea6334710bdd0cf035cbcf75bb3d0192a76cbb6a42f4d752871e7",
+        "linked_libraries": [
+          "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)",
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_lapack",
+        "filename": "_flapack.cpython-313-darwin.so",
+        "sha256": "865188ab9729fdfe4d632a036bdff972abb5dce336dcf6438bb3c7a9a565b65d",
+        "linked_libraries": [
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)",
+          "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)"
+        ]
+      },
+      {
+        "component": "scipy_lbfgsb",
+        "filename": "_lbfgsb.cpython-313-darwin.so",
+        "sha256": "065a962d5878d3d27eec800ce80c7fb57aee84168037e170f8e57806a90f355f",
+        "linked_libraries": [
+          "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)",
+          "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)"
+        ]
+      }
+    ]
+  },
+  "synthetic_fixture": {
+    "label": "Explicitly made-up data",
+    "seed": 39001,
+    "reference_hash": "190eab6e5b40c37845a64cc9bc9590726a78086fe13f3e3998b79e38c1862b91",
+    "isolated_hash": "190eab6e5b40c37845a64cc9bc9590726a78086fe13f3e3998b79e38c1862b91",
+    "failed_backend_hash": "1718f5904e47f235d91cf8db95453846ab97944010ed83f760dfd5f339c00e36",
+    "reference_and_isolated_identical": true,
+    "failed_backend_different": true,
+    "maximum_coefficient_difference": 1.6653345369377348e-16
+  },
+  "reconstruction": {
+    "conda_packages": 119,
+    "conda_archives_sha256_verified": 119,
+    "pip_artifacts": 6,
+    "conda_seconds": 65.08720472300774,
+    "pip_seconds": 12.68057032499928
+  },
+  "no_evaluation_outcomes_opened": true,
+  "existing_reference_environment_modified": false,
+  "scientific_settings_changed": false,
+  "expected_hashes_changed": false,
+  "correction_validation": {
+    "full_suite": "106 passed, 253 warnings in 44.54s",
+    "release": "PASS, 210 allowlisted files",
+    "external_preservation": "PASS, including all 174 protected release-baseline hashes",
+    "scientific_code_and_plan_unchanged": true,
+    "whitespace": "PASS"
+  }
+}

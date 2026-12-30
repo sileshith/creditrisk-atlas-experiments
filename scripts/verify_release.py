@@ -88,12 +88,15 @@ PART_F_PRESENTATION = {
 }
 PART_G_RELEASE = {
     ".gitattributes", ".github/workflows/validate.yml", "requirements-release.txt", "tests/test_partg.py",
+    "environments/reference-osx-64.explicit.txt", "environments/reference-osx-64.pip.txt", "environments/reference-osx-64.json",
+    "scripts/check_numerical_environment.py", "scripts/create_reference_environment.py", "tests/test_numerical_environment.py",
+    "docs/NUMERICAL_ENVIRONMENT.md",
     "scripts/audit_release_history.py", "scripts/ci_checks.py", "scripts/reproduce_all.py", "scripts/verify_partg.py",
     "docs/REPRODUCIBILITY.md", "docs/DATA_USE.md", "docs/RELEASE_READINESS.md", "docs/GIT_LINE_ENDINGS.md",
     *("reports/tables/part_g/"+name for name in (
         "baseline.json", "history.json", "rights.json", "ci.json", "tests.json",
         "links.json", "clean_clone.json", "validation.json", "commit_history.json",
-        "line_endings.json", "failed_clean_clone.json")),
+        "line_endings.json", "failed_clean_clone.json", "numerical_environment.json", "reference_environment_audit.json", "failed_backend_clone.json")),
 }
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")

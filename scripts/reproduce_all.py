@@ -17,6 +17,9 @@ def main():
     args=parser.parse_args();output=(ROOT/args.output).resolve()
     from src.notebook_reproduction import raw_directory,atlas_directory
     raw_directory();atlas_directory()
+    preflight_environment=os.environ.copy()
+    preflight_environment.update(PYTHONDONTWRITEBYTECODE='1',OPENBLAS_NUM_THREADS='1',VECLIB_MAXIMUM_THREADS='1')
+    subprocess.run([sys.executable,str(ROOT/'scripts/check_numerical_environment.py')],env=preflight_environment,check=True,stdout=subprocess.DEVNULL)
     if output.exists():raise FileExistsError('Choose a new private reproduction output directory')
     if not output.is_relative_to(ROOT/'private'):raise ValueError('Reproduction output must remain under ignored private/')
     output.mkdir(parents=True);start=time.monotonic()
