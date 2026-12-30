@@ -1,0 +1,1531 @@
+[
+  {
+    "id": "README_primary",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "estimate",
+      "where": {
+        "hypothesis": "H2",
+        "scenario": "s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00004367"
+  },
+  {
+    "id": "README_primary_lo",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "sampling_lower",
+      "where": {
+        "hypothesis": "H2",
+        "scenario": "s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00005342"
+  },
+  {
+    "id": "README_primary_hi",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "sampling_upper",
+      "where": {
+        "hypothesis": "H2",
+        "scenario": "s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00003455"
+  },
+  {
+    "id": "README_accepted",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/archive_audit.json",
+      "path": [
+        "accepted",
+        "record_count"
+      ]
+    },
+    "format": "n",
+    "reported": "2,260,668"
+  },
+  {
+    "id": "README_rejected",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/archive_audit.json",
+      "path": [
+        "rejected",
+        "record_count"
+      ]
+    },
+    "format": "n",
+    "reported": "27,648,741"
+  },
+  {
+    "id": "README_cohort",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/cohort_bridge/validation.json",
+      "path": [
+        "groups",
+        "atlas"
+      ]
+    },
+    "format": "n",
+    "reported": "454,535"
+  },
+  {
+    "id": "README_holdout",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/cohort_bridge/validation.json",
+      "path": [
+        "splits",
+        "holdout"
+      ]
+    },
+    "format": "n",
+    "reported": "211,405"
+  },
+  {
+    "id": "README_floor",
+    "document": "README.md",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.05"
+    },
+    "format": "pct2",
+    "reported": "5.00%"
+  },
+  {
+    "id": "README_ceiling",
+    "document": "README.md",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.95"
+    },
+    "format": "pct2",
+    "reported": "95.00%"
+  },
+  {
+    "id": "README_target",
+    "document": "README.md",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.60"
+    },
+    "format": "pct2",
+    "reported": "60.00%"
+  },
+  {
+    "id": "README_brier_s1_1",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 1,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130569"
+  },
+  {
+    "id": "README_brier_s2_1",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 1,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.135853"
+  },
+  {
+    "id": "README_brier_hard_1",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 1,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.152231"
+  },
+  {
+    "id": "README_brier_s1_2",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130716"
+  },
+  {
+    "id": "README_brier_s2_2",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.136301"
+  },
+  {
+    "id": "README_brier_hard_2",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.155137"
+  },
+  {
+    "id": "README_brier_s1_3",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 3,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130672"
+  },
+  {
+    "id": "README_brier_s2_3",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 3,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.136234"
+  },
+  {
+    "id": "README_brier_hard_3",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 3,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.154980"
+  },
+  {
+    "id": "README_brier_s1_4",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 4,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130719"
+  },
+  {
+    "id": "README_brier_s2_4",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 4,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.136302"
+  },
+  {
+    "id": "README_brier_hard_4",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 4,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.155099"
+  },
+  {
+    "id": "README_confidence",
+    "document": "README.md",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "95"
+    },
+    "format": ".0f",
+    "reported": "95"
+  },
+  {
+    "id": "README_threshold",
+    "document": "README.md",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.001"
+    },
+    "format": ".3f",
+    "reported": "0.001"
+  },
+  {
+    "id": "README_fuzzy",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "estimate",
+      "where": {
+        "hypothesis": "H4",
+        "scenario": "s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "0.00000293"
+  },
+  {
+    "id": "README_seeds",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "selection_seeds"
+      ]
+    },
+    "format": "n",
+    "reported": "20"
+  },
+  {
+    "id": "README_bootstraps",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "bootstrap_replicates"
+      ]
+    },
+    "format": "n",
+    "reported": "1,000"
+  },
+  {
+    "id": "README_hard_pred",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "predicted",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "pct2",
+    "reported": "12.16%"
+  },
+  {
+    "id": "README_hard_obs",
+    "document": "README.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "observed",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "pct2",
+    "reported": "18.75%"
+  },
+  {
+    "id": "README_hard_gap",
+    "document": "README.md",
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sub",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/part_c/results/model_summary.csv",
+              "column": "observed",
+              "where": {
+                "scenario": "hard",
+                "model": 2,
+                "group": "rejected"
+              }
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/part_c/results/model_summary.csv",
+              "column": "predicted",
+              "where": {
+                "scenario": "hard",
+                "model": 2,
+                "group": "rejected"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "6.59"
+  },
+  {
+    "id": "README_python",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/validation.json",
+      "path": [
+        "python_version"
+      ]
+    },
+    "format": "s",
+    "reported": "3.13.5"
+  },
+  {
+    "id": "README_runtime_01",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook01_reproduction.json",
+      "path": [
+        "elapsed_seconds"
+      ]
+    },
+    "format": ".2f",
+    "reported": "132.16"
+  },
+  {
+    "id": "README_runtime_02",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook02_reproduction.json",
+      "path": [
+        "elapsed_seconds"
+      ]
+    },
+    "format": ".2f",
+    "reported": "273.66"
+  },
+  {
+    "id": "README_runtime_03",
+    "document": "README.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "elapsed_seconds"
+      ]
+    },
+    "format": ".2f",
+    "reported": "1921.99"
+  },
+  {
+    "id": "EXPLAIN_h2",
+    "document": "docs/EXPLAIN.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "estimate",
+      "where": {
+        "hypothesis": "H2",
+        "scenario": "s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00004367"
+  },
+  {
+    "id": "EXPLAIN_practical",
+    "document": "docs/EXPLAIN.md",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.001"
+    },
+    "format": ".3f",
+    "reported": "0.001"
+  },
+  {
+    "id": "EXPLAIN_h3",
+    "document": "docs/EXPLAIN.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "estimate",
+      "where": {
+        "hypothesis": "H3",
+        "scenario": "s2 minus s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "0.00027791"
+  },
+  {
+    "id": "EXPLAIN_h4",
+    "document": "docs/EXPLAIN.md",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/hypotheses.csv",
+      "column": "estimate",
+      "where": {
+        "hypothesis": "H4",
+        "scenario": "s1"
+      }
+    },
+    "format": ".8f",
+    "reported": "0.00000293"
+  },
+  {
+    "id": "VALIDATION_a_tests",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "test_count",
+      "file": "reports/tables/part_a_validation.json",
+      "path": [
+        "tests"
+      ]
+    },
+    "format": "n",
+    "reported": "14"
+  },
+  {
+    "id": "VALIDATION_claims",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_a_validation.json",
+      "path": [
+        "independent_checks"
+      ]
+    },
+    "format": "n",
+    "reported": "8,351"
+  },
+  {
+    "id": "VALIDATION_failures",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_a_validation.json",
+      "path": [
+        "independent_failures"
+      ]
+    },
+    "format": "n",
+    "reported": "0"
+  },
+  {
+    "id": "VALIDATION_rounding",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_a_validation.json",
+      "path": [
+        "original_failures_explained"
+      ]
+    },
+    "format": "n",
+    "reported": "18"
+  },
+  {
+    "id": "VALIDATION_corrections",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_a_validation.json",
+      "path": [
+        "serialized_cells_corrected"
+      ]
+    },
+    "format": "n",
+    "reported": "196"
+  },
+  {
+    "id": "VALIDATION_b_tests",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "test_count",
+      "file": "reports/tables/cohort_bridge/validation.json",
+      "path": [
+        "tests"
+      ]
+    },
+    "format": "n",
+    "reported": "18"
+  },
+  {
+    "id": "VALIDATION_cohort",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/cohort_bridge/validation.json",
+      "path": [
+        "groups",
+        "atlas"
+      ]
+    },
+    "format": "n",
+    "reported": "454,535"
+  },
+  {
+    "id": "VALIDATION_c_tests",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/closeout_tests.json",
+      "path": [
+        "passed"
+      ]
+    },
+    "format": "n",
+    "reported": "54"
+  },
+  {
+    "id": "VALIDATION_modelgroups",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/validation.json",
+      "path": [
+        "scorecard_group_rows"
+      ]
+    },
+    "format": "n",
+    "reported": "720"
+  },
+  {
+    "id": "VALIDATION_intervals",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/validation.json",
+      "path": [
+        "per_seed_metric_intervals"
+      ]
+    },
+    "format": "n",
+    "reported": "5,040"
+  },
+  {
+    "id": "VALIDATION_contrasts",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/validation.json",
+      "path": [
+        "paired_metric_contrasts"
+      ]
+    },
+    "format": "n",
+    "reported": "6,300"
+  },
+  {
+    "id": "VALIDATION_clone",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/clean_clone.json",
+      "path": [
+        "tables_byte_identical"
+      ]
+    },
+    "format": "n",
+    "reported": "12"
+  },
+  {
+    "id": "VALIDATION_d_tests",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "test_count",
+      "file": "reports/tables/part_d/tests.json",
+      "path": [
+        "output"
+      ]
+    },
+    "format": "n",
+    "reported": "66"
+  },
+  {
+    "id": "VALIDATION_featurevalues",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook02_reproduction.json",
+      "path": [
+        "protocol_a_values_exact"
+      ]
+    },
+    "format": "n",
+    "reported": "6,363,490"
+  },
+  {
+    "id": "VALIDATION_configs",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "configurations_matching"
+      ]
+    },
+    "format": "n",
+    "reported": "41"
+  },
+  {
+    "id": "VALIDATION_arrays",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "bootstrap_arrays_byte_identical"
+      ]
+    },
+    "format": "n",
+    "reported": "492"
+  },
+  {
+    "id": "VALIDATION_preflight_tests",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_e/baseline.json",
+      "path": [
+        "preflight",
+        "release_files"
+      ]
+    },
+    "format": "n",
+    "reported": "135"
+  },
+  {
+    "id": "VALIDATION_e_tests",
+    "document": "docs/VALIDATION.md",
+    "spec": {
+      "kind": "test_count",
+      "file": "reports/tables/part_e/tests.json",
+      "path": [
+        "summary"
+      ]
+    },
+    "format": "n",
+    "reported": "74"
+  },
+  {
+    "id": "Phase_2_Summary_accepted",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/archive_audit.json",
+      "path": [
+        "accepted",
+        "record_count"
+      ]
+    },
+    "format": "n",
+    "reported": "2,260,668"
+  },
+  {
+    "id": "Phase_2_Summary_rejected",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/archive_audit.json",
+      "path": [
+        "rejected",
+        "record_count"
+      ]
+    },
+    "format": "n",
+    "reported": "27,648,741"
+  },
+  {
+    "id": "Phase_2_Summary_cohort",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/cohort_bridge/validation.json",
+      "path": [
+        "groups",
+        "atlas"
+      ]
+    },
+    "format": "n",
+    "reported": "454,535"
+  },
+  {
+    "id": "Phase_2_Summary_split_train",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "column": "loans",
+      "where": {
+        "period": "train"
+      }
+    },
+    "format": "n",
+    "reported": "70,753"
+  },
+  {
+    "id": "Phase_2_Summary_split_tune",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "column": "loans",
+      "where": {
+        "period": "tune"
+      }
+    },
+    "format": "n",
+    "reported": "41,124"
+  },
+  {
+    "id": "Phase_2_Summary_split_calibration",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "column": "loans",
+      "where": {
+        "period": "calibration"
+      }
+    },
+    "format": "n",
+    "reported": "59,298"
+  },
+  {
+    "id": "Phase_2_Summary_split_policy",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "column": "loans",
+      "where": {
+        "period": "policy"
+      }
+    },
+    "format": "n",
+    "reported": "71,955"
+  },
+  {
+    "id": "Phase_2_Summary_split_holdout",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "column": "loans",
+      "where": {
+        "period": "holdout"
+      }
+    },
+    "format": "n",
+    "reported": "211,405"
+  },
+  {
+    "id": "Phase_2_Summary_floor",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.05"
+    },
+    "format": "pct2",
+    "reported": "5.00%"
+  },
+  {
+    "id": "Phase_2_Summary_ceiling",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.95"
+    },
+    "format": "pct2",
+    "reported": "95.00%"
+  },
+  {
+    "id": "Phase_2_Summary_cut",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/results/run_manifest.json",
+      "path": [
+        "hard_cutoff"
+      ]
+    },
+    "format": ".6f",
+    "reported": "0.231800"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s1_1",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 1,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130569"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s2_1",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 1,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.135853"
+  },
+  {
+    "id": "Phase_2_Summary_brier_hard_1",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 1,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.152231"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s1_2",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130716"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s2_2",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.136301"
+  },
+  {
+    "id": "Phase_2_Summary_brier_hard_2",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.155137"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s1_3",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 3,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130672"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s2_3",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 3,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.136234"
+  },
+  {
+    "id": "Phase_2_Summary_brier_hard_3",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 3,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.154980"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s1_4",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s1",
+        "model": 4,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.130719"
+  },
+  {
+    "id": "Phase_2_Summary_brier_s2_4",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "s2",
+        "model": 4,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.136302"
+  },
+  {
+    "id": "Phase_2_Summary_brier_hard_4",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "brier",
+      "where": {
+        "scenario": "hard",
+        "model": 4,
+        "group": "rejected"
+      }
+    },
+    "format": ".6f",
+    "reported": "0.155099"
+  },
+  {
+    "id": "Phase_2_Summary_paired_1_0",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "column": "mean",
+          "where": {
+            "scenario": "s1",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          }
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00014710"
+  },
+  {
+    "id": "Phase_2_Summary_paired_1_1",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "column": "sampling_upper",
+          "where": {
+            "scenario": "s1",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          }
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00017533"
+  },
+  {
+    "id": "Phase_2_Summary_paired_1_2",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "column": "sampling_lower",
+          "where": {
+            "scenario": "s1",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          }
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00011857"
+  },
+  {
+    "id": "Phase_2_Summary_paired_3_0",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "column": "mean",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00004367"
+  },
+  {
+    "id": "Phase_2_Summary_paired_3_1",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "column": "sampling_lower",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00005342"
+  },
+  {
+    "id": "Phase_2_Summary_paired_3_2",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "column": "sampling_upper",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      }
+    },
+    "format": ".8f",
+    "reported": "-0.00003455"
+  },
+  {
+    "id": "Phase_2_Summary_paired_4_0",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "column": "mean",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      }
+    },
+    "format": ".8f",
+    "reported": "0.00000293"
+  },
+  {
+    "id": "Phase_2_Summary_paired_4_1",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "column": "sampling_lower",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      }
+    },
+    "format": ".8f",
+    "reported": "0.00000150"
+  },
+  {
+    "id": "Phase_2_Summary_paired_4_2",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "column": "sampling_upper",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      }
+    },
+    "format": ".8f",
+    "reported": "0.00000446"
+  },
+  {
+    "id": "Phase_2_Summary_confidence",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "95"
+    },
+    "format": ".0f",
+    "reported": "95"
+  },
+  {
+    "id": "Phase_2_Summary_threshold",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.001"
+    },
+    "format": ".3f",
+    "reported": "0.001"
+  },
+  {
+    "id": "Phase_2_Summary_seeds",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "selection_seeds"
+      ]
+    },
+    "format": "n",
+    "reported": "20"
+  },
+  {
+    "id": "Phase_2_Summary_draws",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_d/notebook03_reproduction.json",
+      "path": [
+        "bootstrap_replicates"
+      ]
+    },
+    "format": "n",
+    "reported": "1,000"
+  },
+  {
+    "id": "Phase_2_Summary_n_min",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "n_min",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "n",
+    "reported": "88,060"
+  },
+  {
+    "id": "Phase_2_Summary_n_max",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "n_max",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "n",
+    "reported": "88,585"
+  },
+  {
+    "id": "Phase_2_Summary_cal_n_all",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "n_min",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "all"
+      }
+    },
+    "format": "n",
+    "reported": "211,405"
+  },
+  {
+    "id": "Phase_2_Summary_cal_n_approved",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "n_min",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "approved"
+      }
+    },
+    "format": "n",
+    "reported": "114,976"
+  },
+  {
+    "id": "Phase_2_Summary_cal_n_rejected",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "n_min",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "n",
+    "reported": "96,429"
+  },
+  {
+    "id": "Phase_2_Summary_hard_n",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "n_min",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "n",
+    "reported": "96,429"
+  },
+  {
+    "id": "Phase_2_Summary_hard_pred",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "predicted",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "pct2",
+    "reported": "12.16%"
+  },
+  {
+    "id": "Phase_2_Summary_hard_obs",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "column": "observed",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      }
+    },
+    "format": "pct2",
+    "reported": "18.75%"
+  },
+  {
+    "id": "Phase_2_Summary_gap",
+    "document": "reports/Phase_2_Summary.pdf",
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sub",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/part_c/results/model_summary.csv",
+              "column": "observed",
+              "where": {
+                "scenario": "hard",
+                "model": 2,
+                "group": "rejected"
+              }
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/part_c/results/model_summary.csv",
+              "column": "predicted",
+              "where": {
+                "scenario": "hard",
+                "model": 2,
+                "group": "rejected"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "6.59"
+  }
+]

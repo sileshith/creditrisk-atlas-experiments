@@ -1,40 +1,54 @@
-# Validation record
+# Validation record: Parts A through E
 
-The original Phase 1 release was executed locally on Python 3.13 using the user-supplied original gzip files. Both archive SHA-256 values, source record counts, dates, schemas and full missingness are preserved in [archive audit](../reports/tables/archive_audit.json) and [missingness](../reports/tables/missingness.csv).
+This record separates completed checks from remaining research limitations. Parts A through D passed independent review. Part E updates documentation without refitting or changing scientific outputs. Stage-specific reports preserve their historical status statements and failed-test history, rather than rewriting the record.
 
-| Check | Actual result |
+## Historical Phase 1 versus completed Part A
+
+The original Phase 1 release ran locally, but had not verified a fresh installation or independent raw-data reconciliation. Part A addressed those limits: a fresh installation of all pinned dependencies, pipeline and notebook reproduction, and an implementation independent of the Phase 1 scanner. The Part A suite passed <!-- E:VALIDATION_a_tests -->14<!-- /E --> tests. All <!-- E:VALIDATION_claims -->8,351<!-- /E --> numerical claims reconciled, with <!-- E:VALIDATION_failures -->0<!-- /E --> unexplained failures.
+
+The <!-- E:VALIDATION_rounding -->18<!-- /E --> original discrepancies were exactly reproduced under intermediate share serialization. Production differences now use integer counts. The <!-- E:VALIDATION_corrections -->196<!-- /E --> serialized corrections did not change substantive findings or increase tolerances. See [Part A](PART_A_VALIDATION.md), [per-row reconciliation](../reports/tables/phase1_independent_claims.csv), [rounding bounds](../reports/tables/phase1_rounding_investigation.csv) and [correction log](../reports/tables/phase1_numerical_changes.csv).
+
+## Cohort bridge and methodology audit
+
+The Part B suite passed <!-- E:VALIDATION_b_tests -->18<!-- /E --> tests. Gate B verified <!-- E:VALIDATION_cohort -->454,535<!-- /E --> unique eligible loans and all chronological partitions, including membership and issue months. The supplementary audit reconstructed the Protocol A features, compared feature-period missingness, verified original models and distinguished implemented practices from partly documented or missing evidence. Its [status and governance report](ATLAS_METHOD_AUDIT.md) retains unresolved historical gaps. [Part B](PART_B_COHORT_BRIDGE.md) retains all four population comparisons, invalid/missing denominators and partial-year coverage.
+
+## Registered experiment and Gate C
+
+The final Gate C suite passed <!-- E:VALIDATION_c_tests -->54<!-- /E --> tests. The [plan](PHASE2_PLAN.md) was committed before fitting. [Access clarification](PART_C_ACCESS_CLARIFICATION.md) separated eligibility ingestion from modeling access. Registered synthetic tests exercise the actual implementation, hidden-label perturbation, final-label denial, frozen preprocessing, hidden FICO exclusion, paired arithmetic and fuzzy stationarity, with documented positive controls and coverage limits.
+
+Gate C includes <!-- E:VALIDATION_modelgroups -->720<!-- /E --> model/group rows, <!-- E:VALIDATION_intervals -->5,040<!-- /E --> per-seed sampling intervals and <!-- E:VALIDATION_contrasts -->6,300<!-- /E --> paired metric contrasts. Independent arithmetic is separate from production metrics. The clean-clone run reproduced <!-- E:VALIDATION_clone -->12<!-- /E --> tables byte for byte and matched fitted configuration hashes.
+
+The final suite initially failed an obsolete global PNG-count assertion. The [prospective correction](PART_C_TEST_CORRECTION.md) introduced named phase-aware figures and hash preservation, keeping all other assertions and statistical tolerances. The [original failure](../reports/tables/part_c/final_tests.json), [corrected result](../reports/tables/part_c/closeout_tests.json), [Gate C evidence](../reports/tables/part_c/validation.json) and [frozen hashes](../reports/tables/part_c/frozen_verification.json) remain unchanged.
+
+## Part D reproducibility and visual reporting
+
+The Part D suite passed <!-- E:VALIDATION_d_tests -->66<!-- /E --> tests. All three notebooks ran top to bottom in fresh kernels from raw inputs, using private scratch storage. Every original Phase 1 analytical cell and output remained unchanged. Cohort checks include <!-- E:VALIDATION_featurevalues -->6,363,490<!-- /E --> exact feature values. The experiment matched <!-- E:VALIDATION_configs -->41<!-- /E --> fitted configuration packets and <!-- E:VALIDATION_arrays -->492<!-- /E --> distinct private bootstrap arrays. Full [Part D evidence](PART_D_NOTEBOOKS.md) includes runtimes, versions and rendering inspection.
+
+The authorized visual amendment preserved the original Phase 1 images and original Gate C image versions in Git. Active validation requires exactly the authorized Phase 2 names and separately enforces the master budget. The [figure ledger](../reports/tables/part_d/figure_validation.json) and [inspection record](../reports/tables/part_d/visual_inspection.json) are frozen. An initial runner cleanup import issue was corrected before the successful fresh executions, without a numerical mismatch.
+
+## Part E documentation checks
+
+Preflight confirmed the approved Part D commit, clean `phase-2` branch, no remote, <!-- E:VALIDATION_preflight_tests -->135<!-- /E --> allowlisted baseline files and passing original tests. The [Part E baseline](../reports/tables/part_e/baseline.json) fingerprints all prior tables, figures, notebooks, experimental source and frozen plan.
+
+The new [numerical claim ledger](../reports/tables/part_e/numerical_claims.json) identifies each generated measured number and its frozen source. A separate verifier reads CSV/JSON evidence directly, recomputes displayed arithmetic, checks document markers and extracted PDF text, validates local links/images and confirms the PDF page count. New document/PDF page previews are reporting outputs, not additional analytical figures. All existing research figures remain unchanged.
+
+The [development-check record](../reports/tables/part_e/development_check.json) retains the reporting-verifier issues and their corrections. Token and PDF-layout parsing defects were corrected with negative controls. The generic privacy detector flagged one verified public reference URL. A single exact-URL exception was added, while local paths and unapproved URLs remain rejected. No existing scientific assertion, result or statistical tolerance changed.
+
+See [Part E validation](../reports/tables/part_e/validation.json), [full test output](../reports/tables/part_e/tests.json), [reference verification](REFERENCES.md) and the two rendered summary pages. These artifacts record actual closeout outcomes. No raw pipeline or real-data model fitting was executed in Part E. Synthetic fixture models ran only within tests. No Part F presentation or Part G readiness work was begun.
+
+## Verified results and remaining limitations
+
+| Verified | Remaining limitation |
 |---|---|
-| Accepted archive record reconciliation | 2,260,701 source records = 2,260,668 loans + 33 recognized summaries |
-| Rejected archive reconciliation | 27,648,741 records; no unresolved row-count discrepancy |
-| Pytest | 13 passed, 0 failures, 0 errors, 0 skipped |
-| Executed aggregate notebook | 7 code cells, every cell executed without a cell error |
-| Aggregate figures | 6 |
-| Two-page summary | Visually checked, final PDF regenerated |
+| Exact archive identity, counts and cohort reproduction | File identity does not establish historical feature availability |
+| Unique loan IDs and disjoint periods | Repeated borrowers across separate loans cannot be reliably recognized |
+| Development access rules and perturbation fixtures | Outcome maturity and complete production as-of timing are not established |
+| Previously frozen chronological evaluation | The holdout period was already evaluated and is not newly untouched |
+| Complete simulated-selection metrics and paired comparisons | No repayment labels exist for genuinely rejected applications |
+| Registered retrospective charge-off mapping | Outcome is final Charged Off versus Fully Paid, not a fixed-horizon default probability |
+| Reproducibility in the recorded environment | Cross-platform byte identity and every future macroeconomic regime are not established |
+| Source-specific reference checks | Dictionary evidence is secondary, web availability and source-use terms remain bounded as recorded |
 
-Tests verify date and score boundaries, missingness, strict DTI and employment parsing, recognized accepted footers, coarse geography, binned overlap, per-band differences and aggregate count reconciliations. Unit literals test functions only; they are not substitute lending archives. The release-scope checker validates the tracked allowlist and searches for private-path and credential-like text.
+No causal effects, business savings, production readiness, real approval rates, genuine rejected-applicant default probabilities or FICO affiliation are claimed. Software licensing remains an open decision. Scientific settings and evaluation populations remain frozen.
 
-PyArrow and the Jupyter kernel emitted macOS sandbox/environment warnings (hardware discovery, font cache and process enumeration during kernel shutdown). Only known hardware-discovery warning lines containing build-machine paths were removed from the published notebook output; all analytical output was retained. The archive scan and report builder exited successfully; notebook cell outputs show no execution errors. At the original Phase 1 release, no clean environment installation or second full raw-data pass had been performed. These historical limitations were addressed in Part A as described below. The lock records installed dependency versions. No GitHub repository, push, or hosted CI run is part of Phase 1.
-
-The DTI gap may partly reflect lending rules. It is not evidence of default risk. Employment length is a data quality warning, not a population finding. Secondary sources report the November 2013 change from FICO to VantageScore. The original version-specific dictionary remains unavailable.
-
-## Part A closeout
-
-All 54 pinned dependencies were installed successfully in a fresh environment. The pipeline, original tests and notebook were rerun, and all ten reproduced numerical tables matched the original committed tables exactly before corrections. A separate pandas implementation then rescanned both raw archives without importing src/phase1.py. All 8,351 numerical claims now pass independent reconciliation. All 14 tests pass, including the regression check for count-based percentage-point calculations.
-
-The 18 original discrepancies were conclusively traced to subtracting intermediate shares serialized to ten significant digits. Each original value was exactly reproduced and its discrepancy bounded mathematically. Production differences now use underlying integer counts. All 196 resulting serialized corrections are recorded. Notebook percentage-point tables read these corrected saved results. No substantive findings changed and reconciliation tolerances were not increased.
-
-See the [complete Part A explanation](PART_A_VALIDATION.md), [independent reconciliation](../reports/tables/phase1_independent_claims.csv), [per-row rounding evidence](../reports/tables/phase1_rounding_investigation.csv), [all numerical corrections](../reports/tables/phase1_numerical_changes.csv), and [machine-readable validation](../reports/tables/part_a_validation.json). Report generation, notebook execution, PDF inspection, release verification and whitespace checks passed. Independent review confirmed the claims, corrections, explanations and tests. Part B requires explicit authorization.
-
-## Part B cohort bridge
-
-Gate B passes. The independently reproduced cohort and all five chronological split counts match Atlas exactly. See the [complete cohort bridge and validation evidence](PART_B_COHORT_BRIDGE.md) for the funnel, four groups, annual missingness and invalid values, Phase 1 bands, overlap, exclusions and limits. Part C remains on hold for independent review and explicit authorization.
-
-## Supplementary Atlas methodology audit
-
-The [independent methodology audit](ATLAS_METHOD_AUDIT.md) distinguishes implemented practices from incomplete documentation and missing historical evidence. It includes the complete status table, feature governance, fitting periods, gaps, recommendations and exact leakage-test scope. The [audit evidence directory](../reports/tables/atlas_method_audit) contains aggregate period membership checks, feature missingness, staging fields, notebook inventory and preservation results. The actual Atlas imports were read only with bytecode disabled. All added modeling fixtures are explicitly made up. No Part C modeling was begun.
-
-## Part C Gate C closeout
-
-The [Part C report](PART_C_RESULTS.md) now records the complete automated closeout. The [prospective test correction](PART_C_TEST_CORRECTION.md) replaces only the obsolete global six-PNG assertion with named, hash-checked Phase 1 and Part C sets and a separate Phase 2 budget. All other original assertions and every statistical tolerance remain unchanged. Original failure evidence is retained separately from the corrected suite result.
-
-See [Gate C validation](../reports/tables/part_c/validation.json), [corrected tests](../reports/tables/part_c/closeout_tests.json), [historical failed test](../reports/tables/part_c/final_tests.json), [frozen hashes](../reports/tables/part_c/frozen_verification.json) and [clone comparison](../reports/tables/part_c/clean_clone.json). No real model refit, numerical change or visual regeneration occurred in closeout. Part D and all pending reporting work require separate authorization after independent review.
+The completed Part E suite passed <!-- E:VALIDATION_e_tests -->74<!-- /E --> tests. Detailed output and dependency warnings are retained in its test evidence.

@@ -1,74 +1,75 @@
-# CreditRisk Atlas Experiments | Phase 1
+# CreditRisk Atlas Experiments
 
-**Historical archive comparison and selection-aware credit risk.** Independent research by Sileshi T. Hirpa.
+**What changes when credit-risk models learn only from selected loans?** In this registered simulation, estimated inverse probability weighting improved probability error slightly, below the predetermined practical threshold. Fuzzy augmentation did not support its improvement hypothesis. A hard cutoff exposed a region that weighting cannot recover from observed approvals.
 
-## Research question
+Independent research by Sileshi T. Hirpa, extending [CreditRisk Atlas](https://github.com/sileshith/credit-risk-atlas). Parts A through D passed independent review. This documentation closes Part E only.
 
-How do rejected LendingClub application records differ from accepted loan records, and what does this mean for a credit-risk model trained only on accepted loans? This descriptive audit complements [CreditRisk Atlas](https://github.com/sileshith/credit-risk-atlas). No new model, approval model, or lending policy experiment is built.
+Like a geographical atlas, CreditRisk Atlas maps the landscape of credit risk through borrower populations, eligibility boundaries, risk segments, temporal changes and uncertainty in lending decisions.
 
-## Data
+## Population boundaries
 
-Both locally supplied original gzip archives are from Nathan George's [All Lending Club loan data](https://www.kaggle.com/datasets/wordsforthewise/lending-club), through 2018 Q4. Every record was scanned in bounded batches. No raw records or row-level results are committed.
+The original accepted archive retains <!-- E:README_accepted -->2,260,668<!-- /E --> loan records. The rejected archive contains <!-- E:README_rejected -->27,648,741<!-- /E --> application records. These are different units, without a common approval denominator or reliable cross-loan borrower matching. The source is Nathan George's [All Lending Club loan data](https://www.kaggle.com/datasets/wordsforthewise/lending-club). Exact compressed-file hashes are in the [archive audit](reports/tables/archive_audit.json).
 
-| Archive | Records retained | Columns | Date coverage |
-|---|---:|---:|---|
-| Accepted loans | 2,260,668 | 151 | 2007-06 to 2018-12 |
-| Rejected applications | 27,648,741 | 9 | 2007-05-26 to 2018-12-31 |
+The analytical cohort contains <!-- E:README_cohort -->454,535<!-- /E --> canonical Fully Paid or Charged Off, 36-month loans issued from January 2009 through June 2015. It is narrower than the source archive. Training, tuning, calibration, policy and evaluation are chronological. The final period contains <!-- E:README_holdout -->211,405<!-- /E --> loans issued July 2014 through June 2015. See the [cohort bridge](docs/PART_B_COHORT_BRIDGE.md) and [population figure](reports/figures/p2b_02_populations.png).
 
-The accepted stream contained 33 recognized non-loan summary/heading records excluded before profiling. There are 0 exactly matching column names; the documented crosswalk covers all nine rejected fields. Funding month and application day are different events.
+Selective labels matter because repayment under a granted loan is unobserved for genuine rejected applications. This experiment instead hides outcomes among already accepted, eligible loans. It never invents genuine rejected repayment labels. The selective-labels motivation is supported by [Lakkaraju et al.](https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf), not by an assumption that the simulation reproduces real underwriting.
 
-## Findings
+![Locked simulated approval formulas, realized rates and support diagnostics](reports/figures/p2c_01_selection.png)
 
-**Percentages below use valid dated records within each source**, not a common approval denominator. All numeric statements are regenerated from aggregate output.
+Smooth rules use observable features alone or additionally hidden FICO, with probabilities bounded by <!-- E:README_floor -->5.00%<!-- /E --> and <!-- E:README_ceiling -->95.00%<!-- /E --> and a <!-- E:README_target -->60.00%<!-- /E --> training-mean target. FICO never enters scorecards or estimated propensities. The deterministic cutoff has zero true support above its training-derived boundary. Finite estimated weights cannot create observations there. Formula curves are distinct from realized simulated approval rates.
 
-| Recorded attribute | Accepted | Rejected | Difference (rejected minus accepted) |
+## Four scorecards, one registered comparison
+
+All methods use the same WoE logistic family. Preprocessing and coefficients fit on training only. Tuning selects regularization, calibration fits a fixed sigmoid, and policy changes no choices. Original Atlas instead refitted on training plus tuning. Models that simulate approval restrictions cannot access mock-rejected outcomes during development.
+
+Calibrated Brier below is mean squared probability error on simulated-rejected final-period loans. Lower is better. Smooth results average registered selection seeds equally. Hard-cutoff results are one deterministic run, repeated only for accounting.
+
+| Scorecard | Observable selection | Hidden-FICO selection | Hard-cutoff diagnostic |
 |---|---:|---:|---:|
-| DTI ≥ 30% | 10.89% | 34.60% | +23.71 pp |
-| Employment <1 year | 8.99% | 86.13% | +77.14 pp |
+| All eligible loans, idealized benchmark | <!-- E:README_brier_s1_1 -->0.130569<!-- /E --> | <!-- E:README_brier_s2_1 -->0.135853<!-- /E --> | <!-- E:README_brier_hard_1 -->0.152231<!-- /E --> |
+| Mock-approved only | <!-- E:README_brier_s1_2 -->0.130716<!-- /E --> | <!-- E:README_brier_s2_2 -->0.136301<!-- /E --> | <!-- E:README_brier_hard_2 -->0.155137<!-- /E --> |
+| Mock-approved with estimated IPW | <!-- E:README_brier_s1_3 -->0.130672<!-- /E --> | <!-- E:README_brier_s2_3 -->0.136234<!-- /E --> | <!-- E:README_brier_hard_3 -->0.154980<!-- /E --> |
+| Fuzzy augmentation from approved-only probabilities | <!-- E:README_brier_s1_4 -->0.130719<!-- /E --> | <!-- E:README_brier_s2_4 -->0.136302<!-- /E --> | <!-- E:README_brier_hard_4 -->0.155099<!-- /E --> |
 
-- The DTI gap may partly reflect lending rules. It is not evidence of default risk. Higher recorded DTI burden appears in rejected records in every year, with a gap of 20.03 to 28.50 percentage points. Rejected DTI has 1,203,063 invalid readings (4.35% of all rejected records). The 100+% tail is 0.11% versus 8.21%; excluding this open tail still yields a gap of 17.97 pp among remaining valid values.
-- Employment length is a data quality warning, not a population finding. Recorded short employment differs sharply, but overlap drops from 0.882 in 2009 to 0.433 in 2010. Coding/default-value changes, measurement or archive population shift may contribute. Do not interpret this as verified employment history.
-- Pooled binned overlap: DTI 0.688, employment 0.229, broad region 0.946, ZIP first digit 0.941. Geography is a coverage diagnostic only.
-- Secondary sources report a change from FICO to VantageScore around November 5, 2013. Numeric score availability in rejected records is 97.47% before and 29.65% after that date. Availability is not score quality. Score values are excluded from all cross-source comparisons.
+The primary observable-selection IPW contrast versus approved-only fitting is **<!-- E:README_primary -->-0.00004367<!-- /E -->**, with a paired <!-- E:README_confidence -->95<!-- /E -->% confidence interval [<!-- E:README_primary_lo -->-0.00005342<!-- /E -->, <!-- E:README_primary_hi -->-0.00003455<!-- /E -->]. It supports a small improvement, far short of the registered Brier improvement threshold of <!-- E:README_threshold -->0.001<!-- /E -->. Fuzzy's observable-selection contrast is <!-- E:README_fuzzy -->0.00000293<!-- /E -->, a slight worsening. Its registered improvement hypothesis was not supported.
 
-![Archive counts by record year](reports/figures/01_record_counts.png)
+![All scorecards compared with approved-only fitting using paired intervals and common scales](reports/figures/p2c_02_corrections.png)
 
-![Recorded DTI distributions](reports/figures/02_dti.png)
+There are <!-- E:README_seeds -->20<!-- /E --> selection seeds and <!-- E:README_bootstraps -->1,000<!-- /E --> paired issue-month bootstrap replicates. Sampling intervals and variation across selection seeds answer different questions. Comparisons are exploratory, without familywise multiplicity correction. H1 and H3 have the registered directions, but H3 compares different simulated-rejected populations and is not a causal FICO effect. See [hypotheses and full results](docs/PART_C_RESULTS.md), [paired contrasts](reports/tables/part_c/results/seed_averaged_contrasts.csv) and [all model/group metrics](reports/tables/part_c/results/metrics.csv).
 
-![Recorded employment distributions](reports/figures/03_employment.png)
+Calibration remains imperfect. Under the hard cutoff, approved-only mean prediction on simulated rejections is <!-- E:README_hard_pred -->12.16%<!-- /E --> against <!-- E:README_hard_obs -->18.75%<!-- /E --> observed, an underprediction of <!-- E:README_hard_gap -->6.59<!-- /E --> percentage points. See the [calibration figure](reports/figures/p2c_03_group_rates.png). These are not genuine rejected-applicant probabilities.
 
-![Binned overlap by year](reports/figures/04_overlap.png)
+## Limits and reproducibility
 
-See [coverage](reports/figures/05_coverage.png) and [score availability](reports/figures/06_score_availability.png) for the remaining two figures.
+This is retrospective charge-off analysis among resolved accepted loans, not a fixed-horizon production default model. Historical feature and outcome availability are not fully verified. Contract durations can extend into later development periods. Repeated borrowers cannot be reliably identified. The evaluation period was previously reported. Estimated propensities can be misspecified, hidden selection drivers remain, and a hard cutoff violates positivity. The study establishes neither causal effects, business savings, genuine rejected risk nor production readiness. No FICO affiliation or endorsement is implied.
 
-## What this means for Atlas
+Use Python <!-- E:README_python -->3.13.5<!-- /E --> and the pinned [base](requirements-lock.txt) and [audit/model](requirements-audit.txt) requirements. Obtain authorized local copies of `accepted_2007_to_2018Q4.csv.gz` and `rejected_2007_to_2018Q4.csv.gz`. Set `LENDINGCLUB_DATA_DIR` to their directory and `ATLAS_READ_ONLY_DIR` to the preserved original Atlas project. Its saved partitions are read-only verification references, not fitted inputs to the new experiment. Raw files, private rows, predictions and fitted real-data models stay out of Git.
 
-Atlas estimates historical charge-off risk conditional on older-vintage, resolved 36-month accepted loans. These archive comparisons show why we must independently establish whether training data represent another intended population. Rejected applicants have no observed repayment outcomes under a granted loan. No true rejected-loan repayment risk, approval probability, causal effect, or fairness conclusion is established. The new audit uses all accepted records, not the precise Atlas model cohort. Repeat applicants, coverage and original as-of feature snapshots are unverified.
+```sh
+python -m pip install -r requirements-lock.txt -r requirements-audit.txt
+export LENDINGCLUB_DATA_DIR="path/to/original-archives"
+export ATLAS_READ_ONLY_DIR="path/to/read-only-credit-risk-atlas"
+python scripts/reproduce_notebooks.py
+```
 
-## Evidence and reproducibility
+Run that command only when intentionally reproducing the scientific experiment, in a disposable local checkout. It runs the notebooks in fresh kernels, including the frozen registered fitting procedure, and stops on a reproduction mismatch. It updates execution and runtime metadata, never replaces the frozen scientific tables. Part E itself performs no real-data fitting. Recorded raw reproduction times were:
 
-- [Two-page research summary](reports/Phase_1_Summary.pdf)
-- [Executed notebook](notebooks/01_archive_comparison.ipynb) (aggregate data only)
-- [Field crosswalk and source citations](docs/FIELD_COMPARABILITY.md)
-- [Plain-English methods and interview questions](docs/EXPLAIN.md)
-- [File hashes, schemas and dates](reports/tables/archive_audit.json)
-- [All-column missingness](reports/tables/missingness.csv)
-- [Annual comparisons](reports/tables/comparison_by_year.csv), [bin distributions](reports/tables/band_distributions.csv), [per-band percentage-point differences](reports/tables/band_differences_by_year.csv), [year counts](reports/tables/year_counts.csv), [format and policy diagnostics](reports/tables/format_and_policy_audit.csv), [risk score eras](reports/tables/rejected_score_eras.csv), [summary calculations](reports/tables/summary_facts.json)
+| Notebook | Seconds |
+|---|---:|
+| Archive comparison | <!-- E:README_runtime_01 -->132.16<!-- /E --> |
+| Cohort bridge | <!-- E:README_runtime_02 -->273.66<!-- /E --> |
+| Mock rejection experiment | <!-- E:README_runtime_03 -->1921.99<!-- /E --> |
 
-Python 3.13; [exact dependency lock](requirements-lock.txt) reflects the tested macOS environment. The original Phase 1 release did not verify a fresh installation or a second raw-data pass. Part A subsequently installed all 54 pinned dependencies in a fresh environment, reproduced the pipeline and notebook, and independently reconciled all 8,351 claims from the raw archives. All 14 tests pass. Gate A passes. See the [Part A validation](docs/PART_A_VALIDATION.md), [validation record](docs/VALIDATION.md), [independent reconciliation](reports/tables/phase1_independent_claims.csv), [rounding investigation](reports/tables/phase1_rounding_investigation.csv), [numerical change log](reports/tables/phase1_numerical_changes.csv), and [Gate A evidence](reports/tables/part_a_validation.json). To reproduce without overwriting the supplied results, use the original archives in a fresh copy. Adjust the two file variables to your authorized sources. The scanner refuses to overwrite a nonempty output folder.
+Times describe the recorded pinned environment and exclude installation. Other systems can differ. PDF validation and page rendering require Poppler tools `pdftotext`, `pdfinfo` and `pdftoppm` on PATH. Generation uses the pinned Matplotlib PDF backend. Regenerate documentation without fitting using `python scripts/build_parte_report.py`. Test with `PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q` after setting the read-only Atlas environment variable. Run `python scripts/verify_parte.py` and `python scripts/verify_release.py --working-tree` for documentation and release checks.
 
-    python -m pip install -r requirements-lock.txt
-    export ACCEPTED_DATA="path/to/accepted_2007_to_2018Q4.csv.gz"
-    export REJECTED_DATA="path/to/rejected_2007_to_2018Q4.csv.gz"
-    python -m src.phase1 --accepted "$ACCEPTED_DATA" --rejected "$REJECTED_DATA" --out reports/reproduced-tables
-    python -m pytest -q
+## Read the research
 
-Compare the newly computed tables to the saved evidence. To regenerate public artifacts from those results, put the verified aggregate tables in reports/tables in a fresh copy and run python scripts/build_report.py --kernel python3, using a Python 3.13 Jupyter kernel. Do not modify the original Atlas project or private data.
+- [Executed archive notebook](notebooks/01_archive_comparison.ipynb), [cohort notebook](notebooks/02_cohort_bridge.ipynb) and [mock-rejection notebook](notebooks/03_mock_rejection_experiment.ipynb).
+- [Two-page executive summary](reports/Phase_2_Summary.pdf) and [original Phase 1 summary](reports/Phase_1_Summary.pdf).
+- [Beginner explanation and eight interview questions](docs/EXPLAIN.md), [validation from Parts A through E](docs/VALIDATION.md), and [verified references and their scope](docs/REFERENCES.md).
+- [Part A reconciliation](docs/PART_A_VALIDATION.md), [Atlas method audit](docs/ATLAS_METHOD_AUDIT.md), [frozen experimental plan](docs/PHASE2_PLAN.md) and [Part D reproduction](docs/PART_D_NOTEBOOKS.md).
+- [Part E claim ledger](reports/tables/part_e/numerical_claims.json) and [closeout evidence](reports/tables/part_e/validation.json).
 
 ## AI assistance and attribution
 
-ChatGPT assisted with conceptual review, implementation, testing, documentation and figure generation. The research question and scope were specified by Sileshi Hirpa. Numerical results come from the persisted aggregate computations, not AI-generated estimates. Dataset credit: Nathan George and LendingClub. The author is responsible for independent review of assumptions, dictionary evidence and source-use terms. Phase 1 only. No simulated intervention, predictive model, dashboard or orchestration.
-
-## Part B cohort bridge
-
-Gate B passes. The independently reproduced cohort and all five chronological split counts match Atlas exactly. See the [complete cohort bridge and validation evidence](docs/PART_B_COHORT_BRIDGE.md) for the funnel, four groups, annual missingness and invalid values, Phase 1 bands, overlap, exclusions and limits. Part C remains on hold for independent review and explicit authorization.
+ChatGPT assisted with conceptual review, implementation, testing, documentation and figure generation. Sileshi Hirpa specified the research question and scope. Numerical claims come from saved computations and independently reviewed evidence, not AI estimates. The author remains responsible for assumptions, source-use terms and interpretation. Dataset credit belongs to Nathan George and LendingClub. Method references support concepts, while this repository supplies its own experimental results. The software license remains an open decision. No presentation or subsequent phase is included in this closeout.

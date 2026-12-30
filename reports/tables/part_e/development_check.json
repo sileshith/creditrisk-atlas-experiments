@@ -1,0 +1,22 @@
+{
+  "status": "Resolved development verifier defect",
+  "initial_test_result": "1 failed, 5 passed",
+  "failed_check": "Registered plan token 0.95 incorrectly rejected before sentence-ending punctuation",
+  "root_cause": "Plan and PDF token boundaries confused terminal punctuation with numerical continuation",
+  "correction": "Permit terminal sentence punctuation while rejecting extra digits, decimal continuation and sign mismatches. Exact arithmetic and publication checks remain.",
+  "scientific_values_or_tolerances_changed": false,
+  "attempts": [
+    "1 failed, 5 passed: plan-token punctuation",
+    "1 failed, 6 passed: PDF-token punctuation",
+    "1 failed, 6 passed: positive upper range endpoint interpreted as a negative number by strict PDF sign boundary",
+    "2 failed, 5 passed: new PDF row check included neighboring chart labels, and coverage checked a plan spelling rather than authoritative eligibility code"
+  ],
+  "reporting_format_correction": "Print the unchanged sample-count range using the word to rather than a hyphen, removing sign ambiguity",
+  "additional_corrections": [
+    "Read the frozen term rule from actual eligibility source",
+    "Associate the three left-table numeric columns with each scorecard, excluding neighboring chart ticks",
+    "Add a negative control that alters one PDF scorecard value"
+  ],
+  "release_false_positive": "Verified public Cornell reference URL matched the generic local-home-path pattern",
+  "privacy_correction": "Only the exact opened public academic URL is exempted. Local paths and unapproved URLs retain the unchanged detector. Added negative controls."
+}

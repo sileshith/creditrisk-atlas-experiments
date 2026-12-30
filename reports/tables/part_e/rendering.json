@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "675d20e703dd241f5beee6367e8aa05ab0fa5924cdfcaabe81119292fbef6f33",
+  "pages": [
+    {
+      "page": 1,
+      "file": "reports/previews/Phase_2_Summary_page-1.png",
+      "sha256": "01156620392636161c207aeef2eeb5fb7dff58be801fee70bbf17960a173e35b",
+      "clipping": false,
+      "overlap": false,
+      "readable": true
+    },
+    {
+      "page": 2,
+      "file": "reports/previews/Phase_2_Summary_page-2.png",
+      "sha256": "f3ecb54f02b49c963e4d4280bb34039e4df6ab4e145b9ef64f7b2889a5a8a9f8",
+      "clipping": false,
+      "overlap": false,
+      "readable": true
+    }
+  ],
+  "method": "Both latest Poppler-rendered pages inspected directly at 1600-pixel page width",
+  "new_analytical_figures": 0,
+  "existing_phase2_figures": 5,
+  "reused_panels": [
+    "p2c_01_selection mechanism",
+    "p2c_02_corrections comparison data",
+    "p2c_03_group_rates hard-cutoff calibration"
+  ],
+  "deterministic_regeneration": "README, EXPLAIN, VALIDATION, PDF and claim ledger regenerated twice, all five byte-identical",
+  "limitations": "Manual layout inspection plus automated page bounds, not an accessibility certification"
+}

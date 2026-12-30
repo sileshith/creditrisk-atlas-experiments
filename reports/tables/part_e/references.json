@@ -1,0 +1,65 @@
+[
+  {
+    "id": "selective_labels",
+    "type": "primary_method",
+    "url": "https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf",
+    "opened": true,
+    "verified": true,
+    "locator": "Title, abstract and introduction, PDF page 1",
+    "claim": "Decision-dependent observed labels complicate evaluation",
+    "boundary": "Contraction is not implemented",
+    "opened_alternates": [
+      {
+        "url": "https://doi.org/10.1145/3097983.3098066",
+        "status": "Resolver inaccessible, same DOI verified on author-hosted paper"
+      }
+    ]
+  },
+  {
+    "id": "dictionary",
+    "type": "secondary_dictionary",
+    "url": "https://professionsfinancieres.com/sites/professionsfinancieres.com/files/24-MNA-Big%20Data%20for%20Credit%20Scoring.pdf",
+    "opened": true,
+    "verified": true,
+    "locator": "Appendix Table 1, printed pages 27-30",
+    "claim": "Nominal DTI, employment and funding/application date definitions",
+    "boundary": "No record-level as-of timing or score-transition-date verification"
+  },
+  {
+    "id": "reject_inference",
+    "type": "primary_method",
+    "url": "https://sci2s.ugr.es/keel/pdf/specific/articulo/banasik_crook_07.pdf",
+    "opened": true,
+    "verified": true,
+    "locator": "Front matter, abstract, methodology",
+    "claim": "Reject inference and selection/weight corrections require empirical scrutiny",
+    "boundary": "Different data and estimators, not validation of Atlas findings",
+    "opened_alternates": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0377221706011969",
+        "status": "Publisher retrieval inaccessible, primary paper verified via mirror"
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "type": "distribution_identity",
+    "url": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+    "opened": true,
+    "verified": "identity only",
+    "locator": "Landing title, locally verified archive hashes",
+    "claim": "Source attribution only",
+    "boundary": "Body and current licensing not verified",
+    "creator_identity": "Kaggle search results corroborate Nathan George attribution, landing body unavailable"
+  },
+  {
+    "id": "atlas",
+    "type": "project_identity",
+    "url": "https://github.com/sileshith/credit-risk-atlas",
+    "opened": true,
+    "verified": true,
+    "locator": "Read-only GitHub connector metadata and main README, plus local source audit",
+    "claim": "Original project identity",
+    "boundary": "Remote content is not frozen experimental evidence"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "scope": "Part E only, awaiting independent review",
+  "numerical_claims_reconciled": 101,
+  "numerical_failures": 0,
+  "numeric_prose_coverage": [
+    {
+      "document": "README.md",
+      "unregistered_measured_numbers": 0,
+      "metadata_and_formula_tokens_checked": true,
+      "made_up_examples_separately_labeled": true
+    },
+    {
+      "document": "EXPLAIN.md",
+      "unregistered_measured_numbers": 0,
+      "metadata_and_formula_tokens_checked": true,
+      "made_up_examples_separately_labeled": true
+    },
+    {
+      "document": "VALIDATION.md",
+      "unregistered_measured_numbers": 0,
+      "metadata_and_formula_tokens_checked": true,
+      "made_up_examples_separately_labeled": true
+    }
+  ],
+  "local_links_and_images_checked": 55,
+  "reference_sources_opened": 5,
+  "method_references_verified": 3,
+  "reference_limitations": "Kaggle body/licensing not verified, DOI resolver used verified author copy, GitHub verified read-only connector",
+  "pdf": {
+    "pages": 2,
+    "extracted_words_inside_page": 535,
+    "scope": "Page bounds only. Manual rendered inspection separately checks overlaps and readability."
+  },
+  "preservation": {
+    "protected_baseline_files_unchanged": 93,
+    "prior_evidence_files_unchanged": 71,
+    "original_atlas_files_unchanged": 191,
+    "raw_archives_unchanged": 2,
+    "figures": {
+      "phase1_figures": 6,
+      "part_c_figures": 3,
+      "new_phase2_figures": 5,
+      "maximum_new_phase2_figures": 6,
+      "all_required_contents_preserved": true
+    },
+    "real_model_refits_in_part_e": 0
+  },
+  "no_part_f_or_g_started": true,
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.5",
+    "poppler": "pdfinfo version 26.04.0"
+  },
+  "changed_files": [
+    "README.md",
+    "docs/EXPLAIN.md",
+    "docs/REFERENCES.md",
+    "docs/VALIDATION.md",
+    "reports/Phase_2_Summary.pdf",
+    "reports/previews/Phase_2_Summary_page-1.png",
+    "reports/previews/Phase_2_Summary_page-2.png",
+    "reports/tables/part_e/baseline.json",
+    "reports/tables/part_e/development_check.json",
+    "reports/tables/part_e/links.json",
+    "reports/tables/part_e/numerical_claims.json",
+    "reports/tables/part_e/numerical_reconciliation.csv",
+    "reports/tables/part_e/references.json",
+    "reports/tables/part_e/rendering.json",
+    "reports/tables/part_e/tests.json",
+    "reports/tables/part_e/validation.json",
+    "scripts/build_parte_report.py",
+    "scripts/reproduce_notebooks.py",
+    "scripts/verify_parte.py",
+    "scripts/verify_release.py",
+    "src/parte_reporting.py",
+    "tests/test_parte.py"
+  ],
+  "remaining_limitations": [
+    "Historical feature and outcome availability not fully verified",
+    "Repeated borrowers not reliably identified",
+    "Previously evaluated holdout is not newly untouched",
+    "Retrospective resolved-loan charge-off, not fixed-horizon default",
+    "Simulated selection does not identify genuine rejected-applicant repayment risk",
+    "Estimated propensity misspecification and hard-cutoff zero support",
+    "Pinned local reproduction does not establish cross-platform byte identity"
+  ],
+  "open_decisions": [
+    "Software license",
+    "Upstream terms for any redistribution or operational use",
+    "Prospective data and outcome-access design before stronger validation"
+  ],
+  "tests": "74 passed, 253 warnings in 25.77s",
+  "release": "Release-scope check passed: 153 allowlisted files; executed aggregate notebook, no raw/row-level artifacts or detected private paths.",
+  "whitespace": "PASS"
+}

@@ -70,8 +70,24 @@ PART_D_REPORTING = {
         "notebook03_reproduction.json", "execution_01.json", "execution_02.json", "execution_03.json",
         "visual_inventory.csv", "visual_inspection.json", "validation.json", "tests.json")),
 }
+PART_E_DOCUMENTATION = {
+    "docs/REFERENCES.md", "src/parte_reporting.py", "scripts/build_parte_report.py",
+    "scripts/reproduce_notebooks.py", "scripts/verify_parte.py", "tests/test_parte.py",
+    "reports/Phase_2_Summary.pdf", "reports/previews/Phase_2_Summary_page-1.png", "reports/previews/Phase_2_Summary_page-2.png",
+    *("reports/tables/part_e/"+name for name in (
+        "baseline.json", "numerical_claims.json", "numerical_reconciliation.csv", "references.json",
+        "rendering.json", "tests.json", "links.json", "validation.json", "development_check.json")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
+# One verified public academic URL contains a web-directory component that
+# resembles a local home path. No general URL or filesystem exception applies.
+PUBLIC_REFERENCE_URLS=("https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf",)
+
+def private_text(data):
+    for url in PUBLIC_REFERENCE_URLS:data=data.replace(url.encode(),b'[verified public reference URL]')
+    return bool(PATH.search(data))
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--working-tree", action="store_true")
@@ -95,12 +111,14 @@ def main():
         expected |= PART_C_CLOSEOUT
     if tracked & PART_D_REPORTING:
         expected |= PART_D_REPORTING
+    if tracked & PART_E_DOCUMENTATION:
+        expected |= PART_E_DOCUMENTATION
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
         p=ROOT/name
         if p.is_symlink() or not p.is_file():raise SystemExit("Unexpected nonregular file: "+name)
-        if p.suffix in {".md",".py",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and PATH.search(p.read_bytes()):
+        if p.suffix in {".md",".py",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and private_text(p.read_bytes()):
             raise SystemExit("Private path or secret-shaped text: "+name)
         if p.suffix in {".md", ".py", ".txt", ".csv", ".json", ".ipynb"}:
             if chr(8212) in p.read_text():
