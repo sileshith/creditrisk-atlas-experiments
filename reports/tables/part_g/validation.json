@@ -1,0 +1,66 @@
+{
+  "status": "LOCAL_CHECKS_PASS_CLEAN_CLONE_PENDING",
+  "prior_documentation_claims": 101,
+  "presentation_bindings": 80,
+  "presentation": {
+    "slides": 8,
+    "native_charts": 9,
+    "independently_checked_chart_values": 810,
+    "speaker_note_cue_words": [
+      124,
+      132,
+      135,
+      136,
+      137,
+      136,
+      134,
+      141
+    ],
+    "privacy": "PASS",
+    "editable": "Native text, diagrams, charts and embedded workbooks",
+    "application_scope": "Artifact Tool import and LibreOffice render. PowerPoint application check recorded separately."
+  },
+  "pdf": {
+    "pages": 2,
+    "extracted_words_inside_page": 535,
+    "scope": "Page bounds only. Manual rendered inspection separately checks overlaps and readability."
+  },
+  "figures": {
+    "phase1_figures": 6,
+    "part_c_figures": 3,
+    "new_phase2_figures": 5,
+    "maximum_new_phase2_figures": 6,
+    "all_required_contents_preserved": true
+  },
+  "local_link_checks": 163,
+  "protected_release_baseline_files": 174,
+  "external_preservation": {
+    "protected_baseline_files_unchanged": 93,
+    "prior_evidence_files_unchanged": 71,
+    "original_atlas_files_unchanged": 191,
+    "raw_archives_unchanged": 2,
+    "figures": {
+      "phase1_figures": 6,
+      "part_c_figures": 3,
+      "new_phase2_figures": 5,
+      "maximum_new_phase2_figures": 6,
+      "all_required_contents_preserved": true
+    },
+    "real_model_refits_in_part_e": 0,
+    "part_e_baseline_files_unchanged": 150,
+    "private_cache": {
+      "status": "PASS",
+      "fitted_configuration_packets": 41,
+      "bootstrap_arrays": 492,
+      "benchmark_and_selection": 2,
+      "method": "Read-only SHA-256 without deserializing real-data models, outcomes or predictions"
+    }
+  },
+  "tests": "90 passed",
+  "ci": "83 passed, 1 deselected, 15 warnings in 24.43s",
+  "remote_GitHub_Actions_run": false,
+  "history": "PASS, all 12 current reachable commits and 237 unique historical blobs",
+  "licensing": "Source metadata states CC0. Software license remains owner decision. See DATA_USE.md.",
+  "publication_approval": "Required, no remote configured, no push",
+  "remaining_check": "Fresh clone installation, complete tests and raw-data reproduction after this implementation commit"
+}

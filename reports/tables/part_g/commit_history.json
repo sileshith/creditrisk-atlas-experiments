@@ -1,0 +1,50 @@
+[
+  {
+    "commit": "fd93ce78a15d6740c9322ad3daf1365e99f36312",
+    "subject": "Complete Phase 1 LendingClub archive comparison"
+  },
+  {
+    "commit": "44e5dd24f7b34041cf17ece14592fbd1b7123ec2",
+    "subject": "Complete Part A independent validation and count-based rounding correction"
+  },
+  {
+    "commit": "79d40fa891cd920408ec88545d8af8409365286b",
+    "subject": "Reproduce Atlas cohort bridge and validate Gate B"
+  },
+  {
+    "commit": "e4d80baf6dad7c18210ed6e6ed1be84d45e2babe",
+    "subject": "Audit Atlas methodology with read-only evidence and leakage fixtures"
+  },
+  {
+    "commit": "19e967202d38be479bc4493ea848e420940197e8",
+    "subject": "Close Atlas artifact audit with evidence-specific interpretations"
+  },
+  {
+    "commit": "6afbe520b541e421f6bd1a91ef2aaaffe9476c08",
+    "subject": "Preregister Part C mock rejection experimental design"
+  },
+  {
+    "commit": "1e4eef6238f49deaade70f2dfbe797ec8794ba53",
+    "subject": "Implement and test preregistered Part C before real fitting"
+  },
+  {
+    "commit": "38d305f2da9bfa4347ac94ef65f0ada9d86224f7",
+    "subject": "Close Gate C with phase-aware figure checks and frozen evidence"
+  },
+  {
+    "commit": "b8e88649d38a8ba8d887cb06c2cccccccedb774b",
+    "subject": "Complete Part D notebooks and controlled visual reporting"
+  },
+  {
+    "commit": "d5402ce4b7a6baeb12855737578d6641b35aefd1",
+    "subject": "Complete Part E research documentation and executive summary"
+  },
+  {
+    "commit": "3a4fb738b22f191aa9760a758ce2cb901f83116d",
+    "subject": "Complete Part F executive walkthrough with reconciled editable slides"
+  },
+  {
+    "commit": "0d626e5a9d5dab7c29e6e6d29412c609179da411",
+    "subject": "Correct Part F step rendering and practical-threshold explanation"
+  }
+]

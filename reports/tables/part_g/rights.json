@@ -1,0 +1,15 @@
+{
+  "source": "https://www.kaggle.com/api/v1/datasets/view/wordsforthewise/lending-club",
+  "retrieved": "2026-12-29",
+  "dataset": "wordsforthewise/lending-club",
+  "dataset_id": 902,
+  "title": "All Lending Club loan data",
+  "licenseName": "CC0: Public Domain",
+  "method": "Direct HTTPS metadata request, no raw data downloaded",
+  "cc0_terms": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+  "historical_source_terms": "Not established. Current terms redirect does not identify historical archive agreement.",
+  "tracked_redistribution": "Original software and aggregate research outputs only, no raw data or third-party papers",
+  "software_license": "Owner decision, none selected",
+  "known_tracked_rights_blockers": [],
+  "limitations": "Publisher metadata is not independent verification of every upstream consent or third-party right"
+}

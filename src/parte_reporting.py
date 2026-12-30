@@ -71,7 +71,7 @@ def write_readme():
 
 **What changes when credit-risk models learn only from selected loans?** In this registered simulation, estimated inverse probability weighting improved probability error slightly, below the predetermined practical threshold. Fuzzy augmentation did not support its improvement hypothesis. A hard cutoff exposed a region that weighting cannot recover from observed approvals.
 
-Independent research by Sileshi T. Hirpa, extending [CreditRisk Atlas](https://github.com/sileshith/credit-risk-atlas). Parts A through D passed independent review. This documentation closes Part E only.
+Independent research by Sileshi T. Hirpa, extending [CreditRisk Atlas](https://github.com/sileshith/credit-risk-atlas). The study combines an independent methodology audit with preregistered chronological experiments.
 
 Like a geographical atlas, CreditRisk Atlas maps the landscape of credit risk through borrower populations, eligibility boundaries, risk segments, temporal changes and uncertainty in lending decisions.
 
@@ -80,6 +80,8 @@ Like a geographical atlas, CreditRisk Atlas maps the landscape of credit risk th
 The original accepted archive retains {claim('accepted',js('reports/tables/archive_audit.json','accepted','record_count'),'n')} loan records. The rejected archive contains {claim('rejected',js('reports/tables/archive_audit.json','rejected','record_count'),'n')} application records. These are different units, without a common approval denominator or reliable cross-loan borrower matching. The source is Nathan George's [All Lending Club loan data](https://www.kaggle.com/datasets/wordsforthewise/lending-club). Exact compressed-file hashes are in the [archive audit](reports/tables/archive_audit.json).
 
 The analytical cohort contains {claim('cohort',js('reports/tables/cohort_bridge/validation.json','groups','atlas'),'n')} canonical Fully Paid or Charged Off, 36-month loans issued from January 2009 through June 2015. It is narrower than the source archive. Training, tuning, calibration, policy and evaluation are chronological. The final period contains {claim('holdout',js('reports/tables/cohort_bridge/validation.json','splits','holdout'),'n')} loans issued July 2014 through June 2015. See the [cohort bridge](docs/PART_B_COHORT_BRIDGE.md) and [population figure](reports/figures/p2b_02_populations.png).
+
+![Recorded DTI and employment comparisons across the four registered populations](reports/figures/p2b_02_populations.png)
 
 Selective labels matter because repayment under a granted loan is unobserved for genuine rejected applications. This experiment instead hides outcomes among already accepted, eligible loans. It never invents genuine rejected repayment labels. The selective-labels motivation is supported by [Lakkaraju et al.](https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf), not by an assumption that the simulation reproduces real underwriting.
 
@@ -114,13 +116,13 @@ This is retrospective charge-off analysis among resolved accepted loans, not a f
 Use Python {claim('python',js(D+'validation.json','python_version'),'s')} and the pinned [base](requirements-lock.txt) and [audit/model](requirements-audit.txt) requirements. Obtain authorized local copies of `accepted_2007_to_2018Q4.csv.gz` and `rejected_2007_to_2018Q4.csv.gz`. Set `LENDINGCLUB_DATA_DIR` to their directory and `ATLAS_READ_ONLY_DIR` to the preserved original Atlas project. Its saved partitions are read-only verification references, not fitted inputs to the new experiment. Raw files, private rows, predictions and fitted real-data models stay out of Git.
 
 ```sh
-python -m pip install -r requirements-lock.txt -r requirements-audit.txt
+python -m pip install -r requirements-release.txt
 export LENDINGCLUB_DATA_DIR="path/to/original-archives"
 export ATLAS_READ_ONLY_DIR="path/to/read-only-credit-risk-atlas"
-python scripts/reproduce_notebooks.py
+python scripts/reproduce_all.py
 ```
 
-Run that command only when intentionally reproducing the scientific experiment, in a disposable local checkout. It runs the notebooks in fresh kernels, including the frozen registered fitting procedure, and stops on a reproduction mismatch. It updates execution and runtime metadata, never replaces the frozen scientific tables. Part E itself performs no real-data fitting. Recorded raw reproduction times were:
+The command runs fresh raw-data notebook reproduction in an ignored disposable execution checkout, including the frozen registered fitting procedure, and stops on a mismatch. It preserves committed results and historical validation evidence. See [reproduction requirements and platform limits](docs/REPRODUCIBILITY.md). Recorded raw reproduction times were:
 
 | Notebook | Seconds |
 |---|---:|
@@ -128,20 +130,21 @@ Run that command only when intentionally reproducing the scientific experiment, 
     for number,label in [('01','Archive comparison'),('02','Cohort bridge'),('03','Mock rejection experiment')]:
         text+=f"| {label} | {claim('runtime_'+number,js(D+f'notebook{number}_reproduction.json','elapsed_seconds'),'.2f')} |\n"
     text+='''
-Times describe the recorded pinned environment and exclude installation. Other systems can differ. PDF validation and page rendering require Poppler tools `pdftotext`, `pdfinfo` and `pdftoppm` on PATH. Generation uses the pinned Matplotlib PDF backend. Regenerate documentation without fitting using `python scripts/build_parte_report.py`. Test with `PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q` after setting the read-only Atlas environment variable. Run `python scripts/verify_parte.py` and `python scripts/verify_release.py --working-tree` for documentation and release checks.
+Times describe the recorded pinned environment and exclude installation. Other systems can differ. PDF validation and page rendering require Poppler tools `pdftotext`, `pdfinfo` and `pdftoppm` on PATH. Generation uses the pinned Matplotlib PDF backend. Scientific reproduction and documentation or presentation regeneration are separate workflows, documented in the [reproduction guide](docs/REPRODUCIBILITY.md). Test with `PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q` after setting the read-only Atlas environment variable. Run `python scripts/verify_parte.py` and `python scripts/verify_release.py --working-tree` for documentation and release checks.
 
-## Read the research
+## Research and validation
 
 - [Executed archive notebook](notebooks/01_archive_comparison.ipynb), [cohort notebook](notebooks/02_cohort_bridge.ipynb) and [mock-rejection notebook](notebooks/03_mock_rejection_experiment.ipynb).
 - [Executive presentation](reports/Executive_Walkthrough.pptx) and [presentation validation](docs/PART_F_PRESENTATION.md).
 - [Two-page executive summary](reports/Phase_2_Summary.pdf) and [original Phase 1 summary](reports/Phase_1_Summary.pdf).
 - [Beginner explanation and eight interview questions](docs/EXPLAIN.md), [validation from Parts A through E](docs/VALIDATION.md), and [verified references and their scope](docs/REFERENCES.md).
 - [Part A reconciliation](docs/PART_A_VALIDATION.md), [Atlas method audit](docs/ATLAS_METHOD_AUDIT.md), [frozen experimental plan](docs/PHASE2_PLAN.md) and [Part D reproduction](docs/PART_D_NOTEBOOKS.md).
+- [Release-readiness report](docs/RELEASE_READINESS.md), [full-history audit](reports/tables/part_g/history.json) and [local CI scope](docs/REPRODUCIBILITY.md).
 - [Part E claim ledger](reports/tables/part_e/numerical_claims.json) and [closeout evidence](reports/tables/part_e/validation.json).
 
 ## AI assistance and attribution
 
-ChatGPT assisted with conceptual review, implementation, testing, documentation and figure generation. Sileshi Hirpa specified the research question and scope. Numerical claims come from saved computations and independently reviewed evidence, not AI estimates. The author remains responsible for assumptions, source-use terms and interpretation. Dataset credit belongs to Nathan George and LendingClub. Method references support concepts, while this repository supplies its own experimental results. The software license remains an open decision. No presentation or subsequent phase is included in this closeout.
+ChatGPT assisted with conceptual review, implementation, testing, documentation and figure generation. Sileshi Hirpa specified the research question and scope. Numerical claims come from saved computations and independently reviewed evidence, not AI estimates. The author remains responsible for assumptions, source-use terms and interpretation. Dataset credit belongs to Nathan George and LendingClub. Method references support concepts, while this repository supplies its own experimental results. See [data use and licensing](docs/DATA_USE.md) for source terms and the owner's software-license decision.
 '''
     (ROOT/DOC).write_text(text)
 

@@ -1,0 +1,1112 @@
+[
+  {
+    "document": "README.md",
+    "target": "https://github.com/sileshith/credit-risk-atlas",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "README.md",
+    "target": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/tables/archive_audit.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/PART_B_COHORT_BRIDGE.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/figures/p2b_02_populations.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/figures/p2b_02_populations.png",
+    "kind": "image",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/figures/p2c_01_selection.png",
+    "kind": "image",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/figures/p2c_02_corrections.png",
+    "kind": "image",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/PART_C_RESULTS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/tables/part_c/results/metrics.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/figures/p2c_03_group_rates.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "requirements-lock.txt",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "requirements-audit.txt",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/REPRODUCIBILITY.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/REPRODUCIBILITY.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "notebooks/01_archive_comparison.ipynb",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "notebooks/02_cohort_bridge.ipynb",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "notebooks/03_mock_rejection_experiment.ipynb",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/Executive_Walkthrough.pptx",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/PART_F_PRESENTATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/Phase_2_Summary.pdf",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/Phase_1_Summary.pdf",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/EXPLAIN.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/VALIDATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/REFERENCES.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/PART_A_VALIDATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/ATLAS_METHOD_AUDIT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/PHASE2_PLAN.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/PART_D_NOTEBOOKS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/RELEASE_READINESS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/tables/part_g/history.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/REPRODUCIBILITY.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/tables/part_e/numerical_claims.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "reports/tables/part_e/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
+    "target": "docs/DATA_USE.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/pipeline_summary.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/staging_fields.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/feature_missingness.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/notebook_inventory.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/notebook_artifact_review.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/acceptance.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/leakage_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/notebook_artifact_review.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "ATLAS_METHOD_AUDIT.md",
+    "target": "../reports/tables/atlas_method_audit/artifact_closeout.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "DATA_USE.md",
+    "target": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "DATA_USE.md",
+    "target": "https://www.kaggle.com/api/v1/datasets/view/wordsforthewise/lending-club",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "DATA_USE.md",
+    "target": "../reports/tables/part_g/rights.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "DATA_USE.md",
+    "target": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "DATA_USE.md",
+    "target": "https://www.lendingclub.com/legal/terms-of-use",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "EXPLAIN.md",
+    "target": "PHASE2_PLAN.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "EXPLAIN.md",
+    "target": "ATLAS_METHOD_AUDIT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "EXPLAIN.md",
+    "target": "REFERENCES.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "EXPLAIN.md",
+    "target": "PART_C_RESULTS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "EXPLAIN.md",
+    "target": "ATLAS_METHOD_AUDIT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "EXPLAIN.md",
+    "target": "VALIDATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "FIELD_COMPARABILITY.md",
+    "target": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "FIELD_COMPARABILITY.md",
+    "target": "https://professionsfinancieres.com/sites/professionsfinancieres.com/files/24-MNA-Big%20Data%20for%20Credit%20Scoring.pdf",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "FIELD_COMPARABILITY.md",
+    "target": "https://studylib.net/doc/28112026/slide-for-chapter-1",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "FIELD_COMPARABILITY.md",
+    "target": "https://www.icommercecentral.com/open-access/peer-to-peer-lending-default-predictionevidence-from-lending-club.pdf",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "FIELD_COMPARABILITY.md",
+    "target": "https://github.com/sftyo/LendingClub-Dataset/blob/main/lending_club_info.csv",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "FIELD_COMPARABILITY.md",
+    "target": "https://doi.org/10.1145/3097983.3098066",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "PART_B_COHORT_BRIDGE.md",
+    "target": "../reports/tables/cohort_bridge/excluded_statuses.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_B_COHORT_BRIDGE.md",
+    "target": "../reports/tables/cohort_bridge/distributions.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_B_COHORT_BRIDGE.md",
+    "target": "../reports/tables/cohort_bridge/comparisons.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_B_COHORT_BRIDGE.md",
+    "target": "../reports/tables/cohort_bridge/gate_b.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_B_COHORT_BRIDGE.md",
+    "target": "../reports/tables/cohort_bridge/funnel.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_B_COHORT_BRIDGE.md",
+    "target": "../reports/tables/cohort_bridge/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "PHASE2_PLAN.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "PART_C_ACCESS_CLARIFICATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/prefit_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/run_manifest.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/accounting.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/independent_checks.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/metrics.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/sampling_intervals.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/paired_contrasts.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/seed_averaged_contrasts.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/figures/p2c_01_selection.png",
+    "kind": "image",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/propensity_diagnostics.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/figures/p2c_02_corrections.png",
+    "kind": "image",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/figures/p2c_03_group_rates.png",
+    "kind": "image",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/calibration_bins.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/composition_complete.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/results/fuzzy_diagnostics.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/final_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/closeout_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "PART_C_TEST_CORRECTION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/frozen_verification.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/figure_validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_RESULTS.md",
+    "target": "../reports/tables/part_c/clean_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_TEST_CORRECTION.md",
+    "target": "../reports/tables/part_c/closeout_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_C_TEST_CORRECTION.md",
+    "target": "../reports/tables/part_c/figure_validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../notebooks/01_archive_comparison.ipynb",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/notebook01_reproduction.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../notebooks/02_cohort_bridge.ipynb",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/notebook02_reproduction.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../notebooks/03_mock_rejection_experiment.ipynb",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/notebook03_reproduction.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "PART_D_REPORTING_AMENDMENT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/figure_validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/visual_inventory.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/visual_inspection.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_NOTEBOOKS.md",
+    "target": "../reports/tables/part_d/tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_D_REPORTING_AMENDMENT.md",
+    "target": "../reports/tables/part_d/figure_validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/Executive_Walkthrough.pptx",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/preflight.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-1.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-2.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-3.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-4.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-5.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-6.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-7.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/previews/executive/slide-8.png",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/content.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/numerical_claims.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/numerical_reconciliation.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/rendering.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/baseline.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PART_F_PRESENTATION.md",
+    "target": "../reports/tables/part_f/correction.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PHASE2_PLAN.md",
+    "target": "../reports/tables/cohort_bridge/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PHASE2_PLAN.md",
+    "target": "../reports/tables/atlas_method_audit/periods.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PHASE2_PLAN.md",
+    "target": "../reports/tables/atlas_method_audit/feature_governance.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "PHASE2_PLAN.md",
+    "target": "../reports/tables/atlas_method_audit/periods.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://doi.org/10.1145/3097983.3098066",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://professionsfinancieres.com/sites/professionsfinancieres.com/files/24-MNA-Big%20Data%20for%20Credit%20Scoring.pdf",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://sci2s.ugr.es/keel/pdf/specific/articulo/banasik_crook_07.pdf",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://www.sciencedirect.com/science/article/pii/S0377221706011969",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "../reports/tables/archive_audit.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "https://github.com/sileshith/credit-risk-atlas",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REFERENCES.md",
+    "target": "ATLAS_METHOD_AUDIT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "PART_A_VALIDATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "PART_B_COHORT_BRIDGE.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "ATLAS_METHOD_AUDIT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "PART_C_RESULTS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "PART_D_NOTEBOOKS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_e/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_f/correction.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../README.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/Phase_2_Summary.pdf",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/Executive_Walkthrough.pptx",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_c/results/model_summary.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/history.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/ci.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/clean_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/links.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/commit_history.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "DATA_USE.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "REPRODUCIBILITY.md",
+    "target": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REPRODUCIBILITY.md",
+    "target": "../reports/tables/archive_audit.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "REPRODUCIBILITY.md",
+    "target": "https://github.com/sileshith/credit-risk-atlas",
+    "kind": "external_reference",
+    "status": "registered separately"
+  },
+  {
+    "document": "REPRODUCIBILITY.md",
+    "target": "../reports/tables/part_d/baseline.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "REPRODUCIBILITY.md",
+    "target": "../.github/workflows/validate.yml",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "PART_A_VALIDATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/phase1_independent_claims.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/phase1_rounding_investigation.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/phase1_numerical_changes.csv",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "ATLAS_METHOD_AUDIT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "PART_B_COHORT_BRIDGE.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "PHASE2_PLAN.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "PART_C_ACCESS_CLARIFICATION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "PART_C_TEST_CORRECTION.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_c/final_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_c/closeout_tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_c/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_c/frozen_verification.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "PART_D_NOTEBOOKS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_d/figure_validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_d/visual_inspection.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_e/baseline.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_e/numerical_claims.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_e/development_check.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_e/validation.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "../reports/tables/part_e/tests.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "VALIDATION.md",
+    "target": "REFERENCES.md",
+    "kind": "local_link",
+    "status": "PASS"
+  }
+]

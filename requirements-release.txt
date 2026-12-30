@@ -1,0 +1,4 @@
+# Complete Python closure for scientific reproduction and release validation.
+# Existing scientific pins remain unchanged.
+-r requirements-audit.txt
+PyYAML==6.0.3

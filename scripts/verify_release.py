@@ -86,6 +86,14 @@ PART_F_PRESENTATION = {
         "baseline.json", "preflight.json", "content.json", "numerical_claims.json",
         "numerical_reconciliation.csv", "validation.json", "tests.json", "rendering.json", "correction.json")),
 }
+PART_G_RELEASE = {
+    ".github/workflows/validate.yml", "requirements-release.txt", "tests/test_partg.py",
+    "scripts/audit_release_history.py", "scripts/ci_checks.py", "scripts/reproduce_all.py", "scripts/verify_partg.py",
+    "docs/REPRODUCIBILITY.md", "docs/DATA_USE.md", "docs/RELEASE_READINESS.md",
+    *("reports/tables/part_g/"+name for name in (
+        "baseline.json", "history.json", "rights.json", "ci.json", "tests.json",
+        "links.json", "clean_clone.json", "validation.json", "commit_history.json")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 # One verified public academic URL contains a web-directory component that
@@ -123,14 +131,16 @@ def main():
         expected |= PART_E_DOCUMENTATION
     if tracked & PART_F_PRESENTATION:
         expected |= PART_F_PRESENTATION
+    if tracked & PART_G_RELEASE:
+        expected |= PART_G_RELEASE
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
         p=ROOT/name
         if p.is_symlink() or not p.is_file():raise SystemExit("Unexpected nonregular file: "+name)
-        if p.suffix in {".md",".py",".mjs",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and private_text(p.read_bytes()):
+        if p.suffix in {".md",".py",".mjs",".txt",".csv",".json",".ipynb",".yml",".yaml"} and name!="scripts/verify_release.py" and private_text(p.read_bytes()):
             raise SystemExit("Private path or secret-shaped text: "+name)
-        if p.suffix in {".md", ".py", ".mjs", ".txt", ".csv", ".json", ".ipynb"}:
+        if p.suffix in {".md", ".py", ".mjs", ".txt", ".csv", ".json", ".ipynb", ".yml", ".yaml"}:
             if chr(8212) in p.read_text():
                 raise SystemExit("Em dash found, including notebook outputs: " + name)
         if p.suffix == ".pptx":
