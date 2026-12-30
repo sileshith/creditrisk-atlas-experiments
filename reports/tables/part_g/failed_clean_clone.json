@@ -1,0 +1,47 @@
+{
+  "status": "FAILED_HISTORICAL_RUN_PRESERVED",
+  "commit": "e238f800608fceb63b96ba16900b649a165c1419",
+  "original_test_log_sha256": "ead3fd1f7dd5b4b83e5aaa8302916825f3d41f812607879f50d688f424357ed2",
+  "tests": "1 failed, 89 passed, 253 warnings in 112.54s",
+  "failure": "Expected physical CRLF bytes differed from LF checkout bytes",
+  "protected_artifacts_inspected": 174,
+  "affected_files": [
+    {
+      "file": "reports/tables/phase1_numerical_changes.csv",
+      "expected_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "checkout_sha256": "09287a095ee6ebb7c9a76b7f17d974c889f78412a779abda004414fffbfd5514",
+      "checkout_bytes": 15234,
+      "original_bytes": 15431,
+      "numerical_content_unchanged": true
+    },
+    {
+      "file": "reports/tables/phase1_rounding_investigation.csv",
+      "expected_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "checkout_sha256": "e4fcb7f784e7d178a7308b67bb8e097e37388300c5c34adef446183d56e1f64c",
+      "checkout_bytes": 7658,
+      "original_bytes": 7677,
+      "numerical_content_unchanged": true
+    }
+  ],
+  "raw_reproduction_started": false,
+  "driver": {
+    "commit": "e238f800608fceb63b96ba16900b649a165c1419",
+    "status": "FAIL",
+    "stages": {
+      "pip_check": {
+        "status": "PASS",
+        "elapsed_seconds": 0.450715149010648,
+        "exit_code": 0
+      },
+      "full_tests": {
+        "status": "FAIL",
+        "elapsed_seconds": 113.29701426500105,
+        "exit_code": 1
+      }
+    },
+    "started_utc": "2026-12-30T05:26:04Z",
+    "current_stage": "full_tests"
+  },
+  "sanitized_test_output": "......................................................................F. [ 80%]\n..................                                                       [100%]\n=================================== FAILURES ===================================\n____ test_phase_f_has_no_scientific_changes_and_private_notes_stay_ignored _____\n\n    def test_phase_f_has_no_scientific_changes_and_private_notes_stay_ignored():\n        import subprocess\n>       assert v.preserve()['part_e_baseline_files_unchanged']==150\n               ^^^^^^^^^^^^\n\ntests/test_partf.py:119: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def preserve():\n        baseline=json.loads((F/'baseline.json').read_text())\n>       for name,expected in baseline['sha256'].items():assert sha(ROOT/name)==expected,'Protected Part E baseline changed: '+name\n                                                               ^^^^^^^^^^^^^^^^^^^^^^^^\nE       AssertionError: Protected Part E baseline changed: reports/tables/phase1_numerical_changes.csv\n\nscripts/verify_partf.py:238: AssertionError\n=============================== warnings summary ===============================\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\n  <failed-run>/environment/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'\n    prop = Group((name + Suppress(\"=\") + comma_separated(value)) | oneOf(_CONSTANTS))\n\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\n  <failed-run>/environment/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\ntests/test_atlas_method_audit.py::test_actual_row_local_features_and_governance\n  <failed-run>/environment/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\ntests/test_atlas_method_audit.py: 238 warnings\n  <failed-run>/environment/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n    warnings.warn(\n\ntests/test_cohort_bridge.py::test_phase1_bands_missing_invalid_and_upper_tail\n  <failed-run>/repository/src/cohort_bridge.py:28: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n    n=pd.to_numeric(d.where(d.str.fullmatch(r'[+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[eE][+-]?\\d+)?').fillna(False)),errors='coerce')\n\ntests/test_partd.py::test_benchmark_reverse_orientation_and_all_methods\n  <failed-run>/environment/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_partf.py::test_phase_f_has_no_scientific_changes_and_private_notes_stay_ignored\n1 failed, 89 passed, 253 warnings in 112.54s (0:01:52)\n",
+  "original_logs": "Preserved unchanged in original private temporary run, locator retained under ignored private/"
+}

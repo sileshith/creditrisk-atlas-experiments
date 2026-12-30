@@ -7,8 +7,34 @@ import sys
 import yaml
 import pytest
 from scripts.verify_release import private_text
+import hashlib
+import shutil
 
 ROOT=Path(__file__).resolve().parents[1]
+CRLF_HASHES={
+    'reports/tables/phase1_numerical_changes.csv':'5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73',
+    'reports/tables/phase1_rounding_investigation.csv':'19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266',
+}
+
+
+@pytest.mark.parametrize('autocrlf',['input','false','true'])
+def test_fresh_checkout_preserves_exact_protected_csv_bytes(tmp_path,autocrlf):
+    expected_rules=[name+' text eol=crlf' for name in CRLF_HASHES]
+    assert (ROOT/'.gitattributes').read_text().splitlines()==expected_rules
+    checkout=tmp_path/'checkout'
+    subprocess.run(['git','clone','--no-checkout','--no-hardlinks','--single-branch',str(ROOT),str(checkout)],check=True,capture_output=True)
+    subprocess.run(['git','remote','remove','origin'],cwd=checkout,check=True)
+    exists=subprocess.run(['git','cat-file','-e','HEAD:.gitattributes'],cwd=checkout,capture_output=True).returncode==0
+    if exists:
+        subprocess.run(['git','-c','core.autocrlf='+autocrlf,'checkout','HEAD','--','.gitattributes'],cwd=checkout,check=True,capture_output=True)
+    else:
+        # Validate the authorized candidate before its first commit. Subsequent
+        # runs require the actual committed policy from the fresh checkout.
+        shutil.copyfile(ROOT/'.gitattributes',checkout/'.gitattributes')
+    subprocess.run(['git','-c','core.autocrlf='+autocrlf,'checkout','HEAD','--',*CRLF_HASHES],cwd=checkout,check=True,capture_output=True)
+    for name,expected in CRLF_HASHES.items():
+        assert hashlib.sha256((checkout/name).read_bytes()).hexdigest()==expected
+    assert not subprocess.check_output(['git','remote'],cwd=checkout,text=True).strip()
 
 
 def test_workflow_is_raw_free_read_only_and_pinned():

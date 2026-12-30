@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "policy_scope": [
+    "reports/tables/phase1_numerical_changes.csv",
+    "reports/tables/phase1_rounding_investigation.csv"
+  ],
+  "checks": [
+    {
+      "core_autocrlf": "input",
+      "file": "reports/tables/phase1_numerical_changes.csv",
+      "expected_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "checkout_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "bytes": 15431,
+      "CRLF": 197,
+      "status": "PASS"
+    },
+    {
+      "core_autocrlf": "input",
+      "file": "reports/tables/phase1_rounding_investigation.csv",
+      "expected_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "checkout_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "bytes": 7677,
+      "CRLF": 19,
+      "status": "PASS"
+    },
+    {
+      "core_autocrlf": "false",
+      "file": "reports/tables/phase1_numerical_changes.csv",
+      "expected_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "checkout_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "bytes": 15431,
+      "CRLF": 197,
+      "status": "PASS"
+    },
+    {
+      "core_autocrlf": "false",
+      "file": "reports/tables/phase1_rounding_investigation.csv",
+      "expected_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "checkout_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "bytes": 7677,
+      "CRLF": 19,
+      "status": "PASS"
+    },
+    {
+      "core_autocrlf": "true",
+      "file": "reports/tables/phase1_numerical_changes.csv",
+      "expected_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "checkout_sha256": "5a950d243744c0c44e9c16a0a128e920a7cace7f3e58e96bd923513be5515b73",
+      "bytes": 15431,
+      "CRLF": 197,
+      "status": "PASS"
+    },
+    {
+      "core_autocrlf": "true",
+      "file": "reports/tables/phase1_rounding_investigation.csv",
+      "expected_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "checkout_sha256": "19288c43580289fbecf58463c003fe5f31a2642e67bd3fe33e50a713106be266",
+      "bytes": 7677,
+      "CRLF": 19,
+      "status": "PASS"
+    }
+  ],
+  "normalization_in_preservation_assertion": false,
+  "global_git_configuration_changed": false,
+  "numerical_files_modified": false,
+  "existing_hashes_replaced": false,
+  "history_rewritten": false,
+  "phase": "Candidate policy validated before its first commit. Full final clone and committed-policy regression will rerun after commit.",
+  "local_full_suite": "93 passed, 253 warnings in 31.17s",
+  "release": "PASS, 200 allowlisted files",
+  "whitespace": "PASS"
+}
