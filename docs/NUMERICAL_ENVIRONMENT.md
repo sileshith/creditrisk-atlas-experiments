@@ -16,9 +16,13 @@ This establishes an environment-level correction. It does not isolate the contri
 
 ## Reference specification
 
+BLAS and LAPACK implement matrix operations. OpenMP provides parallel execution. Different builds can change floating-point arithmetic and optimizer paths. The controlled tests check that numerical difference directly.
+
 The [immutable manifest](../environments/reference-osx-64.json) records the required Conda package closure with exact versions, builds, public channels, package URLs and SHA-256 values. The [explicit Conda file](../environments/reference-osx-64.explicit.txt) fixes those package archives. The [pip overlay](../environments/reference-osx-64.pip.txt) locks the required remaining wheel artifacts by SHA-256. Existing scientific versions are unchanged. Unrelated packages in the original working environment are audited but are not needed or installed by the reference reconstruction.
 
 The [original environment audit](../reports/tables/part_g/reference_environment_audit.json) records Python, compiler, architecture, original Conda records, distribution installers and wheel tags, NumPy and SciPy build configuration, and loaded numerical binaries. Build-worker and private prefix paths are redacted. Original pip download archives cannot be reconstructed from version metadata alone. The new overlay's exact download provenance is recorded, and controlled artifact equality validates its relevant behavior.
+
+The original working environment contained a pip 26.0.1 override on top of a Conda record for pip 26.1.2. Reconstruction uses that locked Conda installer build. Pip is not a numerical model dependency. This installer difference is disclosed, while every existing scientific and release version pin and all registered scientific hashes remain unchanged.
 
 The reference interpreter is CPython 3.13.5, conda-forge build `hc3a4c56_102_cp313`, compiled with Clang 18.1.8 for macOS Intel. Loaded OpenBLAS is 0.3.33, OpenMP build `openmp_h9e49c7b_0`, selecting Haswell kernels. LLVM OpenMP is 22.1.8. The recorded NumPy build-time OpenBLAS version differs from the library actually loaded at runtime. The preflight checks runtime libraries and binary hashes, not build-time text alone. The linked OpenBLAS supplies both BLAS and LAPACK operations. Linkage evidence is saved with the controlled results.
 

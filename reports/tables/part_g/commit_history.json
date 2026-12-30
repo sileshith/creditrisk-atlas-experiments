@@ -46,5 +46,17 @@
   {
     "commit": "0d626e5a9d5dab7c29e6e6d29412c609179da411",
     "subject": "Correct Part F step rendering and practical-threshold explanation"
+  },
+  {
+    "commit": "e238f800608fceb63b96ba16900b649a165c1419",
+    "subject": "Prepare Part G reproducibility workflow and research release checks"
+  },
+  {
+    "commit": "b061c14dbc514db268c1b96e611ddcd641182edf",
+    "subject": "Preserve exact historical CSV bytes in fresh checkouts"
+  },
+  {
+    "commit": "1e2f1f060171296adb884ce458a75ccb71bd1fa3",
+    "subject": "Lock reference numerical builds and reject incompatible reproduction environments"
   }
 ]

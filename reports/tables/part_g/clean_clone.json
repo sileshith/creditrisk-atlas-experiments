@@ -1,1 +1,820 @@
-{"status": "Pending required validation"}
+{
+  "commit": "1e2f1f060171296adb884ce458a75ccb71bd1fa3",
+  "status": "PASS",
+  "stages": {
+    "pip_check": {
+      "status": "PASS",
+      "elapsed_seconds": 3.0053947720007272,
+      "exit_code": 0
+    },
+    "backend_preflight": {
+      "status": "PASS",
+      "elapsed_seconds": 3.007170072000008,
+      "exit_code": 0
+    },
+    "full_tests": {
+      "status": "PASS",
+      "elapsed_seconds": 69.04903036000906,
+      "exit_code": 0
+    },
+    "ci_equivalent": {
+      "status": "PASS",
+      "elapsed_seconds": 30.02559278300032,
+      "exit_code": 0
+    },
+    "pre_reproduction_preservation": {
+      "status": "PASS",
+      "elapsed_seconds": 3.0069864279939793,
+      "exit_code": 0
+    },
+    "raw_notebooks": {
+      "status": "PASS",
+      "elapsed_seconds": 1826.9274729089957,
+      "exit_code": 0
+    },
+    "regenerate_summary": {
+      "status": "PASS",
+      "elapsed_seconds": 3.005253735987935,
+      "exit_code": 0
+    },
+    "presentation_content": {
+      "status": "PASS",
+      "elapsed_seconds": 3.005791068993858,
+      "exit_code": 0
+    },
+    "presentation_syntax": {
+      "status": "PASS",
+      "elapsed_seconds": 3.0373988750070566,
+      "exit_code": 0
+    },
+    "presentation_regeneration": {
+      "status": "PASS",
+      "elapsed_seconds": 9.014538180999807,
+      "exit_code": 0
+    },
+    "presentation_independent_checks": {
+      "status": "PASS",
+      "elapsed_seconds": 3.0055298610095633,
+      "exit_code": 0
+    },
+    "post_reproduction_concordance": {
+      "status": "PASS",
+      "elapsed_seconds": 3.0084341159963515,
+      "exit_code": 0
+    },
+    "final_release": {
+      "status": "PASS",
+      "elapsed_seconds": 3.0093564559938386,
+      "exit_code": 0
+    },
+    "final_history": {
+      "status": "PASS",
+      "elapsed_seconds": 6.011305452993838,
+      "exit_code": 0
+    },
+    "final_whitespace": {
+      "status": "PASS",
+      "elapsed_seconds": 3.008104540000204,
+      "exit_code": 0
+    }
+  },
+  "started_utc": "2026-12-30T06:53:08Z",
+  "current_stage": "COMPLETE",
+  "early_fitted_packets_matching": 41,
+  "early_benchmark_and_selection_matching": true,
+  "early_bootstrap_arrays_matching": 488,
+  "raw_reproduction": {
+    "status": "PASS",
+    "source_commit": "1e2f1f060171296adb884ce458a75ccb71bd1fa3",
+    "elapsed_seconds": 1824.5892128069972,
+    "raw_reproduction": true,
+    "cached_model_substitution": false,
+    "notebooks": {
+      "01": {
+        "execution": {
+          "status": "PASS",
+          "fresh_kernel": true,
+          "executed_code_cells": 8,
+          "error_outputs": 0,
+          "elapsed_seconds": 72.02755914701265,
+          "python_version": "3.13.5",
+          "versions": {
+            "numpy": "2.3.1",
+            "pandas": "2.3.1",
+            "pyarrow": "21.0.0",
+            "matplotlib": "3.10.5",
+            "nbformat": "5.10.4",
+            "nbclient": "0.11.0",
+            "ipykernel": "7.3.0",
+            "scikit-learn": "1.7.1",
+            "scipy": "1.17.1"
+          }
+        },
+        "reproduction": {
+          "status": "PASS",
+          "raw_files_verified": true,
+          "elapsed_seconds": 65.65133675299876,
+          "tables": [
+            {
+              "table": "archive_audit.json",
+              "sha256": "bcac4bac42a9ba736c7adb6960be37a077511b421cc1a4289ba39d18d5147e0f",
+              "byte_identical": true
+            },
+            {
+              "table": "band_differences_by_year.csv",
+              "sha256": "96431f6090750a061e3e231ba5693bfe5602784a865f8de4f0100342fc001cc5",
+              "byte_identical": true
+            },
+            {
+              "table": "band_distributions.csv",
+              "sha256": "948927d14be9d95cc98ebfe7eb32cd26ea4eb4d0517b19f859c73df2cbcd138c",
+              "byte_identical": true
+            },
+            {
+              "table": "comparison_by_year.csv",
+              "sha256": "6d29f29a59cbe70d286aa1527a3e897d52c4b7f8121147464c38aa8a020e79f0",
+              "byte_identical": true
+            },
+            {
+              "table": "format_and_policy_audit.csv",
+              "sha256": "48a54ff87f5b6841e733c3c8b7afdb5d438cb57189443afd2ba4361ef2008a6e",
+              "byte_identical": true
+            },
+            {
+              "table": "missingness.csv",
+              "sha256": "764e473bf7fe72ae932885e07567deebb6da3e9fbfb1b87ace921d9a6624365d",
+              "byte_identical": true
+            },
+            {
+              "table": "rejected_score_availability_by_year.csv",
+              "sha256": "b482f707e7fbdc460f65d3ce55b7b241b97e0abc63e0cb3e89a499b2a5b7a626",
+              "byte_identical": true
+            },
+            {
+              "table": "rejected_score_eras.csv",
+              "sha256": "132b2c21747a434c7923c17246a2ce768cb9696ee5d2f3d9846dbe07f735e2f8",
+              "byte_identical": true
+            },
+            {
+              "table": "summary_facts.json",
+              "sha256": "43e49689835f5552466170e28a7eb6a0a8ec36f9c4ea0eff97dd6bbbe71a092b",
+              "byte_identical": true
+            },
+            {
+              "table": "year_counts.csv",
+              "sha256": "f1d7334ea1f0c6518fd0390da003f460a5cb8cbdc6be3327346311f7e3f661e5",
+              "byte_identical": true
+            }
+          ],
+          "scope": "Both complete raw archives, original analysis and corrected count-based summary calculation"
+        }
+      },
+      "02": {
+        "execution": {
+          "status": "PASS",
+          "fresh_kernel": true,
+          "executed_code_cells": 4,
+          "error_outputs": 0,
+          "elapsed_seconds": 183.81535059899034,
+          "python_version": "3.13.5",
+          "versions": {
+            "numpy": "2.3.1",
+            "pandas": "2.3.1",
+            "pyarrow": "21.0.0",
+            "matplotlib": "3.10.5",
+            "nbformat": "5.10.4",
+            "nbclient": "0.11.0",
+            "ipykernel": "7.3.0",
+            "scikit-learn": "1.7.1",
+            "scipy": "1.17.1"
+          }
+        },
+        "reproduction": {
+          "status": "PASS",
+          "raw_files_verified": true,
+          "elapsed_seconds": 180.39086368300195,
+          "tables": [
+            {
+              "table": "gate_b.csv",
+              "sha256": "4e50f1808a82c2bc6439873eb5034a7e2d9762059dfd57a60fa98f5a0953fac3",
+              "byte_identical": true
+            },
+            {
+              "table": "funnel.csv",
+              "sha256": "4a78b607388aac0c23c557ce520e1cf92ea4c1cb5f98595613a3ffde346f94ed",
+              "byte_identical": true
+            },
+            {
+              "table": "excluded_statuses.csv",
+              "sha256": "b40e1458fa8134c95a27bae948f7955d4774cf9ab2342ed6ec99dc03c4317df7",
+              "byte_identical": true
+            },
+            {
+              "table": "distributions.csv",
+              "sha256": "8d4cbd9d27798c08eeb736c691610b89cc098f6f2e36400f73bcc6d0d250d116",
+              "byte_identical": true
+            },
+            {
+              "table": "comparisons.csv",
+              "sha256": "832ada496f357adec7beb39637187617cdf5f0f52691bdfe22ab6b84b2994019",
+              "byte_identical": true
+            }
+          ],
+          "cohort": 454535,
+          "splits": {
+            "train": 70753,
+            "tune": 41124,
+            "calibration": 59298,
+            "policy": 71955,
+            "holdout": 211405
+          },
+          "individual_membership_and_dates_exact": true,
+          "protocol_a_values_exact": 6363490,
+          "scope": "Both raw archives, independent eligibility, distributions and original split evidence"
+        }
+      },
+      "03": {
+        "execution": {
+          "status": "PASS",
+          "fresh_kernel": true,
+          "executed_code_cells": 9,
+          "error_outputs": 0,
+          "elapsed_seconds": 1567.1995106660033,
+          "python_version": "3.13.5",
+          "versions": {
+            "numpy": "2.3.1",
+            "pandas": "2.3.1",
+            "pyarrow": "21.0.0",
+            "matplotlib": "3.10.5",
+            "nbformat": "5.10.4",
+            "nbclient": "0.11.0",
+            "ipykernel": "7.3.0",
+            "scikit-learn": "1.7.1",
+            "scipy": "1.17.1"
+          }
+        },
+        "reproduction": {
+          "status": "PASS",
+          "raw_files_verified": true,
+          "elapsed_seconds": 1564.463221857004,
+          "tables": [
+            {
+              "table": "metrics.csv",
+              "sha256": "dbd3aa67db6eaf4936d8bdce8a20803e543ef1cbfb3b5d8c9fa5fd8f01d836a5",
+              "byte_identical": true
+            },
+            {
+              "table": "sampling_intervals.csv",
+              "sha256": "2c333032cce7032333c32724ad0e53af748c7a5047286eb42711b00febd2d832",
+              "byte_identical": true
+            },
+            {
+              "table": "paired_contrasts.csv",
+              "sha256": "4cb784228f47af437ebc40fd2bbc71bd67f78df518e3b50c58d8ddb8b1c238a8",
+              "byte_identical": true
+            },
+            {
+              "table": "seed_averaged_contrasts.csv",
+              "sha256": "96cce9cc70b5716a4c11059e4e4d75233e2de2de63455ecac8f5815961e77f07",
+              "byte_identical": true
+            },
+            {
+              "table": "h3.csv",
+              "sha256": "69391b983985e6f4b2db876be5bc3cf1feb9bbafb0cec8035f5c560b69bbb4fc",
+              "byte_identical": true
+            },
+            {
+              "table": "independent_checks.csv",
+              "sha256": "9e16c03642968cec2be26e3a8b3c2618d67e0fc3c1a0a4ff35ae32f18e74d19e",
+              "byte_identical": true
+            },
+            {
+              "table": "propensity_diagnostics.csv",
+              "sha256": "ee48f591b5be146fdd41571d9b3ad9a0480017dc7a089e1b9651ce3109c1801e",
+              "byte_identical": true
+            },
+            {
+              "table": "calibration_bins.csv",
+              "sha256": "b5b58a89b75df13544a88c962c18afb4d2802d2da8a6964885a4f7f0495a50ab",
+              "byte_identical": true
+            },
+            {
+              "table": "composition.csv",
+              "sha256": "5a063fa133fbcbd265e9826444a47e869d79646ef0e1062c6043adf649180d5d",
+              "byte_identical": true
+            },
+            {
+              "table": "accounting.csv",
+              "sha256": "374389fe7638aaf6aa4a28dd8edafffe5badcac4590ddbc8f360eec582894b72",
+              "byte_identical": true
+            },
+            {
+              "table": "seed_variation.csv",
+              "sha256": "1d483cb7439811d45af6cea8d73d6f75bb628d6b032f8d7610fa8d962d7764a8",
+              "byte_identical": true
+            },
+            {
+              "table": "fuzzy_diagnostics.csv",
+              "sha256": "b8e354547dd12bbaa8cd4ae13a9387258f9942de52ad846916011bb79259a472",
+              "byte_identical": true
+            }
+          ],
+          "configurations_matching": 41,
+          "benchmark_and_selection_matching": true,
+          "bootstrap_arrays": 492,
+          "bootstrap_arrays_byte_identical": 492,
+          "selection_seeds": 20,
+          "bootstrap_replicates": 1000,
+          "metric_rows": 720,
+          "independent_max_error": 5.273559366969494e-16,
+          "versions": {
+            "numpy": "2.3.1",
+            "pandas": "2.3.1",
+            "scipy": "1.17.1",
+            "scikit-learn": "1.7.1",
+            "joblib": "1.5.3"
+          },
+          "scope": "Fresh raw ingestion, all registered fits, global lock, complete evaluation and independent arithmetic"
+        }
+      }
+    },
+    "metadata_changes": "Runtime and execution metadata occur only in the ignored reproduction checkout",
+    "external_remote": false
+  },
+  "documentation_regeneration_byte_identical": true,
+  "versions": [
+    {
+      "name": "appnope",
+      "version": "0.1.4"
+    },
+    {
+      "name": "asttokens",
+      "version": "3.0.1"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0"
+    },
+    {
+      "name": "comm",
+      "version": "0.2.3"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "debugpy",
+      "version": "1.8.21"
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.1"
+    },
+    {
+      "name": "executing",
+      "version": "2.2.1"
+    },
+    {
+      "name": "fastjsonschema",
+      "version": "2.21.2"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.63.0"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0"
+    },
+    {
+      "name": "ipykernel",
+      "version": "7.3.0"
+    },
+    {
+      "name": "ipython",
+      "version": "9.14.1"
+    },
+    {
+      "name": "ipython_pygments_lexers",
+      "version": "1.1.1"
+    },
+    {
+      "name": "jedi",
+      "version": "0.19.2"
+    },
+    {
+      "name": "joblib",
+      "version": "1.5.3"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    {
+      "name": "jupyter_client",
+      "version": "8.9.1"
+    },
+    {
+      "name": "jupyter_core",
+      "version": "5.9.1"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.0"
+    },
+    {
+      "name": "lightgbm",
+      "version": "4.6.0"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.5"
+    },
+    {
+      "name": "matplotlib-inline",
+      "version": "0.2.2"
+    },
+    {
+      "name": "munkres",
+      "version": "1.1.4"
+    },
+    {
+      "name": "nbclient",
+      "version": "0.11.0"
+    },
+    {
+      "name": "nbformat",
+      "version": "5.10.4"
+    },
+    {
+      "name": "nest-asyncio2",
+      "version": "1.7.2"
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.1"
+    },
+    {
+      "name": "packaging",
+      "version": "25.0"
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.1"
+    },
+    {
+      "name": "parso",
+      "version": "0.8.7"
+    },
+    {
+      "name": "pexpect",
+      "version": "4.9.0"
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0"
+    },
+    {
+      "name": "pip",
+      "version": "26.1.2"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.10.0"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0"
+    },
+    {
+      "name": "prompt_toolkit",
+      "version": "3.0.52"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "ptyprocess",
+      "version": "0.7.0"
+    },
+    {
+      "name": "pure_eval",
+      "version": "0.2.3"
+    },
+    {
+      "name": "pyarrow",
+      "version": "21.0.0"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.20.0"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.2"
+    },
+    {
+      "name": "pytest",
+      "version": "9.0.1"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.2"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3"
+    },
+    {
+      "name": "pyzmq",
+      "version": "27.0.1"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0"
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.5.1"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.7.1"
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1"
+    },
+    {
+      "name": "setuptools",
+      "version": "70.3.0"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "stack_data",
+      "version": "0.6.3"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.6.0"
+    },
+    {
+      "name": "tornado",
+      "version": "6.5.7"
+    },
+    {
+      "name": "traitlets",
+      "version": "5.15.1"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.15.0"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.2"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.8.1"
+    }
+  ],
+  "working_tree_clean": true,
+  "remotes": 0,
+  "finished_utc": "2026-12-30T07:25:59Z",
+  "installation": {
+    "status": "PASS",
+    "elapsed_seconds": 136.46638316799363,
+    "conda_archives_verified": 119,
+    "pip_artifacts_verified": 6,
+    "manifest_sha256": "9178e5531ae7f54d415955d85b3ea062bfbd74cb1d26541b11114b886b326080",
+    "existing_reference_environment_modified": false
+  },
+  "installation_wall_seconds": 136.53895325599296,
+  "protected_checkout_files_matching": 174,
+  "full_test_summary": "106 passed, 253 warnings in 65.63s (0:01:05)",
+  "ci_summary": "99 passed, 1 deselected, 15 warnings in 19.84s",
+  "log_sha256": {
+    "presentation_regeneration.log": "5a12a77925e7c617f4df1d76bcb33ffd2b406fea51b8157e6325ae55ad6f864f",
+    "regenerate_summary.log": "1931e39df7c7c7822b61e51b7dbbe99f12439f36f3a1bfaab1110f0216661f1c",
+    "installation.log": "55c0f6537b44a7317e65d9b341c5fd5fa158b935c9dc4080e5c66d1df591f2ae",
+    "final_whitespace.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "presentation_independent_checks.log": "3d4edc03a36d669c328c3bfbaec967905f785c8e4f9acdb532301e6a72aaf60f",
+    "presentation_content.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pip_check.log": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "post_reproduction_concordance.log": "3e79ab9e16410e9bfb82cd6064c56504022a989c7acb9d89c5b92ef2958e9570",
+    "final_release.log": "c5c8830690461e778828001f8556520a3516da10318606e7e293ced9d6826ad6",
+    "ci_equivalent.log": "0667c68f76e0c4f6538fe7f485d0b2d92aa21f1dad4c0a0ef6c2ae8aae8720ef",
+    "raw_notebooks.log": "2ec82809557bdc37ef859a26ef581c8c13c0d0547ec4ba798eea375f4547ed92",
+    "full_tests.log": "c1734bf3e1d4e8cf8d319f3d2761b99e6714efca14e578c2e1599dcd55907f31",
+    "presentation_syntax.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pre_reproduction_preservation.log": "3e79ab9e16410e9bfb82cd6064c56504022a989c7acb9d89c5b92ef2958e9570",
+    "backend_preflight.log": "dc5cb9adf75444ed9d1c92c9ac0d591decf19d03fd62a3c8c89a251d94ab69a6",
+    "final_history.log": "473348fe67077b520a03e5e09aae690609fd6b08942a60ce7dd16dd20ab2a711"
+  },
+  "previous_failed_runs_reused": false,
+  "scientific_data_source": "Both original compressed raw archives. Fresh ingestion and fitting in new kernels. No substitution of previous fitted artifacts.",
+  "protected_original_atlas_files": 191,
+  "protected_raw_archives": 2,
+  "presentation_reproduction": "New package identifiers may differ. Independent XML, notes, editable charts and embedded worksheet checks pass. Frozen published deck and rendered previews remain byte-identical.",
+  "exact_scientific_gate": {
+    "aggregate_tables": 27,
+    "fitted_configuration_packets": 41,
+    "benchmark_and_selection": 2,
+    "bootstrap_arrays": 492
+  },
+  "final_evidence_commit": "This evidence follows the tested source commit. Obtain its final local commit from Git HEAD and the closeout handoff.",
+  "presentation_package_comparison": {
+    "published_sha256": "cbbd81b6bf5c92f56b607cb4e9c1a5f821d5baaf5ba1cbfae71e2a8ce0048fa5",
+    "regenerated_sha256": "f93a994992e45d01aca86f4f98359144fa0d90d8c7da42c3f1951db791509304",
+    "byte_identical": false,
+    "common_members": 91,
+    "different_member_count": 59,
+    "different_members": [
+      "_rels/.rels",
+      "docProps/core.xml",
+      "ppt/_rels/presentation.xml.rels",
+      "ppt/embeddings/chart-data-snapshot-001.xlsx",
+      "ppt/embeddings/chart-data-snapshot-002.xlsx",
+      "ppt/embeddings/chart-data-snapshot-003.xlsx",
+      "ppt/embeddings/chart-data-snapshot-004.xlsx",
+      "ppt/embeddings/chart-data-snapshot-005.xlsx",
+      "ppt/embeddings/chart-data-snapshot-006.xlsx",
+      "ppt/embeddings/chart-data-snapshot-007.xlsx",
+      "ppt/notesMasters/_rels/notesMaster1.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide2.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide3.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide4.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide5.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide7.xml.rels",
+      "ppt/notesSlides/_rels/notesSlide8.xml.rels",
+      "ppt/presentation.xml",
+      "ppt/slideLayouts/_rels/slideLayout1.xml.rels",
+      "ppt/slideLayouts/_rels/slideLayout2.xml.rels",
+      "ppt/slideLayouts/_rels/slideLayout3.xml.rels",
+      "ppt/slideLayouts/_rels/slideLayout4.xml.rels",
+      "ppt/slideLayouts/_rels/slideLayout5.xml.rels",
+      "ppt/slideLayouts/_rels/slideLayout6.xml.rels",
+      "ppt/slideLayouts/_rels/slideLayout7.xml.rels",
+      "ppt/slideLayouts/slideLayout1.xml",
+      "ppt/slideLayouts/slideLayout2.xml",
+      "ppt/slideLayouts/slideLayout3.xml",
+      "ppt/slideLayouts/slideLayout4.xml",
+      "ppt/slideLayouts/slideLayout5.xml",
+      "ppt/slideLayouts/slideLayout7.xml",
+      "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "ppt/slideMasters/_rels/slideMaster2.xml.rels",
+      "ppt/slideMasters/slideMaster1.xml",
+      "ppt/slideMasters/slideMaster2.xml",
+      "ppt/slides/_rels/slide1.xml.rels",
+      "ppt/slides/_rels/slide2.xml.rels",
+      "ppt/slides/_rels/slide3.xml.rels",
+      "ppt/slides/_rels/slide4.xml.rels",
+      "ppt/slides/_rels/slide5.xml.rels",
+      "ppt/slides/_rels/slide6.xml.rels",
+      "ppt/slides/_rels/slide7.xml.rels",
+      "ppt/slides/_rels/slide8.xml.rels",
+      "ppt/slides/charts/_rels/chart1.xml.rels",
+      "ppt/slides/charts/_rels/chart9.xml.rels",
+      "ppt/slides/charts/chart1.xml",
+      "ppt/slides/charts/chart9.xml",
+      "ppt/slides/charts/embeddings/package.xlsx",
+      "ppt/slides/charts/embeddings/package2.xlsx",
+      "ppt/slides/slide1.xml",
+      "ppt/slides/slide2.xml",
+      "ppt/slides/slide3.xml",
+      "ppt/slides/slide4.xml",
+      "ppt/slides/slide5.xml",
+      "ppt/slides/slide6.xml",
+      "ppt/slides/slide7.xml",
+      "ppt/slides/slide8.xml"
+    ],
+    "published_only_members": [],
+    "regenerated_only_members": [],
+    "assessment": "A fresh PPTX export is not byte-identical. The exact differing ZIP member inventory is retained. Independent checks verify all eight slides, speaker notes, nine native charts, 80 numerical bindings and 810 chart values. Fresh Artifact Tool raster images differ from the retained LibreOffice previews and are not claimed pixel-identical. Every fresh slide was inspected. Published deck and previews remain byte-identical to their protected baseline."
+  },
+  "presentation_rendering": {
+    "status": "PASS",
+    "renderer": "Bundled Artifact Tool presentation renderer, same host runtime",
+    "slides": [
+      {
+        "slide": 1,
+        "regenerated_render_sha256": "0936661d1ee6916ae86f30f6be4556e8c06d7bc5ed5253f2ce183ce89e7fe988",
+        "published_preview_sha256": "ad2172be7b6ad0238de6b1b10e8ba634e91a7f9288f087f87fe0bfd308c387ab",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 2,
+        "regenerated_render_sha256": "1836156150ca1d1821997814291ddaf959fb944499d4e3b8ccf0109f644466bc",
+        "published_preview_sha256": "e71f8a9ff25b8c5217f640ad90af9c1540e3a8887ad1b7ed06ff3a54f8689291",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 3,
+        "regenerated_render_sha256": "bb23a32bf7b4734b21ab021dfc7156c74f5a320f6714832592ca4147be2fad0e",
+        "published_preview_sha256": "b771e18cd2c7eda421a4a7b4514e66d30b798072af18c7701d369c027add849b",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 4,
+        "regenerated_render_sha256": "0aa0972e70406ce7c1181f04d7318384f7903f511e99e1fba171d54eca3665fe",
+        "published_preview_sha256": "e89536ce24f4bb69a98410e21af5d945896104c599ca93cd40c69d05b087d41e",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 5,
+        "regenerated_render_sha256": "3d885378ccce9c0b582b83f134767039314364e3ada7b3b93cc15e09d5e8b387",
+        "published_preview_sha256": "8626e29782a71ca06613a37de8428e48a73c9b22bdd8dd7f8ad2a311ec3ad48e",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 6,
+        "regenerated_render_sha256": "607b57ef1b779c59b4e62efb3189dd3483126ac2eb0897246becbf9b275cc218",
+        "published_preview_sha256": "5b1144081f1e6fe441461963389ebc2fc1da9bf5be6b5cffb53716739608204f",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 7,
+        "regenerated_render_sha256": "f9a22bb232d47cf8f6e22a4aa7b10aac31a2d4215a633a1c7b1be5bacf71d0db",
+        "published_preview_sha256": "4b425fbb3898b08ddfdf6dac75ba405064edca35778da09597fb7fa54944326f",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      },
+      {
+        "slide": 8,
+        "regenerated_render_sha256": "f2878d65f302eef7acbacd4ff1731896b583520f22adc40049eed163e481eddf",
+        "published_preview_sha256": "daf6496384530924138768072c337192ce7a4f6bc726bc958b31ba6aa0a563aa",
+        "pixels_identical": false,
+        "manual_inspection": "PASS, full-size readable text, no unintended overlap or clipping. Slide 5 step is exact and stays within probability bounds."
+      }
+    ],
+    "initial_invocation": {
+      "status": "DID_NOT_START",
+      "reason": "Missing RUNTIME_NODE variable in additional render invocation",
+      "preserved_log_sha256": "a0ebe382ae8b8d7aa36b6b47563e3461a554925a9d6f24dfff08279db89fb16b"
+    },
+    "successful_log_sha256": "b34abd96bfff99d34310d466eb77e244bd18133ce6cb060a643e3f30602509ac",
+    "elapsed_seconds": 3.767959251999855,
+    "public_artifacts_replaced": false,
+    "native_PowerPoint_scope": "Previously inspected frozen deck and application evidence preserved. New render here uses Artifact Tool, not a new PowerPoint application opening."
+  },
+  "early_monitor_scope": "Early counters are progress snapshots before the final strict notebook gate. Final notebook verification covers all 492 arrays.",
+  "post_evidence_validation": {
+    "status": "PASS",
+    "full_suite": "106 passed, 253 warnings in 26.81s",
+    "stages": {
+      "full_tests": {
+        "exit_code": 0,
+        "elapsed_seconds": 27.9539026600105
+      },
+      "preservation": {
+        "exit_code": 0,
+        "elapsed_seconds": 2.2129891630029306
+      },
+      "release": {
+        "exit_code": 0,
+        "elapsed_seconds": 0.29584088899719063
+      },
+      "history": {
+        "exit_code": 0,
+        "elapsed_seconds": 6.019989284992334
+      }
+    },
+    "release": "PASS, 210 allowlisted files",
+    "whitespace": "PASS",
+    "original_preservation": "PASS",
+    "history": "PASS through tested implementation commit. Final evidence commit also receives a post-commit audit.",
+    "log_sha256": {
+      "full_tests": "0b372210e30439d2e5658aefed46c5be67ba56a8d870fbf6fbb804642727e034",
+      "preservation": "59bc53520463a65502e6d133ac14288a85162e7d7d848484b77e0994a2d6dcbf",
+      "release": "c5c8830690461e778828001f8556520a3516da10318606e7e293ced9d6826ad6",
+      "history": "473348fe67077b520a03e5e09aae690609fd6b08942a60ce7dd16dd20ab2a711"
+    }
+  },
+  "local_link_checks": 180
+}

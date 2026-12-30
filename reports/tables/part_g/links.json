@@ -91,6 +91,12 @@
   },
   {
     "document": "README.md",
+    "target": "docs/NUMERICAL_ENVIRONMENT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "README.md",
     "target": "docs/REPRODUCIBILITY.md",
     "kind": "local_link",
     "status": "PASS"
@@ -376,6 +382,72 @@
     "target": "https://doi.org/10.1145/3097983.3098066",
     "kind": "external_reference",
     "status": "registered separately"
+  },
+  {
+    "document": "GIT_LINE_ENDINGS.md",
+    "target": "../reports/tables/part_g/failed_clean_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "GIT_LINE_ENDINGS.md",
+    "target": "../.gitattributes",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "GIT_LINE_ENDINGS.md",
+    "target": "../reports/tables/part_g/line_endings.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "GIT_LINE_ENDINGS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "../reports/tables/part_g/failed_backend_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "../reports/tables/part_g/numerical_environment.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "../environments/reference-osx-64.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "../environments/reference-osx-64.explicit.txt",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "../environments/reference-osx-64.pip.txt",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "../reports/tables/part_g/reference_environment_audit.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "NUMERICAL_ENVIRONMENT.md",
+    "target": "REPRODUCIBILITY.md",
+    "kind": "local_link",
+    "status": "PASS"
   },
   {
     "document": "PART_B_COHORT_BRIDGE.md",
@@ -883,6 +955,36 @@
   },
   {
     "document": "RELEASE_READINESS.md",
+    "target": "GIT_LINE_ENDINGS.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/failed_clean_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/failed_backend_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "NUMERICAL_ENVIRONMENT.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
+    "target": "../reports/tables/part_g/clean_clone.json",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "RELEASE_READINESS.md",
     "target": "../README.md",
     "kind": "local_link",
     "status": "PASS"
@@ -925,12 +1027,6 @@
   },
   {
     "document": "RELEASE_READINESS.md",
-    "target": "../reports/tables/part_g/clean_clone.json",
-    "kind": "local_link",
-    "status": "PASS"
-  },
-  {
-    "document": "RELEASE_READINESS.md",
     "target": "../reports/tables/part_g/links.json",
     "kind": "local_link",
     "status": "PASS"
@@ -944,6 +1040,12 @@
   {
     "document": "RELEASE_READINESS.md",
     "target": "DATA_USE.md",
+    "kind": "local_link",
+    "status": "PASS"
+  },
+  {
+    "document": "REPRODUCIBILITY.md",
+    "target": "NUMERICAL_ENVIRONMENT.md",
     "kind": "local_link",
     "status": "PASS"
   },

@@ -1,5 +1,5 @@
 {
-  "status": "CONTROLLED_DIAGNOSTIC_PASS_FULL_GATE_PENDING",
+  "status": "PASS",
   "hypothesis": "Numerical backend and package build discrepancy",
   "established": "Matching the required Conda builds and loaded OpenBLAS/OpenMP binaries restores exact development packet, benchmark and selection hashes in a fresh isolated environment.",
   "causal_scope": "This changes the numerical build environment as a whole. It does not isolate every compiler, BLAS or solver-binary contribution, or explain every failed evaluation value individually.",
@@ -815,5 +815,159 @@
     "external_preservation": "PASS, including all 174 protected release-baseline hashes",
     "scientific_code_and_plan_unchanged": true,
     "whitespace": "PASS"
+  },
+  "backend_rejection_control": {
+    "status": "EXPECTED_REJECTION_PASS",
+    "failed_backend_exit_code": 1,
+    "error_classification": "Incompatible exact-reference numerical environment",
+    "made_up_fixture_inputs_identical": true,
+    "input_sha256": "73bf603de40cf954f0776345c57e09492f14c3554a85f2c53501b53dd108fb43"
+  },
+  "recorded_stop_numerical_comparison": {
+    "scope": "The thirteen arrays present at the recorded interruption. Existing aggregate metric arrays only. No loan-level outcomes or predictions opened.",
+    "array_count": 13,
+    "elements": 91091,
+    "changed_finite_elements": 47960,
+    "maximum_finite_absolute_difference": 2.592184563543487e-05,
+    "rows": [
+      {
+        "file": "bootstrap_s1_1001_1_all.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3177,
+        "maximum_finite_absolute_difference": 2.623318229311167e-13
+      },
+      {
+        "file": "bootstrap_s1_1001_1_approved.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3176,
+        "maximum_finite_absolute_difference": 2.4283353106113736e-13
+      },
+      {
+        "file": "bootstrap_s1_1001_1_rejected.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3177,
+        "maximum_finite_absolute_difference": 2.9469482409894e-13
+      },
+      {
+        "file": "bootstrap_s1_1001_2_all.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3168,
+        "maximum_finite_absolute_difference": 7.80792097643257e-13
+      },
+      {
+        "file": "bootstrap_s1_1001_2_approved.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3172,
+        "maximum_finite_absolute_difference": 1.0001444117335723e-12
+      },
+      {
+        "file": "bootstrap_s1_1001_2_rejected.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3173,
+        "maximum_finite_absolute_difference": 1.1024237078771648e-12
+      },
+      {
+        "file": "bootstrap_s1_1001_3_all.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 5154,
+        "maximum_finite_absolute_difference": 5.54661933560574e-06
+      },
+      {
+        "file": "bootstrap_s1_1001_3_approved.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 5130,
+        "maximum_finite_absolute_difference": 8.467830711178514e-06
+      },
+      {
+        "file": "bootstrap_s1_1001_3_rejected.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 5145,
+        "maximum_finite_absolute_difference": 2.592184563543487e-05
+      },
+      {
+        "file": "bootstrap_s1_1001_4_all.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3972,
+        "maximum_finite_absolute_difference": 4.3814885053450325e-09
+      },
+      {
+        "file": "bootstrap_s1_1001_4_approved.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3180,
+        "maximum_finite_absolute_difference": 2.064667881107596e-12
+      },
+      {
+        "file": "bootstrap_s1_1001_4_rejected.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3159,
+        "maximum_finite_absolute_difference": 1.5445561496463256e-12
+      },
+      {
+        "file": "bootstrap_s1_1002_1_all.npy",
+        "shape": [
+          1001,
+          7
+        ],
+        "missing_patterns_equal": true,
+        "changed_finite_elements": 3177,
+        "maximum_finite_absolute_difference": 2.623318229311167e-13
+      }
+    ]
+  },
+  "final_gate": {
+    "source_commit": "1e2f1f060171296adb884ce458a75ccb71bd1fa3",
+    "status": "PASS",
+    "aggregate_tables": 27,
+    "fitted_configuration_packets": 41,
+    "benchmark_and_selection": 2,
+    "bootstrap_arrays": 492
   }
 }

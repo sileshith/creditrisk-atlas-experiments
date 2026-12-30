@@ -1,8 +1,8 @@
 {
   "status": "PASS",
-  "commits": 12,
+  "commits": 15,
   "scope": "Every reachable commit and unique tracked blob across all refs. Text, notebook sources and text outputs, PDF text and metadata, PNG metadata, PowerPoint XML and embedded worksheet XML. CSV headers reviewed for row-level fields. Filename and size checks cover every historical version. Chart content is covered by numerical and rendering validation, not general-purpose OCR.",
-  "unique_blobs": 237,
+  "unique_blobs": 281,
   "findings": [],
   "largest_files": [
     [
@@ -45,5 +45,7 @@
       424038,
       "reports/tables/part_c/results/composition.csv"
     ]
-  ]
+  ],
+  "audited_source_commit": "1e2f1f060171296adb884ce458a75ccb71bd1fa3",
+  "final_evidence_commit_scope": "A post-commit audit is also required and reported in the final handoff"
 }

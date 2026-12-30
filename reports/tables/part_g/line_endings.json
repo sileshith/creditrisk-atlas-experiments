@@ -65,8 +65,11 @@
   "numerical_files_modified": false,
   "existing_hashes_replaced": false,
   "history_rewritten": false,
-  "phase": "Candidate policy validated before its first commit. Full final clone and committed-policy regression will rerun after commit.",
+  "phase": "Committed two-file policy verified by fresh-checkout regression under core.autocrlf=input, false and true in the new full suite.",
   "local_full_suite": "93 passed, 253 warnings in 31.17s",
-  "release": "PASS, 200 allowlisted files",
-  "whitespace": "PASS"
+  "release": "PASS, 210 allowlisted files",
+  "whitespace": "PASS",
+  "verified_source_commit": "1e2f1f060171296adb884ce458a75ccb71bd1fa3",
+  "fresh_clone_protected_hashes_matching": 174,
+  "final_full_suite": "106 passed, 253 warnings in 65.63s (0:01:05)"
 }
