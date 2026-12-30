@@ -1,0 +1,14 @@
+{
+  "result": "FAIL",
+  "passed": 35,
+  "failed": 1,
+  "warnings": 253,
+  "seconds": 39.23,
+  "failed_test": "tests/test_phase1.py::test_calculated_summary_and_report_notebook",
+  "assertion": "Exactly six PNGs in reports/figures",
+  "observed": 9,
+  "expected": 6,
+  "cause": "Six preserved Phase 1 figures plus three authorized Part C figures",
+  "assertions_or_tolerances_changed": false,
+  "action": "Stopped for user review. Scientific outputs and failed-test evidence preserved."
+}

@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "passed": 54,
+  "failed": 0,
+  "warnings": 253,
+  "seconds": 25.76,
+  "original_failed_test_evidence": "reports/tables/part_c/final_tests.json",
+  "original_failed_test_sha256": "b241031f9ea9c4b875b97adaf1eafb0434a8f7dfa49e71bab2ebf28dacd67f68",
+  "figure_controls": "Missing required figures, changed contents, unauthorized PNG/SVG/PDF, separate budget overflow, attempted catalog relaxation",
+  "real_model_refits": 0,
+  "statistical_tolerances_changed": false,
+  "initial_pass_seconds": 24.8,
+  "final_rerun": "54 passed, 253 warnings in 25.76s"
+}

@@ -1,0 +1,6 @@
+hypothesis,scenario,contrast,estimate,sampling_lower,sampling_upper,predicted_direction,direction_observed
+H1,s1,M2 minus M1 rejected Brier,0.00014710069636520001,0.00011856688948560001,0.000175325697227,positive,True
+H1,s2,M2 minus M1 rejected Brier,0.00044849344322320001,0.00040192263522400001,0.00048975504842390001,positive,True
+H2,s1,M3 minus M2 rejected Brier,-4.3674199313101243e-05,-5.3420502618377711e-05,-3.4554283085207783e-05,negative,True
+H4,s1,M4 minus M2 rejected Brier,2.9302933501423879e-06,1.4980932632897847e-06,4.4571523209524861e-06,negative,False
+H3,s2 minus s1,M3 minus M1 rejected Brier gap,0.00027791383944719998,0.0002411879162863,0.00030782199857390001,positive,True

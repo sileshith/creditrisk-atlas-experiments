@@ -32,3 +32,9 @@ Gate B passes. The independently reproduced cohort and all five chronological sp
 ## Supplementary Atlas methodology audit
 
 The [independent methodology audit](ATLAS_METHOD_AUDIT.md) distinguishes implemented practices from incomplete documentation and missing historical evidence. It includes the complete status table, feature governance, fitting periods, gaps, recommendations and exact leakage-test scope. The [audit evidence directory](../reports/tables/atlas_method_audit) contains aggregate period membership checks, feature missingness, staging fields, notebook inventory and preservation results. The actual Atlas imports were read only with bytecode disabled. All added modeling fixtures are explicitly made up. No Part C modeling was begun.
+
+## Part C Gate C closeout
+
+The [Part C report](PART_C_RESULTS.md) now records the complete automated closeout. The [prospective test correction](PART_C_TEST_CORRECTION.md) replaces only the obsolete global six-PNG assertion with named, hash-checked Phase 1 and Part C sets and a separate Phase 2 budget. All other original assertions and every statistical tolerance remain unchanged. Original failure evidence is retained separately from the corrected suite result.
+
+See [Gate C validation](../reports/tables/part_c/validation.json), [corrected tests](../reports/tables/part_c/closeout_tests.json), [historical failed test](../reports/tables/part_c/final_tests.json), [frozen hashes](../reports/tables/part_c/frozen_verification.json) and [clone comparison](../reports/tables/part_c/clean_clone.json). No real model refit, numerical change or visual regeneration occurred in closeout. Part D and all pending reporting work require separate authorization after independent review.

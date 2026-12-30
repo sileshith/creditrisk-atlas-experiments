@@ -121,4 +121,6 @@ def test_calculated_summary_and_report_notebook():
     code=[cell for cell in nb.cells if cell.cell_type=="code"]
     assert code and all(x.execution_count is not None for x in code)
     assert not any(out.output_type=="error" for cell in code for out in cell.outputs)
-    assert len(list((ROOT/"reports/figures").glob("*.png")))==6
+    from src.figure_validation import validate_figures
+    catalog=json.loads((T/"part_c"/"figure_validation.json").read_text())
+    validate_figures(ROOT/"reports"/"figures",catalog)

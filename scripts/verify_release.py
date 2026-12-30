@@ -44,6 +44,21 @@ PART_C_IMPLEMENTATION = {
     "docs/PART_C_ACCESS_CLARIFICATION.md", "tests/test_partc.py", "reports/tables/part_c/prefit_tests.json",
     *("src/partc/"+name for name in ("__init__.py","core.py","data.py","metrics.py","verify.py","run.py")),
 }
+PART_C_RESULTS = {
+    "scripts/report_partc.py", "scripts/verify_partc_release.py", "tests/test_partc_results.py", "docs/PART_C_RESULTS.md",
+    "reports/tables/part_c/validation.json", "reports/tables/part_c/ingestion_evidence.json",
+    "reports/tables/part_c/clean_clone.json", "reports/tables/part_c/final_tests.json",
+    *("reports/figures/"+name for name in ("p2c_01_selection.png","p2c_02_corrections.png","p2c_03_group_rates.png")),
+    *("reports/tables/part_c/results/"+name for name in (
+        "metrics.csv","sampling_intervals.csv","paired_contrasts.csv","seed_averaged_contrasts.csv","h3.csv",
+        "independent_checks.csv","propensity_diagnostics.csv","calibration_bins.csv","composition.csv",
+        "accounting.csv","seed_variation.csv","fuzzy_diagnostics.csv","run_manifest.json","model_summary.csv","hypotheses.csv","composition_complete.csv")),
+}
+PART_C_CLOSEOUT = {
+    "src/figure_validation.py", "tests/test_figure_validation.py", "docs/PART_C_TEST_CORRECTION.md",
+    "reports/tables/part_c/figure_validation.json", "reports/tables/part_c/closeout_frozen_hashes.json",
+    "reports/tables/part_c/closeout_tests.json", "reports/tables/part_c/frozen_verification.json",
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
@@ -63,6 +78,10 @@ def main():
         expected |= PART_C_PREREGISTRATION
     if tracked & PART_C_IMPLEMENTATION:
         expected |= PART_C_IMPLEMENTATION
+    if tracked & PART_C_RESULTS:
+        expected |= PART_C_RESULTS
+    if tracked & PART_C_CLOSEOUT:
+        expected |= PART_C_CLOSEOUT
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):

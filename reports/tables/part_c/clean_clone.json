@@ -1,0 +1,14 @@
+{
+  "commit": "1e4eef6238f49deaade70f2dfbe797ec8794ba53",
+  "scientific_source_commit": "1e4eef6",
+  "seconds": 1887.486274296003,
+  "dependency_install": "pip install --no-index -r requirements-audit.txt succeeded, same pinned installed environment",
+  "fixture_suite": "35 tests passed",
+  "complete_raw_pipeline_repeat": true,
+  "remote_count": 0,
+  "status": "PASS, complete repeat and byte-identical aggregate comparison",
+  "tables_byte_identical": 12,
+  "fitted_configuration_hashes_matched": 41,
+  "benchmark_hash_matched": true,
+  "initial_source_tree_clean": true
+}

@@ -1,0 +1,484 @@
+{
+  "complete": true,
+  "plan_commit": "6afbe520b541e421f6bd1a91ef2aaaffe9476c08",
+  "plan_sha256": "1233f6c6a954edab9d7316c82216611aabefae1ba45542617087cb8afe54b932",
+  "code_sha256": {
+    "src/partc/__init__.py": "dc486b3dc0cb0bfb035a51ceed4a54ff0cfb23f6284fc7ba0af85c76b7ebae98",
+    "src/partc/core.py": "4aee64cae4b9b15ac18183f76ce7436c5e09c567295e1dc05ec784555e17dbb0",
+    "src/partc/data.py": "1bbcc1b8424c663ad9dcedf8114cd29fa48748b32f3f81673b991a906937f221",
+    "src/partc/metrics.py": "3b1499cc6f184945e12dc1072ca1815de96b9a38d9b3c10f06c0576f7e7c1967",
+    "src/partc/run.py": "22f6c26bc61d2382a28a28ecf3e23043137e742a30f21e80ee2815303f1e8963",
+    "src/partc/verify.py": "dfcf6cad5faf0ed324b4efb5c99e8ed34d5f5cf0308267434d6cabeea3862a3f"
+  },
+  "ingestion_sha256": "083529eec77ddd5eec80d1877a723aebef0b0ac81382dd55f14401547bbb261d",
+  "test_evidence_sha256": "a2ae3e2a978caf0b96c708bc7a9a385b81fa491ee45cac52a3a42b34e3605e7c",
+  "benchmark_sha256": "3501e9fe5d0ce73708ea3a5f47c44de1ff9f5d27d9d93bf21c06d2de7c14d36e",
+  "selection_sha256": "61a00465c60578f4e93ad1f3cb8abe68f97b149e3ef925452dbac8b30d209e1b",
+  "selection_normalizers": {
+    "dti": [
+      14.94,
+      10.989999999999998,
+      false
+    ],
+    "revol_util": [
+      56.3,
+      41.300000000000004,
+      false
+    ],
+    "inq_last_6mths": [
+      0.0,
+      1.0,
+      false
+    ],
+    "log_income": [
+      10.950824090522445,
+      0.6931346807943157,
+      false
+    ],
+    "F": [
+      702.0,
+      50.0,
+      false
+    ]
+  },
+  "selection_intercepts": {
+    "s1": 0.5821330826802296,
+    "s2": 0.5409940384834044
+  },
+  "hard_cutoff": 0.23180018991797127,
+  "development_seconds": 206.7823826649983,
+  "versions": {
+    "numpy": "2.3.1",
+    "pandas": "2.3.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.7.1",
+    "joblib": "1.5.3"
+  },
+  "development_sha256": "4dd575af0fe7adda2a1ee4f594cf31e4434b2ef0bec79e5cf12b360a9c0b0ea7",
+  "records": [
+    {
+      "scenario": "s1",
+      "seed": 1001,
+      "sha256": "bf0f4633124eed081e4f61166589f6340518282ac65874d78adca63700468b5a",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1002,
+      "sha256": "7e101ffce33f934af12ca44e88d5612de53c550e1fb86b95e3d48200dbdd372f",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1003,
+      "sha256": "01270b99a367ff07b6180aabacf6bad6a845a86c974c7891312780c43aa177fc",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1004,
+      "sha256": "3c6b1b7f64f57b60c71c0c3d3d9bdc66692a0aef00f7e34ede7e9b47536c26ee",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1005,
+      "sha256": "b8f050d6aea5b11a14ac91a7bc344261a137ff51261b4500889c7e4c862efca7",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1006,
+      "sha256": "04f7e755c01f6665478f98f239806db98b0bc7252f3542ca46837e725e083405",
+      "selected_C": {
+        "2": 10.0,
+        "3": 10.0,
+        "4": 10.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1007,
+      "sha256": "f496ddcdea4941479563720f28fbe4b0b01b2ef722e74f6c68652d7ea1c0a933",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1008,
+      "sha256": "be341e5eceda888d968d41f127ca4592cd47314e58f435596ff7709982c99626",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1009,
+      "sha256": "a840e7f867c6b79a231d0b7f600aba40534c6ad574fb13e68ed0db14bdbe3c61",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1010,
+      "sha256": "e5b5a914c1d62caa6029843386693b17c7fd75ac0ac184683cc9e453fa60f4f2",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1011,
+      "sha256": "2a389aefe90616486cc508b591e66303c2e0c83a831c74e067c0588d98ede40a",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1012,
+      "sha256": "539d3fb703385b9b8d66d4c5e89f53041e81a4efc875fa27b7edd514b9790e63",
+      "selected_C": {
+        "2": 10.0,
+        "3": 10.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1013,
+      "sha256": "843bd6de1a17308b5c866ba81dbf0be8eedf6c873f0658c324ed32305d707a7d",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1014,
+      "sha256": "25b7fa77a7a9efb18f52190c852dc28d9ff379f9d3054d96692d030f4724c0fb",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1015,
+      "sha256": "11ba7248e555da8ebee1fdc0e16e3d536929a01bf6a929269103a644ab2d01a6",
+      "selected_C": {
+        "2": 10.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1016,
+      "sha256": "55f9f4ab3909cdb36e46105690139b583b7ef319baf79d89699b4c57e76f10a1",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1017,
+      "sha256": "306fd3384f7e4e9748f80e75e4e4eb0575e775479e789f86890da2e66577db66",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1018,
+      "sha256": "dc677025e01ec892002b50d30329939812b3d2ffe308e93ec10f291b40cdfa37",
+      "selected_C": {
+        "2": 1.0,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1019,
+      "sha256": "e747efaa251cf0423f78e638b48c7698c0e05bfb12b0daf3eecece825ce9cdc4",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s1",
+      "seed": 1020,
+      "sha256": "95c4586eaabe8702a7164b2e3de5402706751772617da88b713009f203781696",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1001,
+      "sha256": "0630c4ee70eb38c16ca4fda0bdab8dd6f97b036f76fe7a68251cf1e111b57c99",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1002,
+      "sha256": "d464887482f826978507c41b4a4c52a01b9ccefe3db806518d1ba18e21c91bc2",
+      "selected_C": {
+        "2": 10.0,
+        "3": 10.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1003,
+      "sha256": "ea8021c32d9816eb83d980fda6ca2c2c45ddca426d2460de7a6aafc5101dd965",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1004,
+      "sha256": "0bd3236cfdfdd73ede2744a184b2e64b75767e6e90aa89901841930a628f4cc7",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1005,
+      "sha256": "677ffced53fa411535aa4be8279235c34bc87b062ce50e4be7c2a67ca65c2678",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1006,
+      "sha256": "8f9d0e01ff39da3f9ecc1b8d826528ffee5f5e99173ba1e756adb242827e2caa",
+      "selected_C": {
+        "2": 10.0,
+        "3": 10.0,
+        "4": 10.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1007,
+      "sha256": "30d2f9b1008c36cedba1810696ec92027b099b8c08e4f326b91dabded2e2d6ed",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1008,
+      "sha256": "484591dab382654a4cc63797cb2115c037757841537e981aff07bc75b948ca5d",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1009,
+      "sha256": "36ec00d50669396e9f47445d5fb6f2b48c603bd6d350ea413e9462237a19b7e3",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1010,
+      "sha256": "4ab2df69efd531d7c37ff5117e4fcc0df6e026e5cba33d9b17f563ed3c388c0a",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1011,
+      "sha256": "309ebfe6c1dda3922c4841778726794dc15e10f8e646cbfcd4387f96844b0572",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1012,
+      "sha256": "ef94aa938a299045b830c8b77274ed6d062e2acf3fa6c2ca8cd5a21b7f6677e9",
+      "selected_C": {
+        "2": 10.0,
+        "3": 10.0,
+        "4": 10.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1013,
+      "sha256": "3db68025666c629eb37cde574e4744b4cb971d6027fe6b27a40d028f92c2ddea",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1014,
+      "sha256": "a20479d1ea2b39966d61f69d3023a2c52502011eabc376e8b1479044a6ede659",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1015,
+      "sha256": "1cd367ccfc018fbfa9d46de596a00f24ec62ce82abb74bcae527cf60176a70a1",
+      "selected_C": {
+        "2": 10.0,
+        "3": 1.0,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1016,
+      "sha256": "da055a2903c8322052e4724ff4d7e8a6cf53871ed305b41dcfeefe0e70e089d2",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 1.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1017,
+      "sha256": "8bc5dc1c3826c657befe28ccb5cf46c11167c1af376c7000f04c8ae2e94f280e",
+      "selected_C": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1018,
+      "sha256": "b2491a29a9614c8a8f7380aed0c675c81dff270d43e4ea95a3f2b2a5bd80af5b",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1019,
+      "sha256": "6169926c49b72439e18154be4799bf4ada7c493c0b512d1af2e2d1b0d785766f",
+      "selected_C": {
+        "2": 10.0,
+        "3": 10.0,
+        "4": 10.0
+      }
+    },
+    {
+      "scenario": "s2",
+      "seed": 1020,
+      "sha256": "bfc0a5318bb2dd626818417e221921277c10eb8f1e81a696a9e1a32505ac888b",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    },
+    {
+      "scenario": "hard",
+      "seed": 1001,
+      "sha256": "05a0578adfeb9664aaf53a2822bca0980c3100ab82d9a1cd991b6c4a46eb6495",
+      "selected_C": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 1.0
+      }
+    }
+  ],
+  "global_lock_sha256": "ca442f38130f610139479ce2970479161beee3e57c4852df8c52a489a7bc0834",
+  "evaluation_seconds": 1598.7474997980025,
+  "gate_c_numeric": "PASS",
+  "independent_max_error": 5.273559366969494e-16,
+  "configurations": 60,
+  "metric_rows": 720,
+  "bootstrap_replicates": 1000,
+  "access_events": [
+    {
+      "period": "holdout",
+      "role": "evaluation",
+      "rows": 211405
+    }
+  ]
+}

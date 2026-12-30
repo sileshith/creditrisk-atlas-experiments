@@ -1,0 +1,49 @@
+{
+  "complete_configurations": 60,
+  "scorecard_group_rows": 720,
+  "per_seed_metric_intervals": 5040,
+  "paired_metric_contrasts": 6300,
+  "prior_tracked_evidence_files_unchanged": 34,
+  "independent_max_absolute_error": 5.273559366969494e-16,
+  "plan_preserved": true,
+  "original_atlas_files_unchanged": 191,
+  "raw_archives_unchanged": 2,
+  "prior_evidence_files_byte_unchanged": 34,
+  "gate_c": "PASS",
+  "part_d_started": false,
+  "clone": {
+    "tables_reproduced": 12,
+    "tables_byte_identical": 12,
+    "maximum_absolute_difference": 0.0,
+    "scope": "Fresh local clone, same pinned installed dependencies, complete raw ingestion/development/evaluation repeated"
+  },
+  "automated_tests": {
+    "result": "PASS",
+    "passed": 54,
+    "failed": 0,
+    "warnings": 253,
+    "seconds": 25.76,
+    "original_failed_test_evidence": "reports/tables/part_c/final_tests.json",
+    "original_failed_test_sha256": "b241031f9ea9c4b875b97adaf1eafb0434a8f7dfa49e71bab2ebf28dacd67f68",
+    "figure_controls": "Missing required figures, changed contents, unauthorized PNG/SVG/PDF, separate budget overflow, attempted catalog relaxation",
+    "real_model_refits": 0,
+    "statistical_tolerances_changed": false,
+    "initial_pass_seconds": 24.8,
+    "final_rerun": "54 passed, 253 warnings in 25.76s"
+  },
+  "figures": {
+    "phase1_figures": 6,
+    "part_c_figures": 3,
+    "new_phase2_figures": 3,
+    "maximum_new_phase2_figures": 6,
+    "all_required_contents_preserved": true
+  },
+  "fitted_configuration_hashes_matched": 41,
+  "benchmark_hash_matched": true,
+  "release_verification": "PASS, 111 explicitly allowlisted files",
+  "whitespace_check": "PASS",
+  "real_model_refits_during_closeout": 0,
+  "figures_regenerated_during_closeout": 0,
+  "failed_test_evidence": "reports/tables/part_c/final_tests.json",
+  "private_bootstrap_arrays_byte_identical": 492
+}
