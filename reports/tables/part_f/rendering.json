@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "renderer": "Bundled LibreOffice 25.2 and Poppler",
+  "presentation_sha256": "fe20af9996dde532635d03e56e73d6c384f56475041dac42bbccc76d033f749c",
+  "slides": [
+    {
+      "slide": 1,
+      "path": "reports/previews/executive/slide-1.png",
+      "sha256": "ad2172be7b6ad0238de6b1b10e8ba634e91a7f9288f087f87fe0bfd308c387ab",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 2,
+      "path": "reports/previews/executive/slide-2.png",
+      "sha256": "e71f8a9ff25b8c5217f640ad90af9c1540e3a8887ad1b7ed06ff3a54f8689291",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 3,
+      "path": "reports/previews/executive/slide-3.png",
+      "sha256": "01caa5e8e13aef895d54713438afb8363aecf1ec9020cbf25414e743c1b670ae",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 4,
+      "path": "reports/previews/executive/slide-4.png",
+      "sha256": "e89536ce24f4bb69a98410e21af5d945896104c599ca93cd40c69d05b087d41e",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 5,
+      "path": "reports/previews/executive/slide-5.png",
+      "sha256": "8626e29782a71ca06613a37de8428e48a73c9b22bdd8dd7f8ad2a311ec3ad48e",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 6,
+      "path": "reports/previews/executive/slide-6.png",
+      "sha256": "e90b4e251e14fd8bcda9d11c54533905e69fa18d7889ff11b3e8d1d5c875c40f",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 7,
+      "path": "reports/previews/executive/slide-7.png",
+      "sha256": "4b425fbb3898b08ddfdf6dac75ba405064edca35778da09597fb7fa54944326f",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    },
+    {
+      "slide": 8,
+      "path": "reports/previews/executive/slide-8.png",
+      "sha256": "daf6496384530924138768072c337192ce7a4f6bc726bc958b31ba6aa0a563aa",
+      "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
+    }
+  ],
+  "native_powerpoint": {
+    "opened": true,
+    "slide_count": 8,
+    "all_notes_present": true,
+    "checked_slides": [
+      1,
+      6,
+      8
+    ],
+    "method": "Closed and reopened from disk through the native File Open UI, confirmed Has Notes on all slide thumbnails and inspected the results and final slide.",
+    "scope": "Scientific exhibits reopened from disk in PowerPoint with notes. Later wording-only edits shortened the final action heading and explicitly named the mock-rejected calibration population. Final package imported successfully and all final slides rendered with LibreOffice.",
+    "automated_pdf_export": "AppleEvent timed out at file-access dialog. Not used as rendering evidence."
+  },
+  "manual_review": [
+    "Every slide inspected at 1600 by 900",
+    "Wrapped headlines shortened",
+    "Crowded result-axis labels corrected",
+    "Missing-outcome flow changed to a branching diagram",
+    "Magnified interval range widened to retain complete confidence bounds",
+    "Final action heading shortened to preserve separation in PowerPoint"
+  ],
+  "figure_budget": {
+    "existing_phase1_preserved": 6,
+    "existing_phase2_preserved": 5,
+    "new_analytical_figures": 0,
+    "slide_renders": 8
+  },
+  "limitations": [
+    "Font and chart rendering can vary by application",
+    "PowerPoint PDF export was not verified",
+    "Live refresh from upstream CSV is not provided"
+  ],
+  "reporting_rebuild": {
+    "status": "PASS",
+    "scope": "Fresh bundled Artifact Tool build in ignored private workspace. Public presentation unchanged. Independent arithmetic, chart cache, worksheet, note, privacy and structure checks passed.",
+    "slides": 8,
+    "chart_values": 928
+  }
+}

@@ -1,0 +1,1661 @@
+[
+  {
+    "id": "cohort",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/funnel.csv",
+      "where": {
+        "stage": "atlas"
+      },
+      "column": "records"
+    },
+    "format": "n",
+    "reported": "454,535",
+    "value": 454535.0
+  },
+  {
+    "id": "funnel_accepted_all",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/funnel.csv",
+      "where": {
+        "stage": "accepted_all"
+      },
+      "column": "records"
+    },
+    "format": "n",
+    "reported": "2,260,668",
+    "value": 2260668.0
+  },
+  {
+    "id": "funnel_accepted_window",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/funnel.csv",
+      "where": {
+        "stage": "accepted_window"
+      },
+      "column": "records"
+    },
+    "format": "n",
+    "reported": "643,451",
+    "value": 643451.0
+  },
+  {
+    "id": "funnel_eligible_36",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/funnel.csv",
+      "where": {
+        "stage": "eligible_36"
+      },
+      "column": "records"
+    },
+    "format": "n",
+    "reported": "455,791",
+    "value": 455791.0
+  },
+  {
+    "id": "funnel_atlas",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/funnel.csv",
+      "where": {
+        "stage": "atlas"
+      },
+      "column": "records"
+    },
+    "format": "n",
+    "reported": "454,535",
+    "value": 454535.0
+  },
+  {
+    "id": "excluded",
+    "slide": 3,
+    "spec": {
+      "kind": "sub",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/cohort_bridge/funnel.csv",
+          "where": {
+            "stage": "eligible_36"
+          },
+          "column": "records"
+        },
+        {
+          "kind": "csv",
+          "file": "reports/tables/cohort_bridge/funnel.csv",
+          "where": {
+            "stage": "atlas"
+          },
+          "column": "records"
+        }
+      ]
+    },
+    "format": "n",
+    "reported": "1,256",
+    "value": 1256.0
+  },
+  {
+    "id": "period_train",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "where": {
+        "period": "train"
+      },
+      "column": "loans"
+    },
+    "format": "n",
+    "reported": "70,753",
+    "value": 70753.0
+  },
+  {
+    "id": "period_tune",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "where": {
+        "period": "tune"
+      },
+      "column": "loans"
+    },
+    "format": "n",
+    "reported": "41,124",
+    "value": 41124.0
+  },
+  {
+    "id": "period_calibration",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "where": {
+        "period": "calibration"
+      },
+      "column": "loans"
+    },
+    "format": "n",
+    "reported": "59,298",
+    "value": 59298.0
+  },
+  {
+    "id": "period_policy",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "where": {
+        "period": "policy"
+      },
+      "column": "loans"
+    },
+    "format": "n",
+    "reported": "71,955",
+    "value": 71955.0
+  },
+  {
+    "id": "period_holdout",
+    "slide": 3,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/atlas_method_audit/periods.csv",
+      "where": {
+        "period": "holdout"
+      },
+      "column": "loans"
+    },
+    "format": "n",
+    "reported": "211,405",
+    "value": 211405.0
+  },
+  {
+    "id": "dti_accepted_all",
+    "slide": 4,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sum",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_all",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[30,40)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_all",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[40,50)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_all",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[50,100)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_all",
+                "year": "ALL",
+                "field": "dti",
+                "band": "100+"
+              },
+              "column": "share_valid"
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "10.89",
+    "value": 10.891363484443028
+  },
+  {
+    "id": "population_accepted_all",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "accepted_all",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "total"
+    },
+    "format": "n",
+    "reported": "2,260,668",
+    "value": 2260668.0
+  },
+  {
+    "id": "valid_accepted_all",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "accepted_all",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "valid"
+    },
+    "format": "n",
+    "reported": "2,258,955",
+    "value": 2258955.0
+  },
+  {
+    "id": "dti_accepted_window",
+    "slide": 4,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sum",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[30,40)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[40,50)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[50,100)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "accepted_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "100+"
+              },
+              "column": "share_valid"
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "7.80",
+    "value": 7.798107392792924
+  },
+  {
+    "id": "population_accepted_window",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "accepted_window",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "total"
+    },
+    "format": "n",
+    "reported": "643,451",
+    "value": 643451.0
+  },
+  {
+    "id": "valid_accepted_window",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "accepted_window",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "valid"
+    },
+    "format": "n",
+    "reported": "643,451",
+    "value": 643451.0
+  },
+  {
+    "id": "dti_atlas",
+    "slide": 4,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sum",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "atlas",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[30,40)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "atlas",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[40,50)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "atlas",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[50,100)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "atlas",
+                "year": "ALL",
+                "field": "dti",
+                "band": "100+"
+              },
+              "column": "share_valid"
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "6.95",
+    "value": 6.95171988955746
+  },
+  {
+    "id": "population_atlas",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "atlas",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "total"
+    },
+    "format": "n",
+    "reported": "454,535",
+    "value": 454535.0
+  },
+  {
+    "id": "valid_atlas",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "atlas",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "valid"
+    },
+    "format": "n",
+    "reported": "454,535",
+    "value": 454535.0
+  },
+  {
+    "id": "dti_rejected_window",
+    "slide": 4,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sum",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "rejected_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[30,40)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "rejected_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[40,50)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "rejected_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "[50,100)"
+              },
+              "column": "share_valid"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/cohort_bridge/distributions.csv",
+              "where": {
+                "group": "rejected_window",
+                "year": "ALL",
+                "field": "dti",
+                "band": "100+"
+              },
+              "column": "share_valid"
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "29.77",
+    "value": 29.76686852352556
+  },
+  {
+    "id": "population_rejected_window",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "rejected_window",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "total"
+    },
+    "format": "n",
+    "reported": "4,648,609",
+    "value": 4648609.0
+  },
+  {
+    "id": "valid_rejected_window",
+    "slide": 4,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/cohort_bridge/distributions.csv",
+      "where": {
+        "group": "rejected_window",
+        "year": "ALL",
+        "field": "dti",
+        "band": "[0,10)"
+      },
+      "column": "valid"
+    },
+    "format": "n",
+    "reported": "4,281,747",
+    "value": 4281747.0
+  },
+  {
+    "id": "brier_s1_1",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s1",
+        "model": 1,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.130569",
+    "value": 0.13056860118009891
+  },
+  {
+    "id": "delta_s1_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "s1",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "mean"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00014710",
+    "value": -0.00014710069636529182
+  },
+  {
+    "id": "lower_s1_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "s1",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "sampling_upper"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00017533",
+    "value": -0.00017532569722703405
+  },
+  {
+    "id": "upper_s1_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "s1",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "sampling_lower"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00011857",
+    "value": -0.00011856688948568638
+  },
+  {
+    "id": "brier_s1_2",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.130716",
+    "value": 0.13071570187646422
+  },
+  {
+    "id": "brier_s1_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s1",
+        "model": 3,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.130672",
+    "value": 0.1306720276771511
+  },
+  {
+    "id": "delta_s1_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "mean"
+    },
+    "format": ".8f",
+    "reported": "-0.00004367",
+    "value": -4.3674199313101236e-05
+  },
+  {
+    "id": "lower_s1_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_lower"
+    },
+    "format": ".8f",
+    "reported": "-0.00005342",
+    "value": -5.342050261837771e-05
+  },
+  {
+    "id": "upper_s1_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_upper"
+    },
+    "format": ".8f",
+    "reported": "-0.00003455",
+    "value": -3.455428308520778e-05
+  },
+  {
+    "id": "brier_s1_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s1",
+        "model": 4,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.130719",
+    "value": 0.13071863216981433
+  },
+  {
+    "id": "delta_s1_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "mean"
+    },
+    "format": ".8f",
+    "reported": "0.00000293",
+    "value": 2.930293350142388e-06
+  },
+  {
+    "id": "lower_s1_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_lower"
+    },
+    "format": ".8f",
+    "reported": "0.00000150",
+    "value": 1.4980932632897847e-06
+  },
+  {
+    "id": "upper_s1_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s1",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_upper"
+    },
+    "format": ".8f",
+    "reported": "0.00000446",
+    "value": 4.457152320952486e-06
+  },
+  {
+    "id": "n_s1_n_min",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "n_min"
+    },
+    "format": "n",
+    "reported": "88,060",
+    "value": 88060.0
+  },
+  {
+    "id": "n_s1_n_max",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s1",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "n_max"
+    },
+    "format": "n",
+    "reported": "88,585",
+    "value": 88585.0
+  },
+  {
+    "id": "brier_s2_1",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s2",
+        "model": 1,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.135853",
+    "value": 0.1358526517958639
+  },
+  {
+    "id": "delta_s2_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "s2",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "mean"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00044849",
+    "value": -0.0004484934432232135
+  },
+  {
+    "id": "lower_s2_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "s2",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "sampling_upper"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00048976",
+    "value": -0.0004897550484239558
+  },
+  {
+    "id": "upper_s2_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "s2",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "sampling_lower"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00040192",
+    "value": -0.00040192263522403633
+  },
+  {
+    "id": "brier_s2_2",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s2",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.136301",
+    "value": 0.13630114523908712
+  },
+  {
+    "id": "brier_s2_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s2",
+        "model": 3,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.136234",
+    "value": 0.13623399213236337
+  },
+  {
+    "id": "delta_s2_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s2",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "mean"
+    },
+    "format": ".8f",
+    "reported": "-0.00006715",
+    "value": -6.71531067237649e-05
+  },
+  {
+    "id": "lower_s2_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s2",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_lower"
+    },
+    "format": ".8f",
+    "reported": "-0.00007840",
+    "value": -7.84008451334312e-05
+  },
+  {
+    "id": "upper_s2_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s2",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_upper"
+    },
+    "format": ".8f",
+    "reported": "-0.00005607",
+    "value": -5.606600618096293e-05
+  },
+  {
+    "id": "brier_s2_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s2",
+        "model": 4,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.136302",
+    "value": 0.13630197389537224
+  },
+  {
+    "id": "delta_s2_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s2",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "mean"
+    },
+    "format": ".8f",
+    "reported": "0.00000083",
+    "value": 8.286562851220203e-07
+  },
+  {
+    "id": "lower_s2_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s2",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_lower"
+    },
+    "format": ".8f",
+    "reported": "-0.00000013",
+    "value": -1.3475185459119187e-07
+  },
+  {
+    "id": "upper_s2_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "s2",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_upper"
+    },
+    "format": ".8f",
+    "reported": "0.00000177",
+    "value": 1.7746147486515787e-06
+  },
+  {
+    "id": "n_s2_n_min",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s2",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "n_min"
+    },
+    "format": "n",
+    "reported": "96,200",
+    "value": 96200.0
+  },
+  {
+    "id": "n_s2_n_max",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "s2",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "n_max"
+    },
+    "format": "n",
+    "reported": "96,822",
+    "value": 96822.0
+  },
+  {
+    "id": "brier_hard_1",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "hard",
+        "model": 1,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.152231",
+    "value": 0.1522305146116441
+  },
+  {
+    "id": "delta_hard_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "hard",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "mean"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00290674",
+    "value": -0.0029067429314186544
+  },
+  {
+    "id": "lower_hard_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "hard",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "sampling_upper"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00311965",
+    "value": -0.003119650647714727
+  },
+  {
+    "id": "upper_hard_1",
+    "slide": 6,
+    "spec": {
+      "kind": "neg",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+          "where": {
+            "scenario": "hard",
+            "group": "rejected",
+            "model_a": 2,
+            "model_b": 1,
+            "metric": "brier"
+          },
+          "column": "sampling_lower"
+        }
+      ]
+    },
+    "format": ".8f",
+    "reported": "-0.00265131",
+    "value": -0.00265131165718102
+  },
+  {
+    "id": "brier_hard_2",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.155137",
+    "value": 0.1551372575430627
+  },
+  {
+    "id": "brier_hard_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "hard",
+        "model": 3,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.154980",
+    "value": 0.1549801432517379
+  },
+  {
+    "id": "delta_hard_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "hard",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "mean"
+    },
+    "format": ".8f",
+    "reported": "-0.00015711",
+    "value": -0.0001571142913247836
+  },
+  {
+    "id": "lower_hard_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "hard",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_lower"
+    },
+    "format": ".8f",
+    "reported": "-0.00021346",
+    "value": -0.00021346311686110329
+  },
+  {
+    "id": "upper_hard_3",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "hard",
+        "group": "rejected",
+        "model_a": 3,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_upper"
+    },
+    "format": ".8f",
+    "reported": "-0.00010601",
+    "value": -0.00010601214174827123
+  },
+  {
+    "id": "brier_hard_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "hard",
+        "model": 4,
+        "group": "rejected"
+      },
+      "column": "brier"
+    },
+    "format": ".6f",
+    "reported": "0.155099",
+    "value": 0.155098747504834
+  },
+  {
+    "id": "delta_hard_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "hard",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "mean"
+    },
+    "format": ".8f",
+    "reported": "-0.00003851",
+    "value": -3.851003822871735e-05
+  },
+  {
+    "id": "lower_hard_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "hard",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_lower"
+    },
+    "format": ".8f",
+    "reported": "-0.00004903",
+    "value": -4.903498977384888e-05
+  },
+  {
+    "id": "upper_hard_4",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/seed_averaged_contrasts.csv",
+      "where": {
+        "scenario": "hard",
+        "group": "rejected",
+        "model_a": 4,
+        "model_b": 2,
+        "metric": "brier"
+      },
+      "column": "sampling_upper"
+    },
+    "format": ".8f",
+    "reported": "-0.00002780",
+    "value": -2.780154163986859e-05
+  },
+  {
+    "id": "n_hard_n_min",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "n_min"
+    },
+    "format": "n",
+    "reported": "96,429",
+    "value": 96429.0
+  },
+  {
+    "id": "n_hard_n_max",
+    "slide": 6,
+    "spec": {
+      "kind": "csv",
+      "file": "reports/tables/part_c/results/model_summary.csv",
+      "where": {
+        "scenario": "hard",
+        "model": 2,
+        "group": "rejected"
+      },
+      "column": "n_max"
+    },
+    "format": "n",
+    "reported": "96,429",
+    "value": 96429.0
+  },
+  {
+    "id": "pred_s1",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/model_summary.csv",
+          "where": {
+            "scenario": "s1",
+            "model": 2,
+            "group": "rejected"
+          },
+          "column": "predicted"
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "12.40",
+    "value": 12.39758397701583
+  },
+  {
+    "id": "obs_s1",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/model_summary.csv",
+          "where": {
+            "scenario": "s1",
+            "model": 2,
+            "group": "rejected"
+          },
+          "column": "observed"
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "15.71",
+    "value": 15.713323330245062
+  },
+  {
+    "id": "pred_s2",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/model_summary.csv",
+          "where": {
+            "scenario": "s2",
+            "model": 2,
+            "group": "rejected"
+          },
+          "column": "predicted"
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "12.34",
+    "value": 12.336683487754648
+  },
+  {
+    "id": "obs_s2",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/model_summary.csv",
+          "where": {
+            "scenario": "s2",
+            "model": 2,
+            "group": "rejected"
+          },
+          "column": "observed"
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "16.41",
+    "value": 16.414812802643457
+  },
+  {
+    "id": "pred_hard",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/model_summary.csv",
+          "where": {
+            "scenario": "hard",
+            "model": 2,
+            "group": "rejected"
+          },
+          "column": "predicted"
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "12.16",
+    "value": 12.157382973836999
+  },
+  {
+    "id": "obs_hard",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "csv",
+          "file": "reports/tables/part_c/results/model_summary.csv",
+          "where": {
+            "scenario": "hard",
+            "model": 2,
+            "group": "rejected"
+          },
+          "column": "observed"
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "18.75",
+    "value": 18.74643520102873
+  },
+  {
+    "id": "hard_gap",
+    "slide": 7,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "sub",
+          "args": [
+            {
+              "kind": "csv",
+              "file": "reports/tables/part_c/results/model_summary.csv",
+              "where": {
+                "scenario": "hard",
+                "model": 2,
+                "group": "rejected"
+              },
+              "column": "observed"
+            },
+            {
+              "kind": "csv",
+              "file": "reports/tables/part_c/results/model_summary.csv",
+              "where": {
+                "scenario": "hard",
+                "model": 2,
+                "group": "rejected"
+              },
+              "column": "predicted"
+            }
+          ]
+        }
+      ]
+    },
+    "format": ".2f",
+    "reported": "6.59",
+    "value": 6.589052227191732
+  },
+  {
+    "id": "threshold",
+    "slide": 6,
+    "spec": {
+      "kind": "plan",
+      "file": "docs/PHASE2_PLAN.md",
+      "token": "0.001"
+    },
+    "format": ".3f",
+    "reported": "0.001",
+    "value": 0.001
+  },
+  {
+    "id": "cutoff",
+    "slide": 5,
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/part_c/results/run_manifest.json",
+      "path": [
+        "hard_cutoff"
+      ]
+    },
+    "format": ".4f",
+    "reported": "0.2318",
+    "value": 0.23180018991797127
+  },
+  {
+    "id": "smooth_lower",
+    "slide": 5,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "plan",
+          "file": "docs/PHASE2_PLAN.md",
+          "token": "0.05"
+        }
+      ]
+    },
+    "format": ".0f",
+    "reported": "5",
+    "value": 5.0
+  },
+  {
+    "id": "smooth_upper",
+    "slide": 5,
+    "spec": {
+      "kind": "percent",
+      "args": [
+        {
+          "kind": "plan",
+          "file": "docs/PHASE2_PLAN.md",
+          "token": "0.95"
+        }
+      ]
+    },
+    "format": ".0f",
+    "reported": "95",
+    "value": 95.0
+  }
+]

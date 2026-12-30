@@ -1,0 +1,218 @@
+{
+  "cohort": "454,535",
+  "funnel": [
+    "2,260,668",
+    "643,451",
+    "455,791",
+    "454,535"
+  ],
+  "excluded": "1,256",
+  "periods": [
+    {
+      "label": "Training",
+      "dates": "Jan 2009 to Dec 2012",
+      "n": "70,753",
+      "purpose": "Fit maps and coefficients"
+    },
+    {
+      "label": "Tuning",
+      "dates": "Jan to Jun 2013",
+      "n": "41,124",
+      "purpose": "Choose regularization"
+    },
+    {
+      "label": "Calibration",
+      "dates": "Jul to Dec 2013",
+      "n": "59,298",
+      "purpose": "Fit probability calibration"
+    },
+    {
+      "label": "Policy",
+      "dates": "Jan to Jun 2014",
+      "n": "71,955",
+      "purpose": "Frozen diagnostics"
+    },
+    {
+      "label": "Evaluation",
+      "dates": "Jul 2014 to Jun 2015",
+      "n": "211,405",
+      "purpose": "Final comparison"
+    }
+  ],
+  "population": [
+    {
+      "label": "All accepted loans",
+      "pct": "10.89",
+      "n": "2,260,668",
+      "valid": "2,258,955",
+      "value": 0.10891363484443028
+    },
+    {
+      "label": "Window accepted loans",
+      "pct": "7.80",
+      "n": "643,451",
+      "valid": "643,451",
+      "value": 0.07798107392792925
+    },
+    {
+      "label": "Atlas cohort",
+      "pct": "6.95",
+      "n": "454,535",
+      "valid": "454,535",
+      "value": 0.0695171988955746
+    },
+    {
+      "label": "Window rejected applications",
+      "pct": "29.77",
+      "n": "4,648,609",
+      "valid": "4,281,747",
+      "value": 0.2976686852352556
+    }
+  ],
+  "comparisons": [
+    {
+      "scenario": "s1",
+      "models": [
+        {
+          "model": 1,
+          "brier": "0.130569",
+          "delta": -0.0001471,
+          "lower": -0.00017533,
+          "upper": -0.00011857
+        },
+        {
+          "model": 2,
+          "brier": "0.130716",
+          "delta": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "model": 3,
+          "brier": "0.130672",
+          "delta": -4.367e-05,
+          "lower": -5.342e-05,
+          "upper": -3.455e-05
+        },
+        {
+          "model": 4,
+          "brier": "0.130719",
+          "delta": 2.93e-06,
+          "lower": 1.5e-06,
+          "upper": 4.46e-06
+        }
+      ],
+      "n": [
+        "88,060",
+        "88,585"
+      ]
+    },
+    {
+      "scenario": "s2",
+      "models": [
+        {
+          "model": 1,
+          "brier": "0.135853",
+          "delta": -0.00044849,
+          "lower": -0.00048976,
+          "upper": -0.00040192
+        },
+        {
+          "model": 2,
+          "brier": "0.136301",
+          "delta": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "model": 3,
+          "brier": "0.136234",
+          "delta": -6.715e-05,
+          "lower": -7.84e-05,
+          "upper": -5.607e-05
+        },
+        {
+          "model": 4,
+          "brier": "0.136302",
+          "delta": 8.3e-07,
+          "lower": -1.3e-07,
+          "upper": 1.77e-06
+        }
+      ],
+      "n": [
+        "96,200",
+        "96,822"
+      ]
+    },
+    {
+      "scenario": "hard",
+      "models": [
+        {
+          "model": 1,
+          "brier": "0.152231",
+          "delta": -0.00290674,
+          "lower": -0.00311965,
+          "upper": -0.00265131
+        },
+        {
+          "model": 2,
+          "brier": "0.155137",
+          "delta": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "model": 3,
+          "brier": "0.154980",
+          "delta": -0.00015711,
+          "lower": -0.00021346,
+          "upper": -0.00010601
+        },
+        {
+          "model": 4,
+          "brier": "0.155099",
+          "delta": -3.851e-05,
+          "lower": -4.903e-05,
+          "upper": -2.78e-05
+        }
+      ],
+      "n": [
+        "96,429",
+        "96,429"
+      ]
+    }
+  ],
+  "rates": [
+    {
+      "scenario": "s1",
+      "predicted": 0.124,
+      "observed": 0.15710000000000002,
+      "pred": "12.40",
+      "obs": "15.71"
+    },
+    {
+      "scenario": "s2",
+      "predicted": 0.1234,
+      "observed": 0.1641,
+      "pred": "12.34",
+      "obs": "16.41"
+    },
+    {
+      "scenario": "hard",
+      "predicted": 0.1216,
+      "observed": 0.1875,
+      "pred": "12.16",
+      "obs": "18.75"
+    }
+  ],
+  "gap": "6.59",
+  "params": {
+    "a1": 0.5821330826802296,
+    "a2": 0.5409940384834044,
+    "cutoff": 0.23180018991797127
+  },
+  "threshold": "0.001",
+  "cutoff": "0.2318",
+  "lower": "5",
+  "upper": "95"
+}

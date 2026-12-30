@@ -78,6 +78,14 @@ PART_E_DOCUMENTATION = {
         "baseline.json", "numerical_claims.json", "numerical_reconciliation.csv", "references.json",
         "rendering.json", "tests.json", "links.json", "validation.json", "development_check.json")),
 }
+PART_F_PRESENTATION = {
+    "scripts/build_partf.mjs", "scripts/build_partf_data.py", "scripts/verify_partf.py", "scripts/style_partf_workbooks.py",
+    "tests/test_partf.py", "docs/PART_F_PRESENTATION.md", "reports/Executive_Walkthrough.pptx",
+    *("reports/previews/executive/slide-"+str(i)+".png" for i in range(1,9)),
+    *("reports/tables/part_f/"+name for name in (
+        "baseline.json", "preflight.json", "content.json", "numerical_claims.json",
+        "numerical_reconciliation.csv", "validation.json", "tests.json", "rendering.json")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 # One verified public academic URL contains a web-directory component that
@@ -113,22 +121,28 @@ def main():
         expected |= PART_D_REPORTING
     if tracked & PART_E_DOCUMENTATION:
         expected |= PART_E_DOCUMENTATION
+    if tracked & PART_F_PRESENTATION:
+        expected |= PART_F_PRESENTATION
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
         p=ROOT/name
         if p.is_symlink() or not p.is_file():raise SystemExit("Unexpected nonregular file: "+name)
-        if p.suffix in {".md",".py",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and private_text(p.read_bytes()):
+        if p.suffix in {".md",".py",".mjs",".txt",".csv",".json",".ipynb"} and name!="scripts/verify_release.py" and private_text(p.read_bytes()):
             raise SystemExit("Private path or secret-shaped text: "+name)
-        if p.suffix in {".md", ".py", ".txt", ".csv", ".json", ".ipynb"}:
+        if p.suffix in {".md", ".py", ".mjs", ".txt", ".csv", ".json", ".ipynb"}:
             if chr(8212) in p.read_text():
                 raise SystemExit("Em dash found, including notebook outputs: " + name)
         if p.suffix == ".pptx":
             import zipfile
             with zipfile.ZipFile(p) as archive:
                 for entry in archive.namelist():
-                    if entry.endswith(".xml") and chr(8212) in archive.read(entry).decode("utf-8"):
-                        raise SystemExit("Em dash in PowerPoint text or notes: " + name)
+                    if entry.endswith((".xml", ".rels")):
+                        data=archive.read(entry)
+                        if chr(8212) in data.decode("utf-8"):
+                            raise SystemExit("Em dash in PowerPoint text or notes: " + name)
+                        if private_text(data):
+                            raise SystemExit("Private path or credential in PowerPoint: " + name)
     nb=json.loads((ROOT/"notebooks/01_archive_comparison.ipynb").read_text())
     code=[c for c in nb["cells"] if c["cell_type"]=="code"]
     assert code and all(c["execution_count"] and not any(o["output_type"]=="error" for o in c["outputs"]) for c in code)

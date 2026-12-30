@@ -1,0 +1,10 @@
+{
+  "branch": "phase-2",
+  "head": "d5402ce4b7a6baeb12855737578d6641b35aefd1",
+  "clean": true,
+  "remotes": 0,
+  "tests": "74 passed, 253 warnings in 25.90s",
+  "claims": 101,
+  "release_files": 153,
+  "preservation": "PASS"
+}

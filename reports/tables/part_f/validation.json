@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "claims": 79,
+  "deck": {
+    "slides": 8,
+    "native_charts": 9,
+    "independently_checked_chart_values": 928,
+    "speaker_note_cue_words": [
+      124,
+      132,
+      135,
+      136,
+      137,
+      136,
+      134,
+      141
+    ],
+    "privacy": "PASS",
+    "editable": "Native text, diagrams, charts and embedded workbooks",
+    "application_scope": "Artifact Tool import and LibreOffice render. PowerPoint application check recorded separately."
+  },
+  "preservation": {
+    "protected_baseline_files_unchanged": 93,
+    "prior_evidence_files_unchanged": 71,
+    "original_atlas_files_unchanged": 191,
+    "raw_archives_unchanged": 2,
+    "figures": {
+      "phase1_figures": 6,
+      "part_c_figures": 3,
+      "new_phase2_figures": 5,
+      "maximum_new_phase2_figures": 6,
+      "all_required_contents_preserved": true
+    },
+    "real_model_refits_in_part_e": 0,
+    "part_e_baseline_files_unchanged": 150,
+    "private_cache": {
+      "status": "PASS",
+      "fitted_configuration_packets": 41,
+      "bootstrap_arrays": 492,
+      "benchmark_and_selection": 2,
+      "method": "Read-only SHA-256 without deserializing real-data models, outcomes or predictions"
+    }
+  },
+  "prior_document_claims": 101,
+  "no_real_model_refits": true,
+  "no_part_g_started": true,
+  "tests": "83 passed, 253 warnings in 28.82s",
+  "release": "PASS, 176 explicitly allowlisted files",
+  "whitespace": "PASS",
+  "rendered_slides": 8,
+  "native_chart_workbooks_checked": 9,
+  "existing_analytical_figures_unchanged": 11,
+  "new_analytical_figures": 0,
+  "presentation_sha256": "fe20af9996dde532635d03e56e73d6c384f56475041dac42bbccc76d033f749c",
+  "prospective_reporting_scope": "Native editable charts and slide text from frozen aggregates only. Chart snapshot/display rounding does not alter scientific files or statistical tolerances.",
+  "development_release_finding": {
+    "finding": "Presentation helper created untracked .chart-data scratch directories at the repository root.",
+    "resolution": "All generated directories moved without deletion into ignored private build history. Builder workspace narrowed to private build storage. No allowlist exemption added.",
+    "recheck": "PASS"
+  },
+  "application_checks": "PowerPoint reopened from disk, eight slide thumbnails with notes confirmed. All final slides rendered and inspected with LibreOffice. Automated PowerPoint PDF export timed out and is not relied on.",
+  "remaining_limitations": [
+    "Cross-application font and chart rendering may vary",
+    "No live refresh from source CSV",
+    "Retrospective previously evaluated population",
+    "Historical feature/outcome availability and repeated borrower identification remain limited",
+    "Simulation does not establish genuine rejected-applicant risk, causal benefits or business savings"
+  ],
+  "changed_files": [
+    "README.md",
+    "docs/PART_F_PRESENTATION.md",
+    "reports/Executive_Walkthrough.pptx",
+    "reports/previews/executive/slide-1.png",
+    "reports/previews/executive/slide-2.png",
+    "reports/previews/executive/slide-3.png",
+    "reports/previews/executive/slide-4.png",
+    "reports/previews/executive/slide-5.png",
+    "reports/previews/executive/slide-6.png",
+    "reports/previews/executive/slide-7.png",
+    "reports/previews/executive/slide-8.png",
+    "reports/tables/part_f/baseline.json",
+    "reports/tables/part_f/content.json",
+    "reports/tables/part_f/numerical_claims.json",
+    "reports/tables/part_f/numerical_reconciliation.csv",
+    "reports/tables/part_f/preflight.json",
+    "reports/tables/part_f/rendering.json",
+    "reports/tables/part_f/tests.json",
+    "reports/tables/part_f/validation.json",
+    "scripts/build_partf.mjs",
+    "scripts/build_partf_data.py",
+    "scripts/style_partf_workbooks.py",
+    "scripts/verify_partf.py",
+    "scripts/verify_release.py",
+    "src/parte_reporting.py",
+    "tests/test_partf.py"
+  ],
+  "document_links_checked": 47,
+  "environment": {
+    "authoring": "Artifact Tool 2.8.268, Node 24.24.0",
+    "rendering": "Bundled LibreOffice 25.2, Poppler",
+    "validation_python": "3.13.5"
+  },
+  "interview_notes": "Updated and ignored, not committed",
+  "reporting_rebuild": "PASS, fresh private Artifact Tool build. Scientific chart data and numerical bindings independently checked. Subsequent population-label clarification changes no numerical evidence."
+}
