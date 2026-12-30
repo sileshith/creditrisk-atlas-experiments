@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "baseline_commit": "3a4fb738b22f191aa9760a758ce2cb901f83116d",
+  "preflight": {
+    "tests": "83 passed, 253 warnings in 29.88s",
+    "bindings": 79,
+    "chart_values": 928,
+    "documentation_claims": 101,
+    "release_files": 176,
+    "clean_tree_after_PowerPoint_closed": true
+  },
+  "original_presentation_sha256": "fe20af9996dde532635d03e56e73d6c384f56475041dac42bbccc76d033f749c",
+  "changes": {
+    "slide_3": "Explicit schematic-flow label, all original counts retained",
+    "slide_5": "Explicit smooth=false on every scatter series. Hard cutoff uses four coordinates with duplicate boundary x values and y [1,1,0,0], without epsilon interpolation",
+    "slide_6": "Unrounded primary H2 improvement divided by registered 0.001 threshold, times 100"
+  },
+  "primary_threshold_fraction_percent": "4.367419931310124300",
+  "displayed_fraction_percent": "4.37",
+  "current_bindings": 80,
+  "current_chart_values": 810,
+  "chart_value_count_explanation": "The hard-cutoff series now uses exactly four step vertices rather than a sampled curve. All remaining chart values and all frozen statistical results are unchanged.",
+  "scientific_changes": 0,
+  "statistical_tolerance_changes": 0,
+  "PowerPoint": {
+    "opened_final_saved_file": true,
+    "step_inspected": true,
+    "no_probability_overshoot": true,
+    "annotation_and_schematic_label_inspected": true
+  },
+  "original_versions_preserved": "Git parent commit retains original presentation, previews, ledger, tests and validation history",
+  "tests": "85 passed, 253 warnings in 28.27s",
+  "release_files": 177,
+  "whitespace": "PASS",
+  "all_original_bindings_unchanged": true,
+  "all_original_speaker_notes_unchanged": true
+}

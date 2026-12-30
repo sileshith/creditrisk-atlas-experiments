@@ -1657,5 +1657,29 @@
     "format": ".0f",
     "reported": "95",
     "value": 95.0
+  },
+  {
+    "id": "primary_threshold_fraction",
+    "slide": 6,
+    "spec": {
+      "kind": "threshold_percentage",
+      "numerator": {
+        "kind": "csv",
+        "file": "reports/tables/part_c/results/hypotheses.csv",
+        "where": {
+          "hypothesis": "H2",
+          "scenario": "s1"
+        },
+        "column": "estimate"
+      },
+      "denominator": {
+        "kind": "plan",
+        "file": "docs/PHASE2_PLAN.md",
+        "token": "0.001"
+      }
+    },
+    "format": ".2f",
+    "reported": "4.37",
+    "value": "4.367419931310124300"
   }
 ]

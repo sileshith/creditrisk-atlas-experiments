@@ -22,8 +22,8 @@ def changed_deck(tmp_path,transform):
 def test_executive_deck_is_editable_and_independently_reconciled():
     result=v.validate_deck()
     assert result['slides']==8 and result['native_charts']==9
-    assert result['independently_checked_chart_values']==928
-    assert len(v.reconcile())==79
+    assert result['independently_checked_chart_values']==810
+    assert len(v.reconcile())==80
 
 
 def test_made_up_slide_count_and_missing_notes_detected(tmp_path):
@@ -63,6 +63,32 @@ def test_made_up_axis_clipping_detected(tmp_path):
             return ET.tostring(root)
         return data
     with pytest.raises(AssertionError,match='Axis clips'):v.validate_deck(changed_deck(tmp_path,change))
+
+
+def test_made_up_probability_smoothing_defect_detected(tmp_path):
+    def change(name,data):
+        if name.endswith('/chart2.xml'):
+            root=ET.fromstring(data)
+            smooth=root.find('.//c:ser/c:smooth',v.NS);assert smooth is not None
+            smooth.set('val','1')
+            return ET.tostring(root)
+        return data
+    with pytest.raises(AssertionError,match='smoothing must be disabled'):
+        v.validate_deck(changed_deck(tmp_path,change))
+
+
+def test_exact_step_and_unrounded_practical_fraction():
+    from decimal import Decimal,localcontext
+    with localcontext() as context:
+        context.prec=60
+        charts=v.expected_charts();xs,ys=charts[1][3]
+        assert len(xs)==4 and xs[1]==xs[2] and ys==[1,1,0,0]
+        rows=json.loads((v.F/'numerical_claims.json').read_text())
+        claim=next(r for r in rows if r['id']=='primary_threshold_fraction')
+        estimate=v.csv_value('reports/tables/part_c/results/hypotheses.csv',dict(hypothesis='H2',scenario='s1'),'estimate')
+        actual=-estimate/Decimal('.001')*100
+        assert actual==Decimal('4.367419931310124300')
+        assert claim['reported']==format(actual,'.2f')=='4.37'
 
 
 def test_made_up_private_path_in_notes_and_workbook_detected(tmp_path):

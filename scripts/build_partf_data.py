@@ -1,5 +1,6 @@
 """Prepare presentation content from frozen aggregates, without model access."""
 import csv
+from decimal import Decimal,localcontext
 import json
 from pathlib import Path
 
@@ -102,7 +103,16 @@ def main():
     cutoff=claim('cutoff',5,dict(kind='json',file=manifest,path=['hard_cutoff']),'.4f')
     lower=claim('smooth_lower',5,dict(kind='percent',args=[dict(kind='plan',file='docs/PHASE2_PLAN.md',token='0.05')]),'.0f')
     upper=claim('smooth_upper',5,dict(kind='percent',args=[dict(kind='plan',file='docs/PHASE2_PLAN.md',token='0.95')]),'.0f')
-    data=dict(cohort=cohort,funnel=counts,excluded=excluded,periods=part,population=population,comparisons=comparisons,rates=rates,gap=gap,params=params,threshold=threshold,cutoff=cutoff,lower=lower,upper=upper)
+    numerator=source('reports/tables/part_c/results/hypotheses.csv',dict(hypothesis='H2',scenario='s1'),'estimate')
+    denominator=dict(kind='plan',file='docs/PHASE2_PLAN.md',token='0.001')
+    with localcontext() as context:
+        context.prec=60
+        rows=[r for r in csv.DictReader((ROOT/numerator['file']).open()) if r['hypothesis']=='H2' and r['scenario']=='s1']
+        assert len(rows)==1
+        ratio=-Decimal(rows[0]['estimate'])/Decimal(denominator['token'])*100
+        fraction=format(ratio,'.2f')
+    CLAIMS.append(dict(id='primary_threshold_fraction',slide=6,spec=dict(kind='threshold_percentage',numerator=numerator,denominator=denominator),format='.2f',reported=fraction,value=str(ratio)))
+    data=dict(cohort=cohort,funnel=counts,excluded=excluded,periods=part,population=population,comparisons=comparisons,rates=rates,gap=gap,params=params,threshold=threshold,cutoff=cutoff,lower=lower,upper=upper,primary_fraction=fraction)
     OUT.mkdir(exist_ok=True,parents=True)
     (OUT/'content.json').write_text(json.dumps(data,indent=2)+'\n')
     (OUT/'numerical_claims.json').write_text(json.dumps(CLAIMS,indent=2)+'\n')

@@ -78,3 +78,4 @@ threshold,6,0.001,0.001,PASS
 cutoff,5,0.2318,0.2318,PASS
 smooth_lower,5,5,5,PASS
 smooth_upper,5,95,95,PASS
+primary_threshold_fraction,6,4.37,4.37,PASS

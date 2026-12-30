@@ -48,7 +48,7 @@ def expected_charts():
     smooth=[]
     for alpha,factor in [(manifest['selection_intercepts']['s1'],D(0)),(manifest['selection_intercepts']['s2'],D('-.75')),(manifest['selection_intercepts']['s2'],D('.75'))]:
         smooth.append(([snapshot(x) for x in xs],[snapshot(D('.05')+D('.9')/(1+(-(alpha-x+factor)).exp())) for x in xs]))
-    smooth.extend([([snapshot(x) for x in xs],[D(1) if x<=cutoff else D(0) for x in xs]),([snapshot(x) for x in xs],[D('.05')]*len(xs)),([snapshot(x) for x in xs],[D('.95')]*len(xs))])
+    smooth.extend([([D(-3),snapshot(cutoff),snapshot(cutoff),D(3)],[D(1),D(1),D(0),D(0)]),([snapshot(x) for x in xs],[D('.05')]*len(xs)),([snapshot(x) for x in xs],[D('.95')]*len(xs))])
     charts.append(smooth)
     file='reports/tables/part_c/results/seed_averaged_contrasts.csv'
     for scenario in ['s1','s2','hard']:
@@ -153,6 +153,12 @@ def validate_deck(path=None):
             for name,expected in zip(chart_names,expected_charts()):
                 root=ET.fromstring(z.read(name));series=root.findall('.//c:ser',NS)
                 assert len(series)==len(expected),'Chart series changed'
+                if name.endswith('/chart2.xml'):
+                    for curve in series:
+                        smoothing=curve.find('c:smooth',NS)
+                        assert smoothing is not None and smoothing.get('val') in {'0','false'},'Probability curve smoothing must be disabled'
+                    assert all(D(0)<=y<=D(1) for xs,ys in expected for y in ys),'Invalid approval probability'
+                    assert shape_text.get((3,'Funnel schematic'))=='Schematic flow. Box widths do not represent counts.'
                 for s,(x,y) in zip(series,expected):
                     actual_x=numeric_array(s,'c:xVal');actual_y=numeric_array(s,'c:yVal') if x is not None else numeric_array(s,'c:val')
                     assert actual_y==y,'Chart values differ from independently reconstructed evidence: '+name
@@ -180,6 +186,7 @@ def validate_text(shapes):
     expected[3,'Status exclusions']=claims['excluded']+' noncanonical or unresolved statuses excluded'
     expected[7,'Calibration gap']=claims['hard_gap']+' pp'
     expected[5,'Mechanism parameters']=f"Smooth bounds {claims['smooth_lower']}% to {claims['smooth_upper']}%. Training cutoff {claims['cutoff']}. Curves are formula-derived."
+    expected[6,'Threshold fraction']='Primary IPW gain: '+claims['primary_threshold_fraction']+'% of the practical threshold'
     expected[6,'Threshold annotation']='Full scale, practical threshold -'+claims['threshold']
     labels=['All accepted loans','Window accepted loans','Atlas cohort','Window rejected applications']
     groups=['accepted_all','accepted_window','atlas','rejected_window']
@@ -218,7 +225,9 @@ def reconcile(rows=None):
     for row in rows:
         with localcontext() as ctx:
             ctx.prec=60
-            expected=independent_format(independent_value(row['spec']),row['format'])
+            spec=row['spec']
+            value=(-independent_value(spec['numerator'])/independent_value(spec['denominator'])*100) if spec['kind']=='threshold_percentage' else independent_value(spec)
+            expected=independent_format(value,row['format'])
         assert expected==row['reported'],'Presentation claim arithmetic mismatch: '+row['id']
         results.append(dict(claim_id=row['id'],slide=row['slide'],reported=row['reported'],independent=expected,status='PASS'))
     return results

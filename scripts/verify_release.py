@@ -84,7 +84,7 @@ PART_F_PRESENTATION = {
     *("reports/previews/executive/slide-"+str(i)+".png" for i in range(1,9)),
     *("reports/tables/part_f/"+name for name in (
         "baseline.json", "preflight.json", "content.json", "numerical_claims.json",
-        "numerical_reconciliation.csv", "validation.json", "tests.json", "rendering.json")),
+        "numerical_reconciliation.csv", "validation.json", "tests.json", "rendering.json", "correction.json")),
 }
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")

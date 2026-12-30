@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "renderer": "Bundled LibreOffice 25.2 and Poppler",
-  "presentation_sha256": "fe20af9996dde532635d03e56e73d6c384f56475041dac42bbccc76d033f749c",
+  "presentation_sha256": "cbbd81b6bf5c92f56b607cb4e9c1a5f821d5baaf5ba1cbfae71e2a8ce0048fa5",
   "slides": [
     {
       "slide": 1,
@@ -18,7 +18,7 @@
     {
       "slide": 3,
       "path": "reports/previews/executive/slide-3.png",
-      "sha256": "01caa5e8e13aef895d54713438afb8363aecf1ec9020cbf25414e743c1b670ae",
+      "sha256": "b771e18cd2c7eda421a4a7b4514e66d30b798072af18c7701d369c027add849b",
       "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
     },
     {
@@ -36,7 +36,7 @@
     {
       "slide": 6,
       "path": "reports/previews/executive/slide-6.png",
-      "sha256": "e90b4e251e14fd8bcda9d11c54533905e69fa18d7889ff11b3e8d1d5c875c40f",
+      "sha256": "5b1144081f1e6fe441461963389ebc2fc1da9bf5be6b5cffb53716739608204f",
       "inspection": "PASS, no unintended overlap, clipping, misleading scale or unreadable required labels"
     },
     {
@@ -55,15 +55,14 @@
   "native_powerpoint": {
     "opened": true,
     "slide_count": 8,
-    "all_notes_present": true,
+    "final_saved_version_checked": true,
     "checked_slides": [
-      1,
-      6,
-      8
+      3,
+      5,
+      6
     ],
-    "method": "Closed and reopened from disk through the native File Open UI, confirmed Has Notes on all slide thumbnails and inspected the results and final slide.",
-    "scope": "Scientific exhibits reopened from disk in PowerPoint with notes. Later wording-only edits shortened the final action heading and explicitly named the mock-rejected calibration population. Final package imported successfully and all final slides rendered with LibreOffice.",
-    "automated_pdf_export": "AppleEvent timed out at file-access dialog. Not used as rendering evidence."
+    "hard_cutoff": "Exact vertical step, no visible overshoot",
+    "speaker_notes": "All eight unchanged from baseline, independent text comparison"
   },
   "manual_review": [
     "Every slide inspected at 1600 by 900",
@@ -71,7 +70,8 @@
     "Crowded result-axis labels corrected",
     "Missing-outcome flow changed to a branching diagram",
     "Magnified interval range widened to retain complete confidence bounds",
-    "Final action heading shortened to preserve separation in PowerPoint"
+    "Final action heading shortened to preserve separation in PowerPoint",
+    "Authorized audit correction: explicit non-smoothed exact step, schematic funnel and unrounded threshold-fraction annotation"
   ],
   "figure_budget": {
     "existing_phase1_preserved": 6,

@@ -27,7 +27,7 @@ function page(t,sub,source){const s=presentation.slides.add({layoutId:layout.id}
 function notes(s,cues,sources){s.speakerNotes.text=makeSpeakerNotesParagraphs({cues,sources});}
 const labels=['All-loan benchmark','Approved only','Estimated IPW','Fuzzy augmentation'];
 const sn=['Visible features','Hidden FICO','Hard cutoff'];
-function chart(s,type,config,source){for(const series of config.series??[]){for(const key of ['values','xValues'])if(series[key])series[key]=series[key].map(v=>v===null?null:Number(v.toPrecision(12)));}const ch=s.charts.add(type,{chartFill:C.paper,plotAreaFill:C.paper,chartLine:{style:'solid',fill:'none',width:0},plotAreaLine:{style:'solid',fill:'none',width:0},...config});applyPresentationChartFont(ch,{typeface:family});++charts;if(type==='scatter')chartSources[`ppt/slides/charts/chart${charts}.xml`]=source;return ch;}
+function chart(s,type,config,source){for(const series of config.series??[]){for(const key of ['values','xValues'])if(series[key])series[key]=series[key].map(v=>v===null?null:Number(v.toPrecision(12)));}if(type==='scatter')for(const series of config.series??[])series.smooth=false;const ch=s.charts.add(type,{chartFill:C.paper,plotAreaFill:C.paper,chartLine:{style:'solid',fill:'none',width:0},plotAreaLine:{style:'solid',fill:'none',width:0},...config});applyPresentationChartFont(ch,{typeface:family});++charts;if(type==='scatter')chartSources[`ppt/slides/charts/chart${charts}.xml`]=source;return ch;}
 const axis={textStyle:{typeface:family,fontSize:'12pt',color:C.muted},line:{style:'solid',fill:C.grid,width:1},majorGridlines:{style:'solid',fill:C.grid,width:1}};
 
 // Slide one combines the required title and the explicitly requested findings.
@@ -58,6 +58,7 @@ notes(s,[
 }
 {
 const s=page('Eligibility narrows the archive to a chronological cohort','Resolved loans with the registered term and issue window define the analytical population','Source: Independently verified cohort funnel, split membership and Part D reproduction');
+text(s,'Funnel schematic','Schematic flow. Box widths do not represent counts.',55,165,480,23,12,C.muted);
 const stages=['Accepted records kept','Issue window','36-month term','Canonical final status'];
 for(let i=0;i<4;i++){const y=190+i*97;box(s,'Funnel step '+i,55,y,460-i*33,76,i===3?'#D7EBEC':C.pale);text(s,'Funnel label '+i,stages[i],70,y+10,310,25,16);text(s,'Funnel count '+i,D.funnel[i],70,y+38,310,31,22,C.teal,true);}
 text(s,'Status exclusions',`${D.excluded} noncanonical or unresolved statuses excluded`,55,593,470,48,14,C.muted);
@@ -82,7 +83,7 @@ notes(s,[
 {
 const s=page('Selection rules test observable and hidden information','Frozen training rules generate mock approvals. Scorecards exclude hidden FICO features','Source: Preregistered formulas, locked selection parameters and leakage-tested implementation');
 const x=[...Array.from({length:61},(_,i)=>-3+i/10),D.params.cutoff,D.params.cutoff+1e-8].sort((a,b)=>a-b),expit=z=>1/(1+Math.exp(-z));
-const series=[{name:'Visible features',values:x.map(r=>.05+.9*expit(D.params.a1-r)),line:{style:'solid',fill:C.teal,width:3}},{name:'Hidden FICO z = -1',values:x.map(r=>.05+.9*expit(D.params.a2-r-.75)),line:{style:'solid',fill:C.orange,width:2}},{name:'Hidden FICO z = +1',values:x.map(r=>.05+.9*expit(D.params.a2-r+.75)),line:{style:'solid',fill:C.blue,width:2}},{name:'Hard cutoff',values:x.map(r=>r<=D.params.cutoff?1:0),line:{style:'solid',fill:C.purple,width:2}},{name:'Lower smooth bound',values:x.map(()=>.05),line:{style:'solid',fill:C.grid,width:1}},{name:'Upper smooth bound',values:x.map(()=>.95),line:{style:'solid',fill:C.grid,width:1}}].map(q=>({...q,xValues:x,marker:{symbol:'none'},valuesFormatCode:'0%'}));
+const series=[{name:'Visible features',values:x.map(r=>.05+.9*expit(D.params.a1-r)),line:{style:'solid',fill:C.teal,width:3}},{name:'Hidden FICO z = -1',values:x.map(r=>.05+.9*expit(D.params.a2-r-.75)),line:{style:'solid',fill:C.orange,width:2}},{name:'Hidden FICO z = +1',values:x.map(r=>.05+.9*expit(D.params.a2-r+.75)),line:{style:'solid',fill:C.blue,width:2}},{name:'Hard cutoff',xValues:[-3,D.params.cutoff,D.params.cutoff,3],values:[1,1,0,0],line:{style:'solid',fill:C.purple,width:2}},{name:'Lower smooth bound',values:x.map(()=>.05),line:{style:'solid',fill:C.grid,width:1}},{name:'Upper smooth bound',values:x.map(()=>.95),line:{style:'solid',fill:C.grid,width:1}}].map(q=>({...q,xValues:q.xValues??x,smooth:false,marker:{symbol:'none'},valuesFormatCode:'0%'}));
 chart(s,'scatter',{position:{left:45,top:181,width:690,height:365},series,hasLegend:true,legend:{position:'bottom',textStyle:{fontSize:'12pt'}},scatterOptions:{style:'line'},xAxis:{...axis,min:-3,max:3,title:'Observable risk index'},yAxis:{...axis,min:0,max:1,numberFormatCode:'0%',title:'Mock approval probability'}},'docs/PHASE2_PLAN.md and run_manifest.json, frozen selection_intercepts and hard_cutoff. Conditional formula curves, not empirical rates.');
 text(s,'Four scorecards heading','Same WoE logistic family',790,190,420,35,23,C.ink,true);
 const methods=['All-loan benchmark: all labels','Approved only: available labels','Estimated IPW: reweighted labels','Fuzzy: predicted fractional labels'];
@@ -113,7 +114,8 @@ for(let j=0;j<3;j++){
  chart(s,'scatter',{position:{left:853,top:y0-24,width:364,height:115},series:sc.slice(2,8).concat([sc[8]]),hasLegend:false,scatterOptions:{style:'lineWithMarkers'},xAxis:{...axis,min:-.0003,max:.00003,visible:j===2,numberFormatCode:'0.00000',majorUnit:.00015},yAxis:{visible:false,min:.5,max:4.5,majorGridlines:null}},'seed_averaged_contrasts.csv, '+c.scenario+' rejected brier. Magnified models 2 through 4, same saved means and paired intervals. Benchmark excluded only from this explicitly magnified panel.');
 }
 text(s,'Threshold annotation',`Full scale, practical threshold -${D.threshold}`,490,167,350,30,12,C.teal,true);text(s,'Magnified heading','Magnified correction differences',865,167,340,30,12,C.ink,true);
-text(s,'Main interpretation','IPW: small improvement. Fuzzy hypothesis: unsupported.',55,607,1155,35,23,C.ink,true);
+text(s,'Threshold fraction',`Primary IPW gain: ${D.primary_fraction}% of the practical threshold`,55,573,1155,28,17,C.teal,true);
+text(s,'Main interpretation','IPW: small improvement. Fuzzy hypothesis: unsupported.',55,610,1155,35,23,C.ink,true);
 text(s,'Uncertainty scope','95% paired intervals, 20 smooth selection seeds, 1,000 paired month-block resamples. Hard cutoff is deterministic.',55,648,1155,23,11,C.muted);
 // Numeric companion table remains editable and supplies exact means and bounds.
 notes(s,[

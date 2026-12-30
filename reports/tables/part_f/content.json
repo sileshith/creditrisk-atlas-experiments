@@ -214,5 +214,6 @@
   "threshold": "0.001",
   "cutoff": "0.2318",
   "lower": "5",
-  "upper": "95"
+  "upper": "95",
+  "primary_fraction": "4.37"
 }
