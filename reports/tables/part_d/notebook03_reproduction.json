@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "raw_files_verified": true,
+  "elapsed_seconds": 1921.991514526002,
+  "tables": [
+    {
+      "table": "metrics.csv",
+      "sha256": "dbd3aa67db6eaf4936d8bdce8a20803e543ef1cbfb3b5d8c9fa5fd8f01d836a5",
+      "byte_identical": true
+    },
+    {
+      "table": "sampling_intervals.csv",
+      "sha256": "2c333032cce7032333c32724ad0e53af748c7a5047286eb42711b00febd2d832",
+      "byte_identical": true
+    },
+    {
+      "table": "paired_contrasts.csv",
+      "sha256": "4cb784228f47af437ebc40fd2bbc71bd67f78df518e3b50c58d8ddb8b1c238a8",
+      "byte_identical": true
+    },
+    {
+      "table": "seed_averaged_contrasts.csv",
+      "sha256": "96cce9cc70b5716a4c11059e4e4d75233e2de2de63455ecac8f5815961e77f07",
+      "byte_identical": true
+    },
+    {
+      "table": "h3.csv",
+      "sha256": "69391b983985e6f4b2db876be5bc3cf1feb9bbafb0cec8035f5c560b69bbb4fc",
+      "byte_identical": true
+    },
+    {
+      "table": "independent_checks.csv",
+      "sha256": "9e16c03642968cec2be26e3a8b3c2618d67e0fc3c1a0a4ff35ae32f18e74d19e",
+      "byte_identical": true
+    },
+    {
+      "table": "propensity_diagnostics.csv",
+      "sha256": "ee48f591b5be146fdd41571d9b3ad9a0480017dc7a089e1b9651ce3109c1801e",
+      "byte_identical": true
+    },
+    {
+      "table": "calibration_bins.csv",
+      "sha256": "b5b58a89b75df13544a88c962c18afb4d2802d2da8a6964885a4f7f0495a50ab",
+      "byte_identical": true
+    },
+    {
+      "table": "composition.csv",
+      "sha256": "5a063fa133fbcbd265e9826444a47e869d79646ef0e1062c6043adf649180d5d",
+      "byte_identical": true
+    },
+    {
+      "table": "accounting.csv",
+      "sha256": "374389fe7638aaf6aa4a28dd8edafffe5badcac4590ddbc8f360eec582894b72",
+      "byte_identical": true
+    },
+    {
+      "table": "seed_variation.csv",
+      "sha256": "1d483cb7439811d45af6cea8d73d6f75bb628d6b032f8d7610fa8d962d7764a8",
+      "byte_identical": true
+    },
+    {
+      "table": "fuzzy_diagnostics.csv",
+      "sha256": "b8e354547dd12bbaa8cd4ae13a9387258f9942de52ad846916011bb79259a472",
+      "byte_identical": true
+    }
+  ],
+  "configurations_matching": 41,
+  "benchmark_and_selection_matching": true,
+  "bootstrap_arrays": 492,
+  "bootstrap_arrays_byte_identical": 492,
+  "selection_seeds": 20,
+  "bootstrap_replicates": 1000,
+  "metric_rows": 720,
+  "independent_max_error": 5.273559366969494e-16,
+  "versions": {
+    "numpy": "2.3.1",
+    "pandas": "2.3.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.7.1",
+    "joblib": "1.5.3"
+  },
+  "scope": "Fresh raw ingestion, all registered fits, global lock, complete evaluation and independent arithmetic"
+}

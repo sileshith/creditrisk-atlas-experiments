@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "method": "Direct visual inspection of final local PNG previews at three explicit viewport sizes, plus native-resolution inspection",
+  "scope": "Local GitHub-style and presentation-fit previews, no upload or executive presentation created",
+  "figures": [
+    {
+      "figure": "p2b_01_cohort.png",
+      "sha256": "326bd181369382d9edfbaab4f8dab5eac44cd0f2535592631bb8d0037d6308f3",
+      "notebook_width_1100_checked": true,
+      "github_width_1200_checked": true,
+      "presentation_fit_1600_900_checked": true,
+      "clipping_detected": false,
+      "unintended_overlap_detected": false,
+      "units_and_denominators_visible": true
+    },
+    {
+      "figure": "p2b_02_populations.png",
+      "sha256": "509c1bbdbf3ae23584169a3af2125f42ff23e062c01e5cc6842ad5195e8193f4",
+      "notebook_width_1100_checked": true,
+      "github_width_1200_checked": true,
+      "presentation_fit_1600_900_checked": true,
+      "clipping_detected": false,
+      "unintended_overlap_detected": false,
+      "units_and_denominators_visible": true
+    },
+    {
+      "figure": "p2c_01_selection.png",
+      "sha256": "0e2e0149e45e18141341cb5016ec58c63f7ff3789e36fb749c1293632b183dc0",
+      "notebook_width_1100_checked": true,
+      "github_width_1200_checked": true,
+      "presentation_fit_1600_900_checked": true,
+      "clipping_detected": false,
+      "unintended_overlap_detected": false,
+      "units_and_denominators_visible": true
+    },
+    {
+      "figure": "p2c_02_corrections.png",
+      "sha256": "cf1f336da0f79bea0cb4831a122c817fdad58b037a3fd82c86b4351c7cf7fb6e",
+      "notebook_width_1100_checked": true,
+      "github_width_1200_checked": true,
+      "presentation_fit_1600_900_checked": true,
+      "clipping_detected": false,
+      "unintended_overlap_detected": false,
+      "units_and_denominators_visible": true
+    },
+    {
+      "figure": "p2c_03_group_rates.png",
+      "sha256": "9a3df4048c72d597ab5612fea54952fcb538e04cff9925febbe715ddb4d5c258",
+      "notebook_width_1100_checked": true,
+      "github_width_1200_checked": true,
+      "presentation_fit_1600_900_checked": true,
+      "clipping_detected": false,
+      "unintended_overlap_detected": false,
+      "units_and_denominators_visible": true
+    }
+  ],
+  "corrections": [
+    "Moved funnel labels inside the plot and separated exclusion annotations",
+    "Moved conditional-rule legend and overlap annotations away from data",
+    "Distinguished original Atlas policy choices from registered Part C diagnostics",
+    "Labeled calibration curve population and bin support explicitly",
+    "Clarified that hard-cutoff accounting repeats one deterministic run of all four methods",
+    "Added direct 5% and 95% probability-bound labels and reinspected the updated selection panel"
+  ],
+  "limitations": [
+    "Detailed source tables and exact bin counts remain available at native resolution",
+    "Inspection is a manual rendering review, not an automated proof of visual accessibility"
+  ]
+}

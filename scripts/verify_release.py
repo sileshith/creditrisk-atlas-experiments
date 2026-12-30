@@ -59,6 +59,17 @@ PART_C_CLOSEOUT = {
     "reports/tables/part_c/figure_validation.json", "reports/tables/part_c/closeout_frozen_hashes.json",
     "reports/tables/part_c/closeout_tests.json", "reports/tables/part_c/frozen_verification.json",
 }
+PART_D_REPORTING = {
+    "docs/PART_D_REPORTING_AMENDMENT.md", "docs/PART_D_NOTEBOOKS.md",
+    "src/notebook_reproduction.py", "src/partd_visuals.py", "tests/test_partd.py",
+    "scripts/build_partd_notebooks.py", "scripts/execute_partd_notebooks.py", "scripts/verify_partd_release.py",
+    "notebooks/02_cohort_bridge.ipynb", "notebooks/03_mock_rejection_experiment.ipynb",
+    "reports/figures/p2b_01_cohort.png", "reports/figures/p2b_02_populations.png",
+    *("reports/tables/part_d/"+name for name in (
+        "baseline.json", "figure_validation.json", "notebook01_reproduction.json", "notebook02_reproduction.json",
+        "notebook03_reproduction.json", "execution_01.json", "execution_02.json", "execution_03.json",
+        "visual_inventory.csv", "visual_inspection.json", "validation.json", "tests.json")),
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 def main():
@@ -82,6 +93,8 @@ def main():
         expected |= PART_C_RESULTS
     if tracked & PART_C_CLOSEOUT:
         expected |= PART_C_CLOSEOUT
+    if tracked & PART_D_REPORTING:
+        expected |= PART_D_REPORTING
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):
@@ -101,5 +114,10 @@ def main():
     nb=json.loads((ROOT/"notebooks/01_archive_comparison.ipynb").read_text())
     code=[c for c in nb["cells"] if c["cell_type"]=="code"]
     assert code and all(c["execution_count"] and not any(o["output_type"]=="error" for o in c["outputs"]) for c in code)
+    if tracked & PART_D_REPORTING:
+        for name in ("02_cohort_bridge.ipynb", "03_mock_rejection_experiment.ipynb"):
+            notebook=json.loads((ROOT/"notebooks"/name).read_text())
+            cells=[c for c in notebook["cells"] if c["cell_type"]=="code"]
+            assert cells and all(c["execution_count"] and not any(o["output_type"]=="error" for o in c["outputs"]) for c in cells)
     print(f"Release-scope check passed: {len(tracked)} allowlisted files; executed aggregate notebook, no raw/row-level artifacts or detected private paths.")
 if __name__=="__main__": main()

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "raw_files_verified": true,
+  "elapsed_seconds": 273.66352241799905,
+  "tables": [
+    {
+      "table": "gate_b.csv",
+      "sha256": "4e50f1808a82c2bc6439873eb5034a7e2d9762059dfd57a60fa98f5a0953fac3",
+      "byte_identical": true
+    },
+    {
+      "table": "funnel.csv",
+      "sha256": "4a78b607388aac0c23c557ce520e1cf92ea4c1cb5f98595613a3ffde346f94ed",
+      "byte_identical": true
+    },
+    {
+      "table": "excluded_statuses.csv",
+      "sha256": "b40e1458fa8134c95a27bae948f7955d4774cf9ab2342ed6ec99dc03c4317df7",
+      "byte_identical": true
+    },
+    {
+      "table": "distributions.csv",
+      "sha256": "8d4cbd9d27798c08eeb736c691610b89cc098f6f2e36400f73bcc6d0d250d116",
+      "byte_identical": true
+    },
+    {
+      "table": "comparisons.csv",
+      "sha256": "832ada496f357adec7beb39637187617cdf5f0f52691bdfe22ab6b84b2994019",
+      "byte_identical": true
+    }
+  ],
+  "cohort": 454535,
+  "splits": {
+    "train": 70753,
+    "tune": 41124,
+    "calibration": 59298,
+    "policy": 71955,
+    "holdout": 211405
+  },
+  "individual_membership_and_dates_exact": true,
+  "protocol_a_values_exact": 6363490,
+  "scope": "Both raw archives, independent eligibility, distributions and original split evidence"
+}

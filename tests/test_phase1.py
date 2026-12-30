@@ -122,5 +122,5 @@ def test_calculated_summary_and_report_notebook():
     assert code and all(x.execution_count is not None for x in code)
     assert not any(out.output_type=="error" for cell in code for out in cell.outputs)
     from src.figure_validation import validate_figures
-    catalog=json.loads((T/"part_c"/"figure_validation.json").read_text())
+    catalog=json.loads((T/"part_d"/"figure_validation.json").read_text())
     validate_figures(ROOT/"reports"/"figures",catalog)

@@ -68,4 +68,11 @@ def test_original_figure_fingerprints_match_validated_git_baseline():
     for name in PHASE1:
         data=subprocess.check_output(['git','show',catalog['phase1_reference_commit']+':reports/figures/'+name],cwd=ROOT)
         assert hashlib.sha256(data).hexdigest()==catalog['sha256'][name]
-    validate_figures(ROOT/'reports/figures',catalog)
+    # Gate C figure bytes remain preserved in Git after authorized visual revisions.
+    for name in PART_C:
+        data=subprocess.check_output(['git','show','38d305f2da9bfa4347ac94ef65f0ada9d86224f7:reports/figures/'+name],cwd=ROOT)
+        assert hashlib.sha256(data).hexdigest()==catalog['sha256'][name]
+    current=json.loads((ROOT/'reports/tables/part_d/figure_validation.json').read_text())
+    assert all(current['sha256'][name]==catalog['sha256'][name] for name in PHASE1)
+    assert current['gate_c_figure_sha256']=={name:catalog['sha256'][name] for name in PART_C}
+    validate_figures(ROOT/'reports/figures',current)

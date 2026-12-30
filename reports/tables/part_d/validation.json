@@ -1,0 +1,274 @@
+{
+  "automated_tests": "66 passed, 253 warnings in 24.70s",
+  "original_phase1_commit_preserved": true,
+  "python_version": "3.13.5",
+  "dependency_versions": {
+    "numpy": "2.3.1",
+    "pandas": "2.3.1",
+    "pyarrow": "21.0.0",
+    "matplotlib": "3.10.5",
+    "nbformat": "5.10.4",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.3.0",
+    "scikit-learn": "1.7.1",
+    "scipy": "1.17.1",
+    "joblib": "1.5.3"
+  },
+  "status": "PASS",
+  "scope": "Part D only, pending independent review",
+  "baseline_commit": "38d305f2da9bfa4347ac94ef65f0ada9d86224f7",
+  "frozen_public_scientific_files_unchanged": 66,
+  "figures": {
+    "phase1_figures": 6,
+    "part_c_figures": 3,
+    "new_phase2_figures": 5,
+    "maximum_new_phase2_figures": 6,
+    "all_required_contents_preserved": true
+  },
+  "original_gate_c_figures_preserved_in_git": 3,
+  "original_phase1_analytical_cells_and_outputs_unchanged": 7,
+  "notebooks": {
+    "01_archive_comparison.ipynb": {
+      "execution": {
+        "status": "PASS",
+        "fresh_kernel": true,
+        "executed_code_cells": 8,
+        "error_outputs": 0,
+        "elapsed_seconds": 137.39198206999572
+      },
+      "reproduction": {
+        "status": "PASS",
+        "raw_files_verified": true,
+        "elapsed_seconds": 132.16255102799914,
+        "tables": [
+          {
+            "table": "archive_audit.json",
+            "sha256": "bcac4bac42a9ba736c7adb6960be37a077511b421cc1a4289ba39d18d5147e0f",
+            "byte_identical": true
+          },
+          {
+            "table": "band_differences_by_year.csv",
+            "sha256": "96431f6090750a061e3e231ba5693bfe5602784a865f8de4f0100342fc001cc5",
+            "byte_identical": true
+          },
+          {
+            "table": "band_distributions.csv",
+            "sha256": "948927d14be9d95cc98ebfe7eb32cd26ea4eb4d0517b19f859c73df2cbcd138c",
+            "byte_identical": true
+          },
+          {
+            "table": "comparison_by_year.csv",
+            "sha256": "6d29f29a59cbe70d286aa1527a3e897d52c4b7f8121147464c38aa8a020e79f0",
+            "byte_identical": true
+          },
+          {
+            "table": "format_and_policy_audit.csv",
+            "sha256": "48a54ff87f5b6841e733c3c8b7afdb5d438cb57189443afd2ba4361ef2008a6e",
+            "byte_identical": true
+          },
+          {
+            "table": "missingness.csv",
+            "sha256": "764e473bf7fe72ae932885e07567deebb6da3e9fbfb1b87ace921d9a6624365d",
+            "byte_identical": true
+          },
+          {
+            "table": "rejected_score_availability_by_year.csv",
+            "sha256": "b482f707e7fbdc460f65d3ce55b7b241b97e0abc63e0cb3e89a499b2a5b7a626",
+            "byte_identical": true
+          },
+          {
+            "table": "rejected_score_eras.csv",
+            "sha256": "132b2c21747a434c7923c17246a2ce768cb9696ee5d2f3d9846dbe07f735e2f8",
+            "byte_identical": true
+          },
+          {
+            "table": "summary_facts.json",
+            "sha256": "43e49689835f5552466170e28a7eb6a0a8ec36f9c4ea0eff97dd6bbbe71a092b",
+            "byte_identical": true
+          },
+          {
+            "table": "year_counts.csv",
+            "sha256": "f1d7334ea1f0c6518fd0390da003f460a5cb8cbdc6be3327346311f7e3f661e5",
+            "byte_identical": true
+          }
+        ],
+        "scope": "Both complete raw archives, original analysis and corrected count-based summary calculation"
+      }
+    },
+    "02_cohort_bridge.ipynb": {
+      "execution": {
+        "status": "PASS",
+        "fresh_kernel": true,
+        "executed_code_cells": 4,
+        "error_outputs": 0,
+        "elapsed_seconds": 278.7525333119993,
+        "python_version": "3.13.5",
+        "versions": {
+          "numpy": "2.3.1",
+          "pandas": "2.3.1",
+          "pyarrow": "21.0.0",
+          "matplotlib": "3.10.5",
+          "nbformat": "5.10.4",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.3.0",
+          "scikit-learn": "1.7.1",
+          "scipy": "1.17.1"
+        }
+      },
+      "reproduction": {
+        "status": "PASS",
+        "raw_files_verified": true,
+        "elapsed_seconds": 273.66352241799905,
+        "tables": [
+          {
+            "table": "gate_b.csv",
+            "sha256": "4e50f1808a82c2bc6439873eb5034a7e2d9762059dfd57a60fa98f5a0953fac3",
+            "byte_identical": true
+          },
+          {
+            "table": "funnel.csv",
+            "sha256": "4a78b607388aac0c23c557ce520e1cf92ea4c1cb5f98595613a3ffde346f94ed",
+            "byte_identical": true
+          },
+          {
+            "table": "excluded_statuses.csv",
+            "sha256": "b40e1458fa8134c95a27bae948f7955d4774cf9ab2342ed6ec99dc03c4317df7",
+            "byte_identical": true
+          },
+          {
+            "table": "distributions.csv",
+            "sha256": "8d4cbd9d27798c08eeb736c691610b89cc098f6f2e36400f73bcc6d0d250d116",
+            "byte_identical": true
+          },
+          {
+            "table": "comparisons.csv",
+            "sha256": "832ada496f357adec7beb39637187617cdf5f0f52691bdfe22ab6b84b2994019",
+            "byte_identical": true
+          }
+        ],
+        "cohort": 454535,
+        "splits": {
+          "train": 70753,
+          "tune": 41124,
+          "calibration": 59298,
+          "policy": 71955,
+          "holdout": 211405
+        },
+        "individual_membership_and_dates_exact": true,
+        "protocol_a_values_exact": 6363490,
+        "scope": "Both raw archives, independent eligibility, distributions and original split evidence"
+      }
+    },
+    "03_mock_rejection_experiment.ipynb": {
+      "execution": {
+        "status": "PASS",
+        "fresh_kernel": true,
+        "executed_code_cells": 9,
+        "error_outputs": 0,
+        "elapsed_seconds": 1925.9456015649994
+      },
+      "reproduction": {
+        "status": "PASS",
+        "raw_files_verified": true,
+        "elapsed_seconds": 1921.991514526002,
+        "tables": [
+          {
+            "table": "metrics.csv",
+            "sha256": "dbd3aa67db6eaf4936d8bdce8a20803e543ef1cbfb3b5d8c9fa5fd8f01d836a5",
+            "byte_identical": true
+          },
+          {
+            "table": "sampling_intervals.csv",
+            "sha256": "2c333032cce7032333c32724ad0e53af748c7a5047286eb42711b00febd2d832",
+            "byte_identical": true
+          },
+          {
+            "table": "paired_contrasts.csv",
+            "sha256": "4cb784228f47af437ebc40fd2bbc71bd67f78df518e3b50c58d8ddb8b1c238a8",
+            "byte_identical": true
+          },
+          {
+            "table": "seed_averaged_contrasts.csv",
+            "sha256": "96cce9cc70b5716a4c11059e4e4d75233e2de2de63455ecac8f5815961e77f07",
+            "byte_identical": true
+          },
+          {
+            "table": "h3.csv",
+            "sha256": "69391b983985e6f4b2db876be5bc3cf1feb9bbafb0cec8035f5c560b69bbb4fc",
+            "byte_identical": true
+          },
+          {
+            "table": "independent_checks.csv",
+            "sha256": "9e16c03642968cec2be26e3a8b3c2618d67e0fc3c1a0a4ff35ae32f18e74d19e",
+            "byte_identical": true
+          },
+          {
+            "table": "propensity_diagnostics.csv",
+            "sha256": "ee48f591b5be146fdd41571d9b3ad9a0480017dc7a089e1b9651ce3109c1801e",
+            "byte_identical": true
+          },
+          {
+            "table": "calibration_bins.csv",
+            "sha256": "b5b58a89b75df13544a88c962c18afb4d2802d2da8a6964885a4f7f0495a50ab",
+            "byte_identical": true
+          },
+          {
+            "table": "composition.csv",
+            "sha256": "5a063fa133fbcbd265e9826444a47e869d79646ef0e1062c6043adf649180d5d",
+            "byte_identical": true
+          },
+          {
+            "table": "accounting.csv",
+            "sha256": "374389fe7638aaf6aa4a28dd8edafffe5badcac4590ddbc8f360eec582894b72",
+            "byte_identical": true
+          },
+          {
+            "table": "seed_variation.csv",
+            "sha256": "1d483cb7439811d45af6cea8d73d6f75bb628d6b032f8d7610fa8d962d7764a8",
+            "byte_identical": true
+          },
+          {
+            "table": "fuzzy_diagnostics.csv",
+            "sha256": "b8e354547dd12bbaa8cd4ae13a9387258f9942de52ad846916011bb79259a472",
+            "byte_identical": true
+          }
+        ],
+        "configurations_matching": 41,
+        "benchmark_and_selection_matching": true,
+        "bootstrap_arrays": 492,
+        "bootstrap_arrays_byte_identical": 492,
+        "selection_seeds": 20,
+        "bootstrap_replicates": 1000,
+        "metric_rows": 720,
+        "independent_max_error": 5.273559366969494e-16,
+        "versions": {
+          "numpy": "2.3.1",
+          "pandas": "2.3.1",
+          "scipy": "1.17.1",
+          "scikit-learn": "1.7.1",
+          "joblib": "1.5.3"
+        },
+        "scope": "Fresh raw ingestion, all registered fits, global lock, complete evaluation and independent arithmetic"
+      }
+    }
+  },
+  "scientific_accounting": {
+    "complete_configurations": 60,
+    "scorecard_group_rows": 720,
+    "per_seed_metric_intervals": 5040,
+    "paired_metric_contrasts": 6300,
+    "prior_tracked_evidence_files_unchanged": 34,
+    "independent_max_absolute_error": 5.273559366969494e-16,
+    "plan_preserved": true
+  },
+  "preservation": {
+    "original_atlas_files_unchanged": 191,
+    "raw_archives_unchanged": 2,
+    "prior_evidence_files_byte_unchanged": 34
+  },
+  "visual_inspection": "PASS",
+  "private_interview_notes_ignored": true,
+  "parts_e_f_started": false,
+  "release_verification": "Release-scope check passed: 135 allowlisted files; executed aggregate notebook, no raw/row-level artifacts or detected private paths.",
+  "whitespace_check": "PASS"
+}

@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "raw_files_verified": true,
+  "elapsed_seconds": 132.16255102799914,
+  "tables": [
+    {
+      "table": "archive_audit.json",
+      "sha256": "bcac4bac42a9ba736c7adb6960be37a077511b421cc1a4289ba39d18d5147e0f",
+      "byte_identical": true
+    },
+    {
+      "table": "band_differences_by_year.csv",
+      "sha256": "96431f6090750a061e3e231ba5693bfe5602784a865f8de4f0100342fc001cc5",
+      "byte_identical": true
+    },
+    {
+      "table": "band_distributions.csv",
+      "sha256": "948927d14be9d95cc98ebfe7eb32cd26ea4eb4d0517b19f859c73df2cbcd138c",
+      "byte_identical": true
+    },
+    {
+      "table": "comparison_by_year.csv",
+      "sha256": "6d29f29a59cbe70d286aa1527a3e897d52c4b7f8121147464c38aa8a020e79f0",
+      "byte_identical": true
+    },
+    {
+      "table": "format_and_policy_audit.csv",
+      "sha256": "48a54ff87f5b6841e733c3c8b7afdb5d438cb57189443afd2ba4361ef2008a6e",
+      "byte_identical": true
+    },
+    {
+      "table": "missingness.csv",
+      "sha256": "764e473bf7fe72ae932885e07567deebb6da3e9fbfb1b87ace921d9a6624365d",
+      "byte_identical": true
+    },
+    {
+      "table": "rejected_score_availability_by_year.csv",
+      "sha256": "b482f707e7fbdc460f65d3ce55b7b241b97e0abc63e0cb3e89a499b2a5b7a626",
+      "byte_identical": true
+    },
+    {
+      "table": "rejected_score_eras.csv",
+      "sha256": "132b2c21747a434c7923c17246a2ce768cb9696ee5d2f3d9846dbe07f735e2f8",
+      "byte_identical": true
+    },
+    {
+      "table": "summary_facts.json",
+      "sha256": "43e49689835f5552466170e28a7eb6a0a8ec36f9c4ea0eff97dd6bbbe71a092b",
+      "byte_identical": true
+    },
+    {
+      "table": "year_counts.csv",
+      "sha256": "f1d7334ea1f0c6518fd0390da003f460a5cb8cbdc6be3327346311f7e3f661e5",
+      "byte_identical": true
+    }
+  ],
+  "scope": "Both complete raw archives, original analysis and corrected count-based summary calculation"
+}

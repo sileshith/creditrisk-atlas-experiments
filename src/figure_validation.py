@@ -7,6 +7,7 @@ PHASE1=(
     '04_overlap.png','05_coverage.png','06_score_availability.png',
 )
 PART_C=('p2c_01_selection.png','p2c_02_corrections.png','p2c_03_group_rates.png')
+PART_B=('p2b_01_cohort.png','p2b_02_populations.png')
 MAX_NEW_PHASE2=6
 
 
@@ -16,7 +17,11 @@ def validate_figures(directory,catalog):
         raise AssertionError('Figure catalog does not match explicitly authorized names')
     if catalog['maximum_new_phase2_figures']!=MAX_NEW_PHASE2:
         raise AssertionError('Phase 2 maximum must remain six new figures')
-    expected=set(PHASE1)|set(PART_C)
+    part_d=catalog.get('version')==2
+    if part_d:
+        if catalog.get('part_b')!=list(PART_B) or catalog.get('part_d_authorized_new_phase2_figures')!=5:
+            raise AssertionError('Part D requires exactly five explicitly authorized Phase 2 figures')
+    expected=set(PHASE1)|set(PART_C)|(set(PART_B) if part_d else set())
     if set(catalog['sha256'])!=expected:
         raise AssertionError('Incomplete or unauthorized preservation fingerprint catalog')
     actual={p.name for p in directory.iterdir()}
@@ -26,6 +31,7 @@ def validate_figures(directory,catalog):
     if len(new)>MAX_NEW_PHASE2:raise AssertionError('Phase 2 figure budget exceeded')
     missing_new=set(PART_C)-actual
     if missing_new:raise AssertionError('Missing required Part C figures: '+str(sorted(missing_new)))
+    if part_d and set(PART_B)-actual:raise AssertionError('Missing required Part B figures')
     if actual!=expected:raise AssertionError('Unauthorized extra figures: '+str(sorted(actual-expected)))
     for name in sorted(expected):
         p=directory/name
