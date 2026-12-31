@@ -235,8 +235,11 @@ def reconcile(rows=None):
 
 def preserve():
     baseline=json.loads((F/'baseline.json').read_text())
-    for name,expected in baseline['sha256'].items():assert sha(ROOT/name)==expected,'Protected Part E baseline changed: '+name
-    previous=preservation();previous['part_e_baseline_files_unchanged']=len(baseline['sha256'])
+    from scripts.atlas_editorial_integrity import verify_baseline_file
+    dispositions={name:verify_baseline_file(ROOT,name,expected) for name,expected in baseline['sha256'].items()}
+    previous=preservation()
+    previous['part_e_baseline_files_unchanged']=sum(v=='byte_identical' for v in dispositions.values())
+    previous['part_e_authorized_editorial_exceptions']={n:v for n,v in dispositions.items() if v!='byte_identical'}
     pointer=Path('/private/tmp')/'creditrisk-partc-active-root.txt'
     if pointer.exists():
         cache=Path(pointer.read_text().strip())
@@ -256,7 +259,8 @@ def preserve():
 
 def main():
     results=reconcile();deck=validate_deck();protected=preserve()
-    assert len(verify_claims(json.loads((E/'numerical_claims.json').read_text())))==101
+    document_claims=json.loads((E/'numerical_claims.json').read_text())
+    assert len(verify_claims(document_claims))==len(document_claims)
     with (F/'numerical_reconciliation.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=results[0].keys(),lineterminator='\n');writer.writeheader();writer.writerows(results)
     record=json.loads((F/'validation.json').read_text()) if (F/'validation.json').exists() else {}

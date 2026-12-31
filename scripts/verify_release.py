@@ -98,6 +98,17 @@ PART_G_RELEASE = {
         "links.json", "clean_clone.json", "validation.json", "commit_history.json",
         "line_endings.json", "failed_clean_clone.json", "numerical_environment.json", "reference_environment_audit.json", "failed_backend_clone.json")),
 }
+TABLEAU_RELEASE = {
+    'docs/README.md',
+    'docs/ATLAS_MODEL_PROTOCOLS.md', 'docs/ATLAS_MODEL_REGISTRY.json',
+    'docs/INTERVIEW_REVIEW.md', 'docs/TABLEAU_RELEASE_STATUS.md',
+    'scripts/atlas_editorial_integrity.py', 'tests/test_atlas_editorial_integrity.py',
+    'reports/tables/tableau_release/editorial_authorization.json',
+    'reports/tableau/portfolio_risk.png', 'reports/tableau/archive_overview.png',
+    'reports/tableau/model_validation.png',
+    'reports/Executive_Walkthrough_Release_Edition.pptx',
+    'reports/CreditRisk_Atlas_Technical_Walkthrough_Release_Edition.pptx',
+}
 # Construct the checks without embedding any path or credential examples.
 PATH=re.compile(rb"(?:[/]Users[/][^/\s]+[/]|[/]home[/][^/\s]+[/]|[A-Z]:\\\\Users\\\\|ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 # One verified public academic URL contains a web-directory component that
@@ -137,6 +148,8 @@ def main():
         expected |= PART_F_PRESENTATION
     if tracked & PART_G_RELEASE:
         expected |= PART_G_RELEASE
+    if tracked & TABLEAU_RELEASE:
+        expected |= TABLEAU_RELEASE
     if tracked != expected:
         raise SystemExit(f"Unexpected tracked file list: extra={sorted(tracked-expected)}, missing={sorted(expected-tracked)}")
     for name in sorted(tracked):

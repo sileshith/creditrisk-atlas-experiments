@@ -1527,5 +1527,41 @@
     },
     "format": ".2f",
     "reported": "6.59"
+  },
+  {
+    "id": "README_protocol_a",
+    "document": "README.md",
+    "reported": "14",
+    "format": "n",
+    "spec": {
+      "kind": "count",
+      "args": [
+        {
+          "kind": "json",
+          "file": "docs/ATLAS_MODEL_REGISTRY.json",
+          "path": [
+            "Protocol_A"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "README_protocol_b",
+    "document": "README.md",
+    "reported": "21",
+    "format": "n",
+    "spec": {
+      "kind": "count",
+      "args": [
+        {
+          "kind": "json",
+          "file": "docs/ATLAS_MODEL_REGISTRY.json",
+          "path": [
+            "Protocol_B"
+          ]
+        }
+      ]
+    }
   }
 ]

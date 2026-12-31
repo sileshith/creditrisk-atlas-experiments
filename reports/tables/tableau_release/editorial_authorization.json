@@ -1,0 +1,57 @@
+{
+  "authorization": "Owner Final Release Directive: Markdown-only notebook amendments; preserve code, outputs and original cells. Release-verification adapters are reporting infrastructure, not a change to scientific evidence.",
+  "baseline_commit": "e874e195cbf1ccc50193678af1d3290f0990f9fc",
+  "notebooks": {
+    "notebooks/02_cohort_bridge.ipynb": {
+      "baseline_sha256": "4a9b07b14d3368612af50e9b686b5eed7edf1e4f0dba27163d7534e85187e9de",
+      "added_markdown_id": "atlas-model-protocol-context",
+      "added_markdown_sha256": "07e096dcdb96292e643240004ddd27010a5c5eb6c8b53c572eab55ba9df1a78a",
+      "additional_markdown_cells": [
+        {
+          "id": "atlas-interview-reading-guide",
+          "sha256": "08ac17747da78f078b260d5e454429d04c652b63c3ae40e2b993f05b10143af3",
+          "position": 13
+        }
+      ]
+    },
+    "notebooks/03_mock_rejection_experiment.ipynb": {
+      "baseline_sha256": "52c333e9cc0ccf571d98e5ae9821414c931b6a5d794be0ecc056aa9a2eedadd3",
+      "added_markdown_id": "atlas-model-protocol-context",
+      "added_markdown_sha256": "07e096dcdb96292e643240004ddd27010a5c5eb6c8b53c572eab55ba9df1a78a",
+      "additional_markdown_cells": [
+        {
+          "id": "atlas-interview-reading-guide",
+          "sha256": "927961b9ab62489d1bf275c00a6cd62a3b2a888c4e5447c4ab99d4eb234dd992",
+          "position": 26
+        }
+      ]
+    },
+    "notebooks/01_archive_comparison.ipynb": {
+      "baseline_sha256": "050ba2f3a30a0d7525eb2795c26c433d716761162cd033b352db151ffa97cb90",
+      "added_markdown_id": "atlas-interview-reading-guide",
+      "added_markdown_sha256": "b8ce1cef747ac07aa6f4c6989fa867b877b716a5bc889d19a6f558242756d558",
+      "added_markdown_position": 24
+    }
+  },
+  "verifier_adapters": {
+    "scripts/verify_parte.py": {
+      "baseline_sha256": "3acbefd6ecf436c12479cfad5417b14332062b9d7feddba9d8148890e4eb601f",
+      "after_sha256": "98b947514dc07e9133adfc328085cb1a3a5a9f347398790e1e1359fa7839dad1",
+      "scope": "Explicit editorial preservation adapter; all prior baseline hashes retained and checked; notebook scientific content verified structurally."
+    },
+    "scripts/verify_partf.py": {
+      "baseline_sha256": "559979087db7421904fcffe6d98c069f0d3637e58468372f041307820afac8c6",
+      "after_sha256": "b9cfd703cd822c96f2d7eed3ab150fad9d649211cb79ab6955486e1be5e41f14",
+      "scope": "Explicit editorial preservation adapter; all prior baseline hashes retained and checked; notebook scientific content verified structurally."
+    },
+    "tests/test_partf.py": {
+      "baseline_sha256": "8f0e63cbd5f3149b6379bde0f91c972d843d6c6386678b9357ddb2f5a9bb26b5",
+      "after_sha256": "d83dd465be08d2cfcb48f072526340ca3bbdabd58066ea33ff10cba4c42e0585",
+      "scope": "Explicit editorial preservation adapter; all prior baseline hashes retained and checked; notebook scientific content verified structurally."
+    }
+  },
+  "independent_editorial_integration": {
+    "package_sha256": "2cdaaddbaa22cf129f717361049308b797becb4566064ee6c0f349bb22614034",
+    "scope": "Exact reviewed Markdown additions only; previously accepted cells and immutable original baseline unchanged"
+  }
+}

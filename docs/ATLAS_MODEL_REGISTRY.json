@@ -1,0 +1,249 @@
+{
+  "Protocol_A": [
+    "log_income",
+    "dti",
+    "emp_years",
+    "credit_age_months",
+    "delinq_2yrs",
+    "inq_last_6mths",
+    "open_acc",
+    "pub_rec",
+    "log_revol_bal",
+    "revol_util",
+    "total_acc",
+    "open_to_total_ratio",
+    "home_ownership",
+    "purpose"
+  ],
+  "Protocol_B": [
+    "log_income",
+    "dti",
+    "emp_years",
+    "credit_age_months",
+    "delinq_2yrs",
+    "inq_last_6mths",
+    "open_acc",
+    "pub_rec",
+    "log_revol_bal",
+    "revol_util",
+    "total_acc",
+    "open_to_total_ratio",
+    "fico_mid",
+    "interest_rate",
+    "log_loan_amount",
+    "loan_to_income",
+    "installment_to_monthly_income",
+    "home_ownership",
+    "purpose",
+    "grade",
+    "verification_status"
+  ],
+  "Protocol_B_additions": [
+    "fico_mid",
+    "interest_rate",
+    "log_loan_amount",
+    "loan_to_income",
+    "installment_to_monthly_income",
+    "grade",
+    "verification_status"
+  ],
+  "models": [
+    {
+      "identifier": "A_constant",
+      "display_name": "Constant Risk Baseline (A)",
+      "kind": "constant",
+      "permitted_protocol": "A",
+      "actual_predictor_scope": "prior baseline, no feature relationship learned"
+    },
+    {
+      "identifier": "A_dti_rule",
+      "display_name": "DTI-Only Model (A)",
+      "kind": "dti_rule",
+      "permitted_protocol": "A",
+      "actual_predictor_scope": "dti only"
+    },
+    {
+      "identifier": "A_logistic",
+      "display_name": "Logistic Regression (A)",
+      "kind": "logistic",
+      "permitted_protocol": "A",
+      "actual_predictor_scope": "A full feature allowlist"
+    },
+    {
+      "identifier": "A_scorecard",
+      "display_name": "Interpretable Scorecard (A)",
+      "kind": "scorecard",
+      "permitted_protocol": "A",
+      "actual_predictor_scope": "A full feature allowlist"
+    },
+    {
+      "identifier": "A_forest",
+      "display_name": "Random Forest (A)",
+      "kind": "forest",
+      "permitted_protocol": "A",
+      "actual_predictor_scope": "A full feature allowlist"
+    },
+    {
+      "identifier": "A_boosting",
+      "display_name": "Gradient Boosting (A)",
+      "kind": "boosting",
+      "permitted_protocol": "A",
+      "actual_predictor_scope": "A full feature allowlist"
+    },
+    {
+      "identifier": "B_fico_rule",
+      "display_name": "FICO-Only Model (B)",
+      "kind": "fico_rule",
+      "permitted_protocol": "B",
+      "actual_predictor_scope": "fico_mid only"
+    },
+    {
+      "identifier": "B_logistic",
+      "display_name": "Logistic Regression (B)",
+      "kind": "logistic",
+      "permitted_protocol": "B",
+      "actual_predictor_scope": "B full feature allowlist"
+    },
+    {
+      "identifier": "B_scorecard",
+      "display_name": "Enhanced Scorecard (B)",
+      "kind": "scorecard",
+      "permitted_protocol": "B",
+      "actual_predictor_scope": "B full feature allowlist"
+    },
+    {
+      "identifier": "B_boosting",
+      "display_name": "Enhanced Gradient Boosting (B)",
+      "kind": "boosting",
+      "permitted_protocol": "B",
+      "actual_predictor_scope": "B full feature allowlist"
+    }
+  ],
+  "provenance": {
+    "src/creditrisk/features.py": "f965ed6b6da639ede5a3b4f4ceea335f77da91720e8a3f3c58b14cd5510aed61",
+    "src/creditrisk/models.py": "bbc59daa9d1e83e5fa5e262692da6517a606ca8b7c4d8122b0c5165ecfd34033",
+    "configs/feature_registry.csv": "faa8ee7c19f08b81e29cfcfa5f9de9bf77c0ba810e71257ef53263f793d15bda"
+  },
+  "raw_registry_selected_fields": [
+    {
+      "raw_field": "loan_amnt",
+      "protocol": "B",
+      "transformed_name": "log_loan_amount; loan_to_income; exposure proxy",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "int_rate",
+      "protocol": "B",
+      "transformed_name": "interest_rate",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "installment",
+      "protocol": "B",
+      "transformed_name": "installment_to_monthly_income",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "grade",
+      "protocol": "B",
+      "transformed_name": "grade",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "emp_length",
+      "protocol": "A",
+      "transformed_name": "emp_years",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "home_ownership",
+      "protocol": "A",
+      "transformed_name": "home_ownership",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "annual_inc",
+      "protocol": "A",
+      "transformed_name": "log_income; B burden denominators",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "verification_status",
+      "protocol": "B",
+      "transformed_name": "verification_status",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "purpose",
+      "protocol": "A",
+      "transformed_name": "purpose",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "dti",
+      "protocol": "A",
+      "transformed_name": "dti",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "delinq_2yrs",
+      "protocol": "A",
+      "transformed_name": "delinq_2yrs",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "earliest_cr_line",
+      "protocol": "A",
+      "transformed_name": "credit_age_months (approx. at issue)",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "fico_range_low",
+      "protocol": "B",
+      "transformed_name": "fico_mid",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "fico_range_high",
+      "protocol": "B",
+      "transformed_name": "fico_mid",
+      "timing_evidence": "Booked/origination field; not independent pre-policy feature"
+    },
+    {
+      "raw_field": "inq_last_6mths",
+      "protocol": "A",
+      "transformed_name": "inq_last_6mths",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "open_acc",
+      "protocol": "A",
+      "transformed_name": "open_acc; open_to_total_ratio",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "pub_rec",
+      "protocol": "A",
+      "transformed_name": "pub_rec",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "revol_bal",
+      "protocol": "A",
+      "transformed_name": "log_revol_bal",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "revol_util",
+      "protocol": "A",
+      "transformed_name": "revol_util",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    },
+    {
+      "raw_field": "total_acc",
+      "protocol": "A",
+      "transformed_name": "total_acc; open_to_total_ratio",
+      "timing_evidence": "Dictionary-based plausibility; per-row historical snapshot not independently verified"
+    }
+  ]
+}

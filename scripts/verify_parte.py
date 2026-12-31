@@ -46,6 +46,7 @@ def independent_value(spec):
         if not re.search(r'(?<![\d.])'+re.escape(token)+r'(?!\d|\.\d)',text):raise AssertionError('Unregistered design value')
         return Decimal(token)
     args=[independent_value(s) for s in spec['args']]
+    if kind=='count':return Decimal(len(args[0]))
     if kind=='sub':return args[0]-args[1]
     if kind=='neg':return -args[0]
     if kind=='sum':return sum(args,Decimal(0))
@@ -149,7 +150,8 @@ def numeric_coverage(path):
 
 def preservation():
     baseline=json.loads((E/'baseline.json').read_text())
-    for name,digest in baseline['sha256'].items():assert sha(ROOT/name)==digest,'Protected baseline changed: '+name
+    from scripts.atlas_editorial_integrity import verify_baseline_file
+    dispositions={name:verify_baseline_file(ROOT,name,digest) for name,digest in baseline['sha256'].items()}
     old=json.loads((ROOT/'reports/tables/part_d/baseline.json').read_text())
     import os
     atlas=Path(os.environ.get('ATLAS_READ_ONLY_DIR',str(ROOT.parent/'credit-risk-atlas')))
@@ -160,7 +162,7 @@ def preservation():
     for name,digest in old['raw_archive_sha256'].items():assert sha(data/name)==digest,name
     from src.figure_validation import validate_figures
     figures=validate_figures(ROOT/'reports/figures',json.loads((ROOT/'reports/tables/part_d/figure_validation.json').read_text()))
-    return dict(protected_baseline_files_unchanged=len(baseline['sha256']),prior_evidence_files_unchanged=sum(n.startswith('reports/tables/') for n in baseline['sha256']),original_atlas_files_unchanged=len(names),raw_archives_unchanged=len(old['raw_archive_sha256']),figures=figures,real_model_refits_in_part_e=0)
+    return dict(protected_baseline_files_unchanged=sum(v=='byte_identical' for v in dispositions.values()),authorized_editorial_exceptions={n:v for n,v in dispositions.items() if v!='byte_identical'},prior_evidence_files_unchanged=sum(n.startswith('reports/tables/') for n in baseline['sha256']),original_atlas_files_unchanged=len(names),raw_archives_unchanged=len(old['raw_archive_sha256']),figures=figures,real_model_refits_in_part_e=0)
 
 
 def pdf_structure():

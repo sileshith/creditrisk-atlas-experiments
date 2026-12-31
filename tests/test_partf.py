@@ -116,7 +116,9 @@ def test_made_up_em_dash_and_unregistered_numeric_prose_detected(tmp_path):
 
 def test_phase_f_has_no_scientific_changes_and_private_notes_stay_ignored():
     import subprocess
-    assert v.preserve()['part_e_baseline_files_unchanged']==150
+    protected=v.preserve()
+    assert protected['part_e_baseline_files_unchanged']+len(protected['part_e_authorized_editorial_exceptions'])==150
+    assert set(protected['part_e_authorized_editorial_exceptions']) <= {'notebooks/01_archive_comparison.ipynb','notebooks/02_cohort_bridge.ipynb','notebooks/03_mock_rejection_experiment.ipynb','scripts/verify_parte.py','reports/tables/part_e/numerical_claims.json'}
     assert subprocess.check_output(['git','check-ignore','private/FICO_INTERVIEW_NOTES.md'],cwd=v.ROOT,text=True).strip()=='private/FICO_INTERVIEW_NOTES.md'
     allowed=__import__('scripts.verify_release',fromlist=['PART_F_PRESENTATION']).PART_F_PRESENTATION
     assert all((v.ROOT/name).is_file() for name in allowed)
