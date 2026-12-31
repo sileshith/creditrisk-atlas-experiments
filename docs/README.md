@@ -21,6 +21,6 @@ The original model benchmark, the selective-label experiments and the broader de
 
 ## Walkthrough materials
 
-The [executive release walkthrough](../reports/Executive_Walkthrough_Release_Edition.pptx) and [technical release walkthrough](../reports/CreditRisk_Atlas_Technical_Walkthrough_Release_Edition.pptx) include the genuine final dashboard previews. Both retain the original slide wording, enhanced speaker notes and editable charts. Every rendered slide has been inspected. The interactive dashboards are [published on Tableau Public](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk). The [historical presentation evidence](PART_F_PRESENTATION.md) documents the earlier deck, which remains preserved.
+The [executive release walkthrough](../reports/Executive_Walkthrough_Release_Edition.pptx) and [technical release walkthrough](../reports/CreditRisk_Atlas_Technical_Walkthrough_Release_Edition.pptx) include the genuine final dashboard previews. Both keep the original slide structure, numerical content and editable charts. The dashboard previews on each opening slide link to the interactive versions. Every rendered slide has been inspected. The interactive dashboards are [published on Tableau Public](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk). The [historical presentation evidence](PART_F_PRESENTATION.md) documents the earlier deck, which remains preserved.
 
 The original Atlas repository remains a preserved research reference. Phase 3 research is deferred.

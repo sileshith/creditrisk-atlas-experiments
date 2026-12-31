@@ -33,6 +33,15 @@ def verify_notebook(base_bytes, candidate_bytes, rule):
     return 'authorized_markdown_only'
 
 
+def verify_dashboard_claims(rows, approved):
+    """Accept only individually hashed README claims bound to the dashboard reference values."""
+    assert [r['id'] for r in rows] == list(approved), 'Unauthorized claim binding'
+    for row in rows:
+        assert digest(json.dumps(row, sort_keys=True).encode()) == approved[row['id']], 'Claim binding changed'
+        assert row['document'] == 'README.md' and row['spec']['kind'] == 'json'
+        assert row['spec']['file'] == 'reports/tables/tableau_release/dashboard_reference_values.json'
+
+
 def verify_baseline_file(root, name, expected):
     root = Path(root)
     current = (root / name).read_bytes()
@@ -47,7 +56,10 @@ def verify_baseline_file(root, name, expected):
         original, updated = json.loads(base), json.loads(current)
         assert updated[:len(original)] == original, 'Historical claim bindings changed'
         added = updated[len(original):]
+        dashboard = added[2:]
+        added = added[:2]
         assert {r['id'] for r in added} == {'README_protocol_a','README_protocol_b'} and len(added) == 2
+        verify_dashboard_claims(dashboard, manifest.get('appended_readme_claims', {}))
         for row, field in zip(added, ['Protocol_A','Protocol_B']):
             assert row['document'] == 'README.md' and row['format'] == 'n'
             assert row['spec'] == {'kind':'count','args':[{'kind':'json','file':'docs/ATLAS_MODEL_REGISTRY.json','path':[field]}]}

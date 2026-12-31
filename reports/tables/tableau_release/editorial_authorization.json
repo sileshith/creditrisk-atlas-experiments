@@ -5,7 +5,7 @@
     "notebooks/02_cohort_bridge.ipynb": {
       "baseline_sha256": "4a9b07b14d3368612af50e9b686b5eed7edf1e4f0dba27163d7534e85187e9de",
       "added_markdown_id": "atlas-model-protocol-context",
-      "added_markdown_sha256": "07e096dcdb96292e643240004ddd27010a5c5eb6c8b53c572eab55ba9df1a78a",
+      "added_markdown_sha256": "440f099af9a3774966fb0e3948aab8ff84feef6da831eaaeaffabd1dd9109143",
       "additional_markdown_cells": [
         {
           "id": "atlas-interview-reading-guide",
@@ -17,11 +17,11 @@
     "notebooks/03_mock_rejection_experiment.ipynb": {
       "baseline_sha256": "52c333e9cc0ccf571d98e5ae9821414c931b6a5d794be0ecc056aa9a2eedadd3",
       "added_markdown_id": "atlas-model-protocol-context",
-      "added_markdown_sha256": "07e096dcdb96292e643240004ddd27010a5c5eb6c8b53c572eab55ba9df1a78a",
+      "added_markdown_sha256": "440f099af9a3774966fb0e3948aab8ff84feef6da831eaaeaffabd1dd9109143",
       "additional_markdown_cells": [
         {
           "id": "atlas-interview-reading-guide",
-          "sha256": "927961b9ab62489d1bf275c00a6cd62a3b2a888c4e5447c4ab99d4eb234dd992",
+          "sha256": "64dca5a8f4ba2ff31ddbb657acd5edbc30dc086e4031a6768310fb5c63b2dcba",
           "position": 26
         }
       ]
@@ -29,7 +29,7 @@
     "notebooks/01_archive_comparison.ipynb": {
       "baseline_sha256": "050ba2f3a30a0d7525eb2795c26c433d716761162cd033b352db151ffa97cb90",
       "added_markdown_id": "atlas-interview-reading-guide",
-      "added_markdown_sha256": "b8ce1cef747ac07aa6f4c6989fa867b877b716a5bc889d19a6f558242756d558",
+      "added_markdown_sha256": "76b5c29383ff7ff2617a92ed57ede5f4c84d3af7ee802f8069515df0ea1da1a5",
       "added_markdown_position": 24
     }
   },
@@ -53,5 +53,37 @@
   "independent_editorial_integration": {
     "package_sha256": "2cdaaddbaa22cf129f717361049308b797becb4566064ee6c0f349bb22614034",
     "scope": "Exact reviewed Markdown additions only; previously accepted cells and immutable original baseline unchanged"
+  },
+  "appended_readme_claims": {
+    "README_dash_holdout_loans_key": "c743de9f63c4e9849aa3d321bd25b78ec57072afdad2ce23811548ec1515cb8d",
+    "README_dash_scorecard_auc_key": "01be440f04578a85fd4299619768b24fd6e45c1e437129a447fb89f855d969e1",
+    "README_dash_boosting_a_auc": "65a478ea54e679087e3e7789997cbb842ffd164419ff6153fcafca246aceb42c",
+    "README_dash_scorecard_mean_predicted_key": "1b020a3af14ce9449218902b1c81d26d3a977f83e9020bab51bf4d8b6f3d7b25",
+    "README_dash_holdout_rate_key": "4e6479bd75bc25254133b8fbba7bb9c4f056d922d4b959cd459ead41a3933317",
+    "README_dash_portfolio_loans": "cabf7b2d08ff9d447d672b79ec08aa6715e790cd3133414ce31755d79031a3f1",
+    "README_dash_portfolio_chargeoffs": "75f6ee2bd0a09725a5a345a95228c81102334ce0b01de4560e7a17096d0be06b",
+    "README_dash_portfolio_rate": "99783ad4c1bc95278da8ece5f767cfad09161ff7c84d5e4d431ecf5652192cd7",
+    "README_dash_portfolio_principal_billion": "2b3f1d9862723d2e9f31d4f90defbca47fb63333069486af75030a91dfe767a4",
+    "README_dash_grade_a_rate": "65eab069ff9b4abdf6a1337170ff553d4d320740a339c53531e65a5e9ab19339",
+    "README_dash_grade_g_rate": "10076b9c4e700ec5e522812df1a8d7988ef39ce902c0f11818117c046cfd23d4",
+    "README_dash_grade_g_loans": "1fca15e5f2c3cde2ddcd5739f9f2bb073b63a4a1c2391ac002980a79ef77fe03",
+    "README_dash_small_business_lower_income_rate": "ab2a0338f55d06c8d2099f2dc189ed65f56b97e3ffcb28a1943954fa5dc06327",
+    "README_dash_archive_records": "ca5fc79f1ce1206207eb62bf235cc85d223a127b658852fc22a291b4f69ed129",
+    "README_dash_archive_first_year": "6bba367809ecba72d2c1a7fd3221d7900358fa990994b745dabbcd954ca6d814",
+    "README_dash_archive_last_year": "d2afa1c05fe3ce24d11f988d30175d46066f072e1b722acd6c76d2bb2b030925",
+    "README_dash_archive_principal_billion": "ec3776cd917863c5c6cc8acddfb98ac09342f94fe96eba0ad3cbbc28430da269",
+    "README_dash_archive_unresolved": "b15d26a22285afd7309b49707eead98fe631e34a0cd8f2bf7fb1ce1f22d227a8",
+    "README_dash_archive_unresolved_36": "419ab1e31c2f55eae532200adf893a72bd191b8e05c102dff0290c70f61cfe5a",
+    "README_dash_archive_unresolved_60": "ea0b11b3319325ed229f300e0bb64b0e9223ffc93aaf1bf9e24b4e2eed248af1",
+    "README_dash_holdout_loans": "7d8b11fb52a32722227987d1c920b0c01bf98c59cde53c49f6cfa3a04f7dc99a",
+    "README_dash_holdout_rate": "c3f8df3bf90cbccd971733cef33477aa9e9a473a47386a33806bb908fbf93f90",
+    "README_dash_scorecard_auc": "653626519d0c6b72433ea6da20540dce69674e7ae7fbb01b7027b4388939f32a",
+    "README_dash_scorecard_ap": "496baaa593019f90c5ede4ee1bb6a01bd6ca38fc44639d9c4dd946c37e90ef89",
+    "README_dash_scorecard_brier": "835d122e70981a7e192b8473df9ed47c4eccb5709a282dfa98f15d2f4809f34e",
+    "README_dash_scorecard_mean_predicted": "af9becf291627327362113dec0484826aa8ef18e973dac11e3684247f4095092",
+    "README_dash_scorecard_flagged_share": "b472aa7f0d8b1e41fc35cabcc44ef7cfaade5bf0e6445c102dd5bd3c23eb2681",
+    "README_dash_scorecard_recall": "0c611f01d8efcc3d3c0fbe676161fba3f2c861bed0ace81128252fbf258b3678",
+    "README_dash_scorecard_precision": "3f324366fb793ddf890ab877d85ad50f351e8dc0b61735790ccfc40a04464e5a",
+    "README_dash_boosting_b_auc": "0ca5877bb8e07a5053921351e0f671229875343adc5930ff4fe3a45d84c2e714"
   }
 }

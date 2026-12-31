@@ -104,6 +104,7 @@ TABLEAU_RELEASE = {
     'docs/INTERVIEW_REVIEW.md', 'docs/TABLEAU_RELEASE_STATUS.md',
     'scripts/atlas_editorial_integrity.py', 'tests/test_atlas_editorial_integrity.py',
     'reports/tables/tableau_release/editorial_authorization.json',
+    'reports/tables/tableau_release/dashboard_reference_values.json',
     'reports/tableau/portfolio_risk.png', 'reports/tableau/archive_overview.png',
     'reports/tableau/model_validation.png',
     'reports/Executive_Walkthrough_Release_Edition.pptx',

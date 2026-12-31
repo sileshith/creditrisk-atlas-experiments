@@ -14,27 +14,51 @@ Like a geographical atlas, CreditRisk Atlas maps the landscape of credit risk th
 
 The original Atlas examines ranking, probability quality and historical screening on accepted loans. The Experiments extension first reconciles the archives and then studies selective labels using controlled mock approval rules. Together they demonstrate population definition, data-quality checks, chronological model development, feature governance, evaluation and qualified business interpretation. They answer related but distinct research questions.
 
+## Key results
+
+- **Ranking:** on <!-- E:README_dash_holdout_loans_key -->211,405<!-- /E --> later loans, an interpretable scorecard reached ROC-AUC <!-- E:README_dash_scorecard_auc_key -->0.6249<!-- /E -->. Gradient boosting on the same features reached <!-- E:README_dash_boosting_a_auc -->0.6358<!-- /E -->, a modest gain.
+- **Calibration:** the scorecard predicted an average charge-off probability of <!-- E:README_dash_scorecard_mean_predicted_key -->12.04%<!-- /E --> against <!-- E:README_dash_holdout_rate_key -->14.70%<!-- /E --> observed. Useful ranking did not guarantee accurate probabilities.
+- **Selective labels:** inverse probability weighting improved probability error slightly, below the threshold set in advance. Fuzzy augmentation did not produce the improvement predicted for it. Neither method can supply outcomes where no loans were approved.
+
 ## Three native Tableau dashboards
 
-| Dashboard | Question | Population |
-|---|---|---|
-| [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk) | Where do historical observed charge-off rates differ? | Development-period resolved, accepted, 36-month loans |
-| [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview) | How do activity, exposure and outcome completeness vary? | Broader accepted archive, including unresolved loans and both terms |
-| [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation) | How do ranking, probability calibration and frozen-threshold screening compare? | Previously evaluated resolved-loan holdout and original ten-model benchmark |
+The dashboards are published on Tableau Public and need no account. Select a title or image to open the interactive version. The images are native exports of the published workbook. The [release status](docs/TABLEAU_RELEASE_STATUS.md) lists what was tested and the known display limitations. The professional uses below describe transferable practice. No financial institution has deployed this work.
 
-The dashboards are published on Tableau Public. Select a title or preview below to open its interactive version. No account is needed. The previews are native exports of the published workbook. See the [release status](docs/TABLEAU_RELEASE_STATUS.md) for what was tested and the known display limitations. The dashboards do not estimate genuine rejected-applicant outcomes or production underwriting effectiveness.
-
-**[Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)**
+### [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
 
 [![Historical development-cohort geography, grade and income-purpose risk](reports/tableau/portfolio_risk.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
 
-**[Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)**
+- **Question:** where do historical charge-off rates differ across a loan portfolio?
+- **Coverage:** <!-- E:README_dash_portfolio_loans -->243,130<!-- /E --> accepted, resolved, 36-month loans issued January 2009 through June 2014. This development period excludes the final evaluation loans.
+- **Metrics:** loan count, charge-offs, originated principal and the charge-off rate, which is charge-offs divided by resolved loans in the same segment.
+- **Findings:** <!-- E:README_dash_portfolio_chargeoffs -->30,731<!-- /E --> loans charged off, a rate of <!-- E:README_dash_portfolio_rate -->12.64%<!-- /E --> on $<!-- E:README_dash_portfolio_principal_billion -->2.96<!-- /E --> billion of originated principal. Rates rise from <!-- E:README_dash_grade_a_rate -->5.61%<!-- /E --> in LendingClub grade A to <!-- E:README_dash_grade_g_rate -->29.37%<!-- /E --> in grade G, which has only <!-- E:README_dash_grade_g_loans -->126<!-- /E --> loans. Small-business loans in the lowest income band reached <!-- E:README_dash_small_business_lower_income_rate -->23.21%<!-- /E -->.
+- **Controls:** map view, state selection, loan purpose, income band and five segment views. Purpose and income filter only their own table, so the headline figures stay fixed.
+- **Useful to:** credit-risk analysts, portfolio monitoring teams, lending analysts and risk strategists who review composition, geographic concentration, segment risk and changes by origination month.
+- **Limitations:** differences are descriptive associations, not causes. Originated principal is not outstanding exposure or realized loss. Gray or blank cells mean unavailable, not zero.
+
+### [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
 
 [![Historical archive activity, principal and outcome completeness](reports/tableau/archive_overview.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
 
-**[Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)**
+- **Question:** what does the accepted-loan archive contain, and how complete are its outcomes?
+- **Coverage:** <!-- E:README_dash_archive_records -->2,260,668<!-- /E --> accepted loans issued <!-- E:README_dash_archive_first_year -->2007<!-- /E --> through <!-- E:README_dash_archive_last_year -->2018<!-- /E -->, covering both loan terms and all statuses.
+- **Metrics:** records, listed principal, committed funding and the unresolved or other share, which is the fraction of loans whose status is not the standard Fully Paid or Charged Off. It includes a small group with legacy credit-policy statuses.
+- **Findings:** the archive lists $<!-- E:README_dash_archive_principal_billion -->34.02<!-- /E --> billion of principal, and <!-- E:README_dash_archive_unresolved -->40.49%<!-- /E --> of loans are unresolved or other. That share is <!-- E:README_dash_archive_unresolved_36 -->36.59%<!-- /E --> for the shorter term and <!-- E:README_dash_archive_unresolved_60 -->50.14%<!-- /E --> for the longer term, and it is highest in the newest vintages.
+- **Controls:** year range, loan term, activity measure and amount type. The amount histogram always shows the full archive.
+- **Useful to:** data quality analysts, credit researchers, model developers and data governance teams who must define eligibility before modeling.
+- **Limitations:** an unresolved loan is not a successful repayment. Counting it as one would understate risk, most of all in recent vintages. The archive's observation date is unverified, and term differences also reflect maturity and year mix.
+
+### [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
 
 [![Original Atlas benchmark, calibration and frozen-threshold screening](reports/tableau/model_validation.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
+
+- **Question:** how do ten benchmark models compare in ranking, probability quality and screening at a fixed threshold?
+- **Coverage:** <!-- E:README_dash_holdout_loans -->211,405<!-- /E --> resolved, 36-month loans issued July 2014 through June 2015, with <!-- E:README_dash_holdout_rate -->14.70%<!-- /E --> observed charge-offs.
+- **Metrics:** ROC-AUC and average precision measure ranking. Brier score and calibration measure probability quality. The confusion matrix gives flagged share, recall and precision at a threshold frozen before evaluation.
+- **Findings:** the interpretable scorecard has ROC-AUC <!-- E:README_dash_scorecard_auc -->0.6249<!-- /E -->, average precision <!-- E:README_dash_scorecard_ap -->0.2125<!-- /E --> and Brier score <!-- E:README_dash_scorecard_brier -->0.1231<!-- /E -->. It predicts <!-- E:README_dash_scorecard_mean_predicted -->12.04%<!-- /E --> on average, below the observed rate. It flags <!-- E:README_dash_scorecard_flagged_share -->9.75%<!-- /E --> of loans and captures <!-- E:README_dash_scorecard_recall -->16.77%<!-- /E --> of charge-offs with <!-- E:README_dash_scorecard_precision -->25.28%<!-- /E --> precision. The best ROC-AUC, <!-- E:README_dash_boosting_b_auc -->0.6763<!-- /E -->, comes from boosting with added FICO, contract and lender signals.
+- **Controls:** a model menu, or a click on any benchmark bar, updates every chart.
+- **Useful to:** analytic scientists, scorecard developers, model validators and risk strategists who weigh ranking, calibration and limited review capacity.
+- **Limitations:** flags are historical classifications. They are not underwriting decisions, prevented losses or evidence of profit. Models with extra information cannot be compared as algorithms alone, and this evaluation period had already been reported.
 
 ## Data coverage and provenance
 
@@ -45,9 +69,9 @@ The analytical cohort contains <!-- E:README_cohort -->454,535<!-- /E --> canoni
 
 ![Recorded DTI and employment comparisons across the four registered populations](reports/figures/p2b_02_populations.png)
 
-The observational unit and denominator determine the meaning of each dashboard. A segment can contribute many charge-offs simply because it contains many loans. A high within-segment charge-off rate answers a different question. Historical originated principal describes exposure at origination, not outstanding exposure, expected loss or realized loss.
+The observational unit and denominator determine the meaning of each dashboard. A segment can contribute many charge-offs simply because it contains many loans, while a high rate within a segment answers a different question.
 
-The dashboard populations are deliberately different. The Portfolio view summarizes development-period risk. The Archive view preserves unresolved outcomes. The Model Validation view evaluates the original benchmark on the historical holdout. Separate marginal aggregates are not joined to manufacture joint distributions. Rates use event counts divided by their corresponding loan counts. See [data use and licensing](docs/DATA_USE.md).
+Each dashboard uses a different population on purpose. Separate marginal aggregates are not joined to manufacture joint distributions. Rates use event counts divided by their corresponding loan counts. See [data use and licensing](docs/DATA_USE.md).
 
 ## Cohort development and methodological design
 
@@ -59,7 +83,7 @@ Protocol A permits <!-- E:README_protocol_a -->14<!-- /E --> engineered borrower
 
 Cross-protocol performance differences combine information differences with model differences. They cannot establish that one algorithm is intrinsically superior. The original ten-model benchmark is distinct from the four Phase 2 scorecards below. None is a proprietary FICO scoring model.
 
-ROC-AUC measures ranking, average precision summarizes precision and recall and depends on prevalence, and Brier score measures squared probability error. Calibration compares predicted probabilities with observed rates. Reported calibration bins can omit loans. The dashboard discloses their coverage instead of inventing missing membership. Frozen-threshold screening describes workload, recall and precision, not actual denials, prevented losses or causal savings.
+ROC-AUC measures ranking, average precision summarizes precision and recall and depends on prevalence, and Brier score measures squared probability error. Calibration compares predicted probabilities with observed rates. Reported calibration bins can omit loans. The dashboard discloses their coverage instead of inventing missing membership.
 
 A useful reading sequence is to inspect the ranking benchmark, compare calibration and population prevalence, then examine the frozen screening outcomes. A stronger ranker need not produce better probability estimates. At a screening threshold, compare the fraction of loans flagged with the fraction of observed events captured. A constant predictor provides a useful reference for distinguishing ranking from prevalence and screening workload.
 
@@ -133,7 +157,7 @@ Further research is deferred: maturity-aware evaluation, temporal feature availa
 - [Executed archive notebook](notebooks/01_archive_comparison.ipynb), [cohort notebook](notebooks/02_cohort_bridge.ipynb) and [mock-rejection notebook](notebooks/03_mock_rejection_experiment.ipynb).
 - [Executive release presentation](reports/Executive_Walkthrough_Release_Edition.pptx), [technical release presentation](reports/CreditRisk_Atlas_Technical_Walkthrough_Release_Edition.pptx) and [historical presentation validation](docs/PART_F_PRESENTATION.md).
 - [Two-page executive summary](reports/Phase_2_Summary.pdf) and [original Phase 1 summary](reports/Phase_1_Summary.pdf).
-- [Beginner explanation and eight interview questions](docs/EXPLAIN.md), [validation from Parts A through E](docs/VALIDATION.md), and [verified references and their scope](docs/REFERENCES.md).
+- [Plain-language explanation of the methods](docs/EXPLAIN.md), [validation from Parts A through E](docs/VALIDATION.md), and [verified references and their scope](docs/REFERENCES.md).
 - [Part A reconciliation](docs/PART_A_VALIDATION.md), [Atlas method audit](docs/ATLAS_METHOD_AUDIT.md), [frozen experimental plan](docs/PHASE2_PLAN.md) and [Part D reproduction](docs/PART_D_NOTEBOOKS.md).
 - [Release-readiness report](docs/RELEASE_READINESS.md), [full-history audit](reports/tables/part_g/history.json) and [local CI scope](docs/REPRODUCIBILITY.md).
 - [Part E claim ledger](reports/tables/part_e/numerical_claims.json) and [closeout evidence](reports/tables/part_e/validation.json).

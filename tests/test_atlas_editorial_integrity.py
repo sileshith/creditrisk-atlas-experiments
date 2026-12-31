@@ -1,9 +1,12 @@
 """Authorized Markdown additions must never exempt scientific changes."""
 import copy
+import csv
 import hashlib
 import json
+import os
+from pathlib import Path
 import pytest
-from scripts.atlas_editorial_integrity import verify_notebook
+from scripts.atlas_editorial_integrity import ROOT, digest, verify_dashboard_claims, verify_notebook
 
 
 def fixture():
@@ -47,3 +50,41 @@ def test_added_cell_reordering_is_not_authorized():
     rule['added_markdown_position']=1
     candidate['cells'].reverse()
     with pytest.raises(AssertionError,match='position'):verify_notebook(raw,json.dumps(candidate).encode(),rule)
+
+
+def test_dashboard_claims_reject_unapproved_or_changed_rows():
+    row={'id':'made_up','document':'README.md','spec':{'kind':'json','file':'reports/tables/tableau_release/dashboard_reference_values.json','path':['values','x']}}
+    approved={'made_up':digest(json.dumps(row,sort_keys=True).encode())}
+    verify_dashboard_claims([row],approved)
+    with pytest.raises(AssertionError):verify_dashboard_claims([row,dict(row,id='extra')],approved)
+    with pytest.raises(AssertionError):verify_dashboard_claims([dict(row,reported='2')],approved)
+
+
+def test_dashboard_reference_values_match_original_aggregates():
+    reference=json.loads((ROOT/'reports/tables/tableau_release/dashboard_reference_values.json').read_text())
+    tables=Path(os.environ.get('ATLAS_READ_ONLY_DIR',ROOT.parent/'credit-risk-atlas'))/reference['source_directory']
+    data={}
+    for name,expected in reference['source_sha256'].items():
+        raw=(tables/name).read_bytes();assert digest(raw)==expected,name
+        data[name]=list(csv.DictReader(raw.decode().splitlines()))
+    values=reference['values'];total=lambda rows,k:sum(float(r[k]) for r in rows)
+    grades=data['risk_by_grade.csv'];archive=data['source_vintage_term.csv']
+    assert total(grades,'n')==values['portfolio_loans'] and total(grades,'events')==values['portfolio_chargeoffs']
+    assert values['portfolio_rate']==pytest.approx(total(grades,'events')/total(grades,'n'))
+    assert values['portfolio_principal_billion']==pytest.approx(total(data['region_monitoring.csv'],'originated_principal')/1e9)
+    for letter in ['a','g']:
+        row=next(r for r in grades if r['segment']==letter.upper())
+        assert values[f'grade_{letter}_rate']==pytest.approx(float(row['observed_rate']))
+    for key,term in [('archive_unresolved',None),('archive_unresolved_36','36'),('archive_unresolved_60','60')]:
+        rows=[r for r in archive if term in (None,r['term_months'])]
+        assert values[key]==pytest.approx(sum(float(r['unresolved_or_other_share'])*float(r['n']) for r in rows)/total(rows,'n'))
+    assert total(archive,'n')==values['archive_records']
+    assert values['archive_principal_billion']==pytest.approx(total(archive,'requested_or_listed_principal')/1e9)
+    metrics={r['model']:r for r in data['holdout_metrics.csv']};screen={r['model']:r for r in data['holdout_frozen_screen.csv']}
+    for prefix,model in [('scorecard','A_scorecard'),('boosting_a','A_boosting'),('boosting_b','B_boosting')]:
+        assert values[prefix+'_auc']==pytest.approx(float(metrics[model]['roc_auc'])) and values[prefix+'_ap']==pytest.approx(float(metrics[model]['ap']))
+    row=metrics['A_scorecard']
+    for key,column in [('holdout_loans','n'),('holdout_rate','prevalence'),('scorecard_brier','brier'),('scorecard_mean_predicted','mean_predicted')]:
+        assert values[key]==pytest.approx(float(row[column]))
+    for key,column in [('flagged','flagged'),('flagged_share','flagged_share'),('recall','recall'),('precision','precision')]:
+        assert values['scorecard_'+key]==pytest.approx(float(screen['A_scorecard'][column]))

@@ -1563,5 +1563,425 @@
         }
       ]
     }
+  },
+  {
+    "id": "README_dash_holdout_loans_key",
+    "document": "README.md",
+    "reported": "211,405",
+    "format": "n",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "holdout_loans"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_auc_key",
+    "document": "README.md",
+    "reported": "0.6249",
+    "format": ".4f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_auc"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_boosting_a_auc",
+    "document": "README.md",
+    "reported": "0.6358",
+    "format": ".4f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "boosting_a_auc"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_mean_predicted_key",
+    "document": "README.md",
+    "reported": "12.04%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_mean_predicted"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_holdout_rate_key",
+    "document": "README.md",
+    "reported": "14.70%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "holdout_rate"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_portfolio_loans",
+    "document": "README.md",
+    "reported": "243,130",
+    "format": "n",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "portfolio_loans"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_portfolio_chargeoffs",
+    "document": "README.md",
+    "reported": "30,731",
+    "format": "n",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "portfolio_chargeoffs"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_portfolio_rate",
+    "document": "README.md",
+    "reported": "12.64%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "portfolio_rate"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_portfolio_principal_billion",
+    "document": "README.md",
+    "reported": "2.96",
+    "format": ".2f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "portfolio_principal_billion"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_grade_a_rate",
+    "document": "README.md",
+    "reported": "5.61%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "grade_a_rate"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_grade_g_rate",
+    "document": "README.md",
+    "reported": "29.37%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "grade_g_rate"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_grade_g_loans",
+    "document": "README.md",
+    "reported": "126",
+    "format": "n",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "grade_g_loans"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_small_business_lower_income_rate",
+    "document": "README.md",
+    "reported": "23.21%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "small_business_lower_income_rate"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_records",
+    "document": "README.md",
+    "reported": "2,260,668",
+    "format": "n",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_records"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_first_year",
+    "document": "README.md",
+    "reported": "2007",
+    "format": "s",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_first_year"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_last_year",
+    "document": "README.md",
+    "reported": "2018",
+    "format": "s",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_last_year"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_principal_billion",
+    "document": "README.md",
+    "reported": "34.02",
+    "format": ".2f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_principal_billion"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_unresolved",
+    "document": "README.md",
+    "reported": "40.49%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_unresolved"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_unresolved_36",
+    "document": "README.md",
+    "reported": "36.59%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_unresolved_36"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_archive_unresolved_60",
+    "document": "README.md",
+    "reported": "50.14%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "archive_unresolved_60"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_holdout_loans",
+    "document": "README.md",
+    "reported": "211,405",
+    "format": "n",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "holdout_loans"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_holdout_rate",
+    "document": "README.md",
+    "reported": "14.70%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "holdout_rate"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_auc",
+    "document": "README.md",
+    "reported": "0.6249",
+    "format": ".4f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_auc"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_ap",
+    "document": "README.md",
+    "reported": "0.2125",
+    "format": ".4f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_ap"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_brier",
+    "document": "README.md",
+    "reported": "0.1231",
+    "format": ".4f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_brier"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_mean_predicted",
+    "document": "README.md",
+    "reported": "12.04%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_mean_predicted"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_flagged_share",
+    "document": "README.md",
+    "reported": "9.75%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_flagged_share"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_recall",
+    "document": "README.md",
+    "reported": "16.77%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_recall"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_scorecard_precision",
+    "document": "README.md",
+    "reported": "25.28%",
+    "format": "pct2",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "scorecard_precision"
+      ]
+    }
+  },
+  {
+    "id": "README_dash_boosting_b_auc",
+    "document": "README.md",
+    "reported": "0.6763",
+    "format": ".4f",
+    "spec": {
+      "kind": "json",
+      "file": "reports/tables/tableau_release/dashboard_reference_values.json",
+      "path": [
+        "values",
+        "boosting_b_auc"
+      ]
+    }
   }
 ]
