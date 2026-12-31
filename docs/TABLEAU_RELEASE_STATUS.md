@@ -2,24 +2,26 @@
 
 The three CreditRisk Atlas dashboards were published on Tableau Public on December 30, 2026, using the owner-approved decorated edition of the v49 workbook.
 
-- [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
-- [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
-- [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
+- [1 of 3: Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
+- [2 of 3: Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
+- [3 of 3: Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
+
+The numbered edition (v50) replaced that workbook at the same addresses on December 31, 2026. It numbers the headings, orders the tabs and opens on Archive Overview.
 
 ## Published workbook
 
 | Item | Value |
 |---|---|
-| Workbook SHA-256 | `1b7c6fbb6302f24e7b4116b5f87a50b80d31cbef7250948bd3d3c34f70e7c3a1` |
-| Portfolio Risk preview | `cbe5d44f86e3f53a37b72a131553dd7ae18e8dd84061eba2f84348222d9f2c5e` |
-| Archive Overview preview | `b8ff8118a787b275bb7054309712af205bd53ce9e375bab22bd44d95517b8758` |
-| Model Validation preview | `4f2375bb552e40d8cc2bef365f6b1c8bf6669b5fe107223916e6cd707564e645` |
+| Workbook SHA-256 | `d8214d49491d09f517ca74671ead64d5d8c86bf1d59e288924b622272bd0672e` |
+| Archive Overview preview | `057df049da8354843e670a763069bb3acfcbbc3ae84597b27a2ab5bb96eecda5` |
+| Portfolio Risk preview | `3338e857bf5b4706f6466d62e5ab2e687ed0f67db3babdc69788494b813657d0` |
+| Model Validation preview | `db74c8988e60df0272845e160b250d4a24c13a5249fc6ae3e339764cc8a2d407` |
 
-The previews in [reports/tableau](../reports/tableau) are native Tableau image exports at 3840 x 2160. The workbook contains 11 aggregate extracts. They are byte-identical to those in the accepted plain v49 workbook. The decorated edition changes title text styling, accent marks and background colors only. It does not change a calculation, filter, threshold or model result. The packaged workbook contains no borrower-level records, credentials or private file paths.
+The previews in [reports/tableau](../reports/tableau) are native Tableau image exports at 3840 x 2160. The workbook contains 11 aggregate extracts. They are byte-identical to those in the accepted plain v49 workbook. The decorated edition changes title text styling, accent marks and background colors only. The numbered edition changes only the three dashboard headings, tab order, opening page and visibility of the 39 supporting worksheets. Neither edition changes a calculation, filter, threshold or model result. The packaged workbook contains no borrower-level records, credentials or private file paths.
 
 ## What was tested
 
-Observations were made on the exact decorated workbook unless stated otherwise.
+The table records observations on the decorated v49 workbook. For v50, a structural comparison found identical data sources, extracts, worksheets and actions. Native exports of all three dashboards match the v49 previews pixel for pixel outside the heading bar. On the public website, all three v50 pages load without an account. Tab navigation, the term filter, benchmark selection and map selection returned the expected values. Interactive controls were not retested by hand on v50 in Tableau Desktop.
 
 | Environment | Observed behavior |
 |---|---|

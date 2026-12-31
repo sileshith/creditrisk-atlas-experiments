@@ -22,21 +22,9 @@ The original Atlas examines ranking, probability quality and historical screenin
 
 ## Three native Tableau dashboards
 
-The dashboards are published on Tableau Public and need no account. Select a title or image to open the interactive version. The images are native exports of the published workbook. The [release status](docs/TABLEAU_RELEASE_STATUS.md) lists what was tested and the known display limitations. The professional uses below describe transferable practice. No financial institution has deployed this work.
+The dashboards are published on Tableau Public and need no account. They are numbered in reading order: first what the archive contains, then where historical risk differs, then how well the models perform on later loans. Select a title or image to open the interactive version. The images are native exports of the published workbook. The [release status](docs/TABLEAU_RELEASE_STATUS.md) lists what was tested and the known display limitations. The professional uses below describe transferable practice. No financial institution has deployed this work.
 
-### [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
-
-[![Historical development-cohort geography, grade and income-purpose risk](reports/tableau/portfolio_risk.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
-
-- **Question:** where do historical charge-off rates differ across a loan portfolio?
-- **Coverage:** <!-- E:README_dash_portfolio_loans -->243,130<!-- /E --> accepted, resolved, 36-month loans issued January 2009 through June 2014. This development period excludes the final evaluation loans.
-- **Metrics:** loan count, charge-offs, originated principal and the charge-off rate, which is charge-offs divided by resolved loans in the same segment.
-- **Findings:** <!-- E:README_dash_portfolio_chargeoffs -->30,731<!-- /E --> loans charged off, a rate of <!-- E:README_dash_portfolio_rate -->12.64%<!-- /E --> on $<!-- E:README_dash_portfolio_principal_billion -->2.96<!-- /E --> billion of originated principal. Rates rise from <!-- E:README_dash_grade_a_rate -->5.61%<!-- /E --> in LendingClub grade A to <!-- E:README_dash_grade_g_rate -->29.37%<!-- /E --> in grade G, which has only <!-- E:README_dash_grade_g_loans -->126<!-- /E --> loans. Small-business loans in the lowest income band reached <!-- E:README_dash_small_business_lower_income_rate -->23.21%<!-- /E -->.
-- **Controls:** map view, state selection, loan purpose, income band and five segment views. Purpose and income filter only their own table, so the headline figures stay fixed.
-- **Useful to:** credit-risk analysts, portfolio monitoring teams, lending analysts and risk strategists who review composition, geographic concentration, segment risk and changes by origination month.
-- **Limitations:** differences are descriptive associations, not causes. Originated principal is not outstanding exposure or realized loss. Gray or blank cells mean unavailable, not zero.
-
-### [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
+### [One of three: Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
 
 [![Historical archive activity, principal and outcome completeness](reports/tableau/archive_overview.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview)
 
@@ -48,7 +36,19 @@ The dashboards are published on Tableau Public and need no account. Select a tit
 - **Useful to:** data quality analysts, credit researchers, model developers and data governance teams who must define eligibility before modeling.
 - **Limitations:** an unresolved loan is not a successful repayment. Counting it as one would understate risk, most of all in recent vintages. The archive's observation date is unverified, and term differences also reflect maturity and year mix.
 
-### [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
+### [Two of three: Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
+
+[![Historical development-cohort geography, grade and income-purpose risk](reports/tableau/portfolio_risk.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk)
+
+- **Question:** where do historical charge-off rates differ across a loan portfolio?
+- **Coverage:** <!-- E:README_dash_portfolio_loans -->243,130<!-- /E --> accepted, resolved, 36-month loans issued January 2009 through June 2014. This development period excludes the final evaluation loans.
+- **Metrics:** loan count, charge-offs, originated principal and the charge-off rate, which is charge-offs divided by resolved loans in the same segment.
+- **Findings:** <!-- E:README_dash_portfolio_chargeoffs -->30,731<!-- /E --> loans charged off, a rate of <!-- E:README_dash_portfolio_rate -->12.64%<!-- /E --> on $<!-- E:README_dash_portfolio_principal_billion -->2.96<!-- /E --> billion of originated principal. Rates rise from <!-- E:README_dash_grade_a_rate -->5.61%<!-- /E --> in LendingClub grade A to <!-- E:README_dash_grade_g_rate -->29.37%<!-- /E --> in grade G, which has only <!-- E:README_dash_grade_g_loans -->126<!-- /E --> loans. Small-business loans in the lowest income band reached <!-- E:README_dash_small_business_lower_income_rate -->23.21%<!-- /E -->.
+- **Controls:** map view, state selection, loan purpose, income band and five segment views. Purpose and income filter only their own table, so the headline figures stay fixed.
+- **Useful to:** credit-risk analysts, portfolio monitoring teams, lending analysts and risk strategists who review composition, geographic concentration, segment risk and changes by origination month.
+- **Limitations:** differences are descriptive associations, not causes. Originated principal is not outstanding exposure or realized loss. Gray or blank cells mean unavailable, not zero.
+
+### [Three of three: Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
 
 [![Original Atlas benchmark, calibration and frozen-threshold screening](reports/tableau/model_validation.png)](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation)
 

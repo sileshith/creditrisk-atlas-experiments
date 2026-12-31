@@ -2,13 +2,13 @@
 
 This walkthrough explains the design, methods, results and limitations of CreditRisk Atlas. It complements the [project overview](../README.md), [model protocols](ATLAS_MODEL_PROTOCOLS.md), [method audit](ATLAS_METHOD_AUDIT.md) and [registered experiment results](PART_C_RESULTS.md).
 
-The interactive dashboards are published on Tableau Public: [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk), [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview) and [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation). The [release status](TABLEAU_RELEASE_STATUS.md) records what was tested and the known display limitations.
+The interactive dashboards are published on Tableau Public: [1 of 3: Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview), [2 of 3: Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk) and [3 of 3: Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation). The [release status](TABLEAU_RELEASE_STATUS.md) records what was tested and the known display limitations.
 
 ## Executive summary
 
 Credit-risk analysis needs more than a model ranking. It also matters which population a model describes, whether its probabilities agree with outcomes and which repayment outcomes are missing. CreditRisk Atlas studies those questions using historical LendingClub data.
 
-Portfolio Risk describes the resolved development cohort. Archive Overview shows the broader accepted archive and its incomplete outcomes. Model Validation compares the original Atlas benchmark, with ranking, reported calibration bins and historical frozen-threshold screening. These descriptive views are separate from the Phase 2 selective-label experiment.
+Archive Overview shows the broader accepted archive and its incomplete outcomes. Portfolio Risk describes the resolved development cohort. Model Validation compares the original Atlas benchmark, with ranking, reported calibration bins and historical frozen-threshold screening. These descriptive views are separate from the Phase 2 selective-label experiment.
 
 The experiment hides some known outcomes among already accepted loans. It compares an idealized all-label scorecard, approved-only fitting, estimated inverse probability weighting and fuzzy augmentation. Weighting improved probability error slightly, below the registered practical threshold. Fuzzy augmentation did not support its improvement hypothesis. A deterministic cutoff created a region with no observed approvals that weighting could not recover.
 
