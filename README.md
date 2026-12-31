@@ -10,7 +10,7 @@ Like a geographical atlas, CreditRisk Atlas maps the landscape of credit risk th
 
 - **For a hiring manager:** open the [interactive dashboards](#three-native-tableau-dashboards), then read the [executive summary](reports/Phase_2_Summary.pdf) and [editable executive walkthrough](reports/Executive_Walkthrough_Release_Edition.pptx).
 - **For a model reviewer:** begin with the [population bridge](docs/PART_B_COHORT_BRIDGE.md), [feature protocols](docs/ATLAS_MODEL_PROTOCOLS.md) and [registered results](docs/PART_C_RESULTS.md).
-- **For reproduction:** follow the [reproduction guide](docs/REPRODUCIBILITY.md) and the executed notebooks. The [interview guide](docs/INTERVIEW_REVIEW.md) connects the implementation to credit-risk modeling decisions.
+- **For reproduction:** follow the [reproduction guide](docs/REPRODUCIBILITY.md) and the executed notebooks. The [technical walkthrough](docs/INTERVIEW_REVIEW.md) connects the implementation to credit-risk modeling decisions.
 
 The original Atlas examines ranking, probability quality and historical screening on accepted loans. The Experiments extension first reconciles the archives and then studies selective labels using controlled mock approval rules. Together they demonstrate population definition, data-quality checks, chronological model development, feature governance, evaluation and qualified business interpretation. They answer related but distinct research questions.
 
@@ -137,7 +137,7 @@ Further research is deferred: maturity-aware evaluation, temporal feature availa
 - [Part A reconciliation](docs/PART_A_VALIDATION.md), [Atlas method audit](docs/ATLAS_METHOD_AUDIT.md), [frozen experimental plan](docs/PHASE2_PLAN.md) and [Part D reproduction](docs/PART_D_NOTEBOOKS.md).
 - [Release-readiness report](docs/RELEASE_READINESS.md), [full-history audit](reports/tables/part_g/history.json) and [local CI scope](docs/REPRODUCIBILITY.md).
 - [Part E claim ledger](reports/tables/part_e/numerical_claims.json) and [closeout evidence](reports/tables/part_e/validation.json).
-- [Original benchmark protocols](docs/ATLAS_MODEL_PROTOCOLS.md), [model registry](docs/ATLAS_MODEL_REGISTRY.json), and [interview review guide](docs/INTERVIEW_REVIEW.md).
+- [Original benchmark protocols](docs/ATLAS_MODEL_PROTOCOLS.md), [model registry](docs/ATLAS_MODEL_REGISTRY.json), and [technical walkthrough](docs/INTERVIEW_REVIEW.md).
 
 ## AI assistance and independent research status
 

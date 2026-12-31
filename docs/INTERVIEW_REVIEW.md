@@ -1,18 +1,20 @@
-# CreditRisk Atlas interview review
+# CreditRisk Atlas technical walkthrough
 
-Start with this guide, then the [project overview](../README.md), [model protocols](ATLAS_MODEL_PROTOCOLS.md), [method audit](ATLAS_METHOD_AUDIT.md) and [registered experiment results](PART_C_RESULTS.md). The dashboards are published on Tableau Public: [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk), [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview) and [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation). The [release status](TABLEAU_RELEASE_STATUS.md) records what was tested.
+This walkthrough explains the design, methods, results and limitations of CreditRisk Atlas. It complements the [project overview](../README.md), [model protocols](ATLAS_MODEL_PROTOCOLS.md), [method audit](ATLAS_METHOD_AUDIT.md) and [registered experiment results](PART_C_RESULTS.md).
 
-## Executive walkthrough
+The interactive dashboards are published on Tableau Public: [Portfolio Risk](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk), [Archive Overview](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview) and [Model Validation](https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation). The [release status](TABLEAU_RELEASE_STATUS.md) records what was tested and the known display limitations.
 
-Credit-risk analysis needs more than a model ranking. We need to know which population a model describes, whether its probabilities agree with outcomes and which repayment outcomes are missing. CreditRisk Atlas studies those questions using historical LendingClub data.
+## Executive summary
+
+Credit-risk analysis needs more than a model ranking. It also matters which population a model describes, whether its probabilities agree with outcomes and which repayment outcomes are missing. CreditRisk Atlas studies those questions using historical LendingClub data.
 
 Portfolio Risk describes the resolved development cohort. Archive Overview shows the broader accepted archive and its incomplete outcomes. Model Validation compares the original Atlas benchmark, with ranking, reported calibration bins and historical frozen-threshold screening. These descriptive views are separate from the Phase 2 selective-label experiment.
 
 The experiment hides some known outcomes among already accepted loans. It compares an idealized all-label scorecard, approved-only fitting, estimated inverse probability weighting and fuzzy augmentation. Weighting improved probability error slightly, below the registered practical threshold. Fuzzy augmentation did not support its improvement hypothesis. A deterministic cutoff created a region with no observed approvals that weighting could not recover.
 
-These findings concern a controlled retrospective simulation. They do not establish actual rejected-applicant risk, causal underwriting gains, prevented losses or production readiness. I used AI assistance for implementation, testing, documentation and presentation, as disclosed in the README. I remain responsible for the research choices and interpretation. This is independent work without FICO affiliation.
+These findings concern a controlled retrospective simulation. They do not establish actual rejected-applicant risk, causal underwriting gains, prevented losses or production readiness. This is independent work without FICO affiliation or endorsement.
 
-## Technical walkthrough
+## Methods and evidence
 
 ### Data preparation and population boundaries
 
@@ -20,7 +22,7 @@ The archive audit hashes the original compressed source files, streams records, 
 
 The broader accepted archive contains 2,260,668 records; the analytical cohort contains 454,535 loans. The held-out period contains 211,405 loans. Rejected applications are a different unit from granted loans. Their record count is not an approval-rate denominator, and their repayment under a granted loan is unobserved. Repeated borrowers cannot be reliably matched across loans.
 
-### Why chronological periods?
+### Chronological periods
 
 | Role | Origination period | Purpose |
 |---|---|---|
@@ -40,7 +42,7 @@ A logistic model forms a linear predictor, z = intercept + sum of coefficient ti
 
 A scorecard uses interpretable bins and combines their encoded contributions through a logistic model. Weight of Evidence (WoE) in this implementation is a smoothed log ratio of a bin's non-charge-off share to its charge-off share. A positive value therefore indicates relatively more non-charge-off observations in that training bin. The logistic coefficient still determines the fitted contribution. Missing bins and smoothing avoid treating absent or sparse observations as certain outcomes.
 
-Information Value (IV) summarizes separation across bins: sum of (non-charge-off share minus charge-off share) times WoE. It is a descriptive, label-dependent measure, not proof of future predictive usefulness, causal relevance or historical availability. Do not claim that a new IV feature-selection experiment was performed. Original Atlas and Phase 2 have different documented binning procedures; the common term scorecard does not make their training protocols identical.
+Information Value (IV) summarizes separation across bins: sum of (non-charge-off share minus charge-off share) times WoE. It is a descriptive, label-dependent measure, not proof of future predictive usefulness, causal relevance or historical availability. No new IV feature-selection experiment was performed. Original Atlas and Phase 2 have different documented binning procedures; the common term scorecard does not make their training protocols identical.
 
 ### Feature governance
 
@@ -84,38 +86,13 @@ File hashes identify preserved artifacts. Independent source arithmetic checks v
 
 The historical runtime discrepancy remains documented with its root cause undetermined. Subsequent bounded checks demonstrated current reconciliation without altering frozen numbers. This is an implementation lesson, not a claim that every earlier discrepancy was caused by caching or a stale session.
 
-The project retains prior scientific reproduction and test evidence. Final dashboard acceptance, privacy, clean-clone and publication checks must be reported with their actual scope and status. The dashboards are publicly available, but do not claim a fresh model-fitting reproduction merely from old evidence. Editorial notebook changes preserve code cells, execution outputs and fitted-model evidence; they do not require refitting.
+The project retains its scientific reproduction and test evidence. The dashboards are publicly available, and the release status states the scope of each check. The dashboard release did not include a fresh model-fitting reproduction. Editorial notebook changes preserve code cells, execution outputs and fitted-model evidence, so no refitting was required.
 
-## Likely interview questions and grounded answers
+## Worked examples
 
-1. **What problem did you investigate?** How population selection changes the data available to a historical credit-risk model, and whether registered corrections improve probability error in a controlled simulation.
-2. **Why not use a random split?** Earlier-to-later origination periods better test temporal transfer. I still qualify feature availability, outcome maturity and the previously evaluated holdout.
-3. **Why compare several metrics?** Ranking, probability quality and screening workload are different objectives. A model can rank usefully while systematically underpredicting risk.
-4. **How do you explain WoE to a nontechnical reviewer?** It summarizes the relative outcome mix in a training bin, then the logistic model learns how those encoded inputs combine. Sparse-bin handling and fitting scope matter.
-5. **What did weighting achieve?** A statistically supported but practically small probability-error improvement in the primary registered scenario. It did not solve genuine reject inference.
-6. **What happens without positivity?** There is no observed repayment information in the excluded region. Large or finite estimated weights cannot supply it.
-7. **Why are the original benchmark and Phase 2 separate?** They answer different questions, use different fitting and label-access protocols and have ten versus four models. Protocol B also adds information.
-8. **What is the most important limitation?** The target is historical accepted, resolved loans. Genuine rejected outcomes, historical as-of features and a mature prospective outcome window are not established.
-9. **How did you guard against misleading dashboards?** Explicit population labels, count-weighted rates, frozen thresholds, calibration coverage, separate mathematical-guide tooltips and real native interaction/persistence checks.
-10. **What would you do next?** After the interview, separately authorize mature outcome windows, temporal feature validation, borrower grouping and a new untouched evaluation. These remain Phase 3, not claims about the present release.
-11. **What was your role and what did AI do?** I specified the question and scope and remain responsible for assumptions and interpretation. AI assisted with conceptual review, implementation, testing, documentation and figures, as disclosed.
+These examples use the frozen Atlas aggregates where identified. The small hypothetical cases are illustrative only. No new model was trained and no research metric was recomputed from borrower-level data.
 
-## Review order before the interview
-
-Read the executive walkthrough first. Explain the three dashboard populations aloud. Study the period table and protocol allowlists. Practice the metric distinctions using the Scorecard example. Then read the Phase 2 results and limitations, followed by the method audit and reproducibility guide. Finish with the walkthrough deck and the public dashboards linked above.
-
-
-## FICO interview practice: work through the evidence yourself
-
-These exercises use the frozen Atlas aggregates where identified. The small hypothetical examples are teaching exercises only. No new model was trained and no research metric was recomputed from borrower-level data.
-
-### 1. Explain the project in ninety seconds
-
-I developed a retrospective credit-risk research portfolio using LendingClub data. I began by reconciling what the accepted and rejected archives actually contain, then reconstructed the original eligible resolved-loan cohort. The first study compares ten historical models under two different information protocols. The second tests whether weighting or fuzzy augmentation can help when some known repayment labels are deliberately hidden during development.
-
-The main result is nuanced. Estimated weighting modestly improved probability error in the registered primary scenario, but the gain did not reach the practical threshold. Fuzzy augmentation did not support its improvement hypothesis. The hard selection cutoff illustrated an information problem: where there are no observed approvals, weighting cannot create repayment evidence. I would use these findings to design a stronger validation study, rather than recommend a production change on the current evidence.
-
-### 2. Read the frozen screening panel by hand
+### Reading the frozen screening panel
 
 Source: original Atlas frozen screening aggregate, Interpretable Scorecard (A). The rows and columns below have distinct denominators.
 
@@ -125,7 +102,7 @@ Source: original Atlas frozen screening aggregate, Interpretable Scorecard (A). 
 | Not flagged | 25,859 | 164,940 | 190,799 |
 | Total | 31,069 | 180,336 | 211,405 |
 
-Calculate:
+The displayed measures follow directly from these counts:
 
 - Flagged share = 20,606 / 211,405 = 9.75%. This measures review workload.
 - Recall = 5,210 / 31,069 = 16.77%. This measures observed events captured.
@@ -133,41 +110,41 @@ Calculate:
 - Observed prevalence = 31,069 / 211,405 = 14.70%. This is the population event rate.
 - Specificity = 164,940 / 180,336 = 91.46%. This measures non-events not flagged.
 
-If an interviewer asks whether the flags saved losses, the answer is that the data only show retrospective classification outcomes. We do not observe how changing lending decisions would affect repayment or revenue. False positives are historical non-charge-offs, not automatically creditworthy applicants under every policy.
+These figures describe retrospective classification outcomes, not avoided losses. The data do not show how changing lending decisions would affect repayment or revenue. False positives are historical non-charge-offs, not automatically creditworthy applicants under every policy.
 
-Contrast with the frozen Constant Risk Baseline (A): all 211,405 loans are flagged. Recall and flagged share are both 100%, but precision equals prevalence, 14.70%. This is why recall alone cannot establish a useful screen. Comparing at a common review capacity would require an explicitly governed evaluation design, rather than changing the frozen thresholds after seeing the holdout.
+For contrast, the frozen Constant Risk Baseline (A) is instructive. All 211,405 loans are flagged. Recall and flagged share are both 100%, but precision equals prevalence, 14.70%. This is why recall alone cannot establish a useful screen. Comparing at a common review capacity would require an explicitly governed evaluation design, rather than changing the frozen thresholds after seeing the holdout.
 
-### 3. Distinguish score ranking and probability estimation
+### Score ranking and probability estimation
 
 The original Interpretable Scorecard has ROC-AUC 0.6249, average precision 0.2125 and Brier score 0.1231 on the same historical holdout. AUC is a pairwise ranking measure, with ties counting half. It is not the probability that any individual will charge off. Average precision summarizes the precision-recall curve, not the percentage of correct predictions.
 
-Hypothetical exercise: two loans have observed outcomes 1 and 0. Model X predicts 0.8 and 0.2. Its Brier score is ((0.8 - 1)^2 + (0.2 - 0)^2) / 2 = 0.04. Model Y predicts 0.6 and 0.4. Its Brier score is 0.16. Both rank the event above the non-event, but Model X assigns probabilities closer to these particular outcomes. On a large set, calibration must be checked across comparable risk groups, with support and uncertainty.
+Hypothetical example: two loans have observed outcomes 1 and 0. Model X predicts 0.8 and 0.2. Its Brier score is ((0.8 - 1)^2 + (0.2 - 0)^2) / 2 = 0.04. Model Y predicts 0.6 and 0.4. Its Brier score is 0.16. Both rank the event above the non-event, but Model X assigns probabilities closer to these particular outcomes. On a large set, calibration must be checked across comparable risk groups, with support and uncertainty.
 
 Log loss penalizes confident errors particularly strongly. Calibration slope estimates how steep or compressed predictions are relative to observed outcomes, usually by regressing the binary outcome on the logit of the original probability. An ideal slope is 1 under the appropriate calibration model. A mean probability gap and a slope are different quantities. No slope estimate is newly reported here.
 
-### 4. Work through WoE and logistic regression
+### WoE and logistic regression
 
-Hypothetical exercise: suppose a training bin contains 20% of all non-charge-offs and 10% of all charge-offs. Ignoring smoothing for this example, WoE = ln(0.20 / 0.10) = ln(2), approximately 0.693. The model's fitted coefficient determines how that value changes log odds. If the linear predictor is -2, logistic transformation gives about 0.119, or 11.9% predicted event probability. These are illustrative calculations, not Atlas model coefficients.
+Hypothetical example: suppose a training bin contains 20% of all non-charge-offs and 10% of all charge-offs. Ignoring smoothing for this example, WoE = ln(0.20 / 0.10) = ln(2), approximately 0.693. The model's fitted coefficient determines how that value changes log odds. If the linear predictor is -2, logistic transformation gives about 0.119, or 11.9% predicted event probability. These are illustrative calculations, not Atlas model coefficients.
 
-When building a scorecard, fit bin edges, missing-value treatment, WoE mappings, and coefficients using the authorized training data. Apply those mappings to later data without relearning them from the evaluation labels. Review rare categories, stability, and the uncertainty of any estimated relationship. IV can be useful for exploratory screening, but its dependence on labels makes fitting scope important.
+In sound scorecard development, bin edges, missing-value treatment, WoE mappings and coefficients are fitted on the authorized training data. Those mappings are applied to later data without relearning them from evaluation labels. Rare categories, stability and the uncertainty of estimated relationships also need review. IV can be useful for exploratory screening, but its dependence on labels makes fitting scope important.
 
-### 5. Trace the selective-label mechanism
+### The selective-label mechanism
 
-Hypothetical exercise: two observed approved loans have estimated approval propensities 0.50 and 0.10. Before any capping or normalization, their inverse-probability weights would be 2 and 10. The second contributes more because similar loans are less often observed. If true approval probability becomes zero in a region, the argument breaks down. There are no labeled approved observations from that region to reweight.
+Hypothetical example: two observed approved loans have estimated approval propensities 0.50 and 0.10. Before any capping or normalization, their inverse-probability weights would be 2 and 10. The second contributes more because similar loans are less often observed. If true approval probability becomes zero in a region, the argument breaks down. There are no labeled approved observations from that region to reweight.
 
 The Atlas experiment distinguishes an observable selection rule, a selection rule with hidden FICO information, and a deterministic hard cutoff. Each method has registered access restrictions. Hidden FICO is excluded from the scorecards and estimated propensity models. The idealized all-label reference is possible only because the simulation begins with known eligible accepted-loan outcomes.
 
-Read the primary contrast as an improvement in mean squared probability error of about 0.000044, with the interval on the improving side of zero. The registered practical criterion was 0.001, far larger than the measured improvement. A statistically detectable gain alone does not establish an operational return.
+The primary contrast is an improvement in mean squared probability error of about 0.000044, with the interval on the improving side of zero. The registered practical criterion was 0.001, far larger than the measured improvement. A statistically detectable gain alone does not establish an operational return.
 
-### 6. Answer a question about temporal leakage
+### Temporal label availability
 
-Imagine a loan originated in December 2012, but its final charge-off or repayment outcome is observed much later. A development simulation at January 2013 cannot assume that label is already available. An origination-based split orders loans, but it does not automatically reconstruct the labels known at each historical date.
+Consider a loan originated in December 2012 whose final charge-off or repayment outcome is observed much later. A development simulation at January 2013 cannot assume that label is already available. An origination-based split orders loans, but it does not automatically reconstruct the labels known at each historical date.
 
 A future study should compare a chronological retrospective control with a label-availability-aware historical simulation. Define an outcome horizon and its availability rule, fit each model using information available at the simulated decision date, calibrate using a separate mature cohort and assess the same later windows with Brier score as the primary metric. Use log loss, AUC and calibration slope as complementary diagnostics. Match training sample sizes and horizons in sensitivity analyses and use paired resampling that accounts for temporal dependence. This is a proposed Phase 3 design, not a completed experiment.
 
-### 7. Demonstrate practical analytical engineering
+### Aggregation and evaluation pipelines
 
-If asked to implement a segment rate in SQL, describe the grain before writing the expression: one eligible loan per record, a canonical event indicator and a denominator containing eligible resolved loans. Aggregate counts before dividing. In an already aggregated table, sum events and loan counts separately rather than averaging subgroup percentages.
+A segment rate depends on a clear grain: one eligible loan per record, a canonical event indicator and a denominator of eligible resolved loans. Counts are aggregated before dividing. In an already aggregated table, events and loan counts are summed separately rather than averaging subgroup percentages.
 
 Illustrative query pattern, not a new executed project query:
 
@@ -180,25 +157,28 @@ FROM verified_segment_aggregates
 GROUP BY segment
 ```
 
-For model evaluation, describe a pipeline with schema validation, feature allowlists, training-fitted preprocessing, registered tuning, independent calibration, locked policy thresholds and evaluation. Track missingness and temporal changes by vintage, refuse unsupported denominators and log sample counts. Explain how a native dashboard test checks that the selected model, source aggregate, displayed caption and chart values agree.
+A sound evaluation pipeline combines schema validation, feature allowlists, training-fitted preprocessing, registered tuning, independent calibration, locked policy thresholds and evaluation. It tracks missingness and temporal changes by vintage, refuses unsupported denominators and logs sample counts. Native dashboard tests check that the selected model, source aggregate, displayed caption and chart values agree.
 
-### 8. Practice the difficult follow-up questions
+## Interpretation and limitations
 
-| Interviewer asks | Grounded response |
-|---|---|
-| Why not choose the model with the highest AUC? | Model choice depends on feature availability, probability quality, stability, interpretability and operational capacity. Protocol B has more information, so a cross-protocol comparison cannot isolate an algorithm effect. |
-| Does a significant interval establish business value? | The interval concerns the registered paired Brier contrast, not profit. The gain remains below the predefined practical threshold. |
-| Why use a separate calibration cohort? | It allows probability adjustment without choosing that adjustment from the evaluation outcomes. Calibration performance must still be checked in the later population. |
-| Why is reject inference difficult? | The repayment outcome under a loan that was never granted is counterfactual. Our mock experiment can test a controlled mechanism but cannot recover genuine rejected-applicant labels. |
-| What would you monitor after deployment? | Data quality, feature drift, score distribution, observed performance when labels mature, calibration, stability, operational workload and applicable governance. These are proposed production responsibilities, not existing deployments. |
-| Why not claim fairness from the state map? | Geographic rates are descriptive aggregates with different populations and confounding factors. A properly governed fairness analysis requires a separately defined question, appropriate data and uncertainty assessment. |
-| What did you personally validate? | Explain the actual cohort, feature rules, checks and results you can defend. Distinguish AI-assisted implementation from your own interpretation and review. |
+- **Model choice:** ranking alone does not determine suitability. Feature availability, probability quality, stability, interpretability and operational capacity also matter. Protocol B uses more information, so a cross-protocol comparison cannot isolate an algorithm effect.
+- **Statistical and practical importance:** the primary interval concerns the registered paired Brier contrast, not profit. The gain remains below the predefined practical threshold.
+- **Separate calibration period:** probabilities are adjusted without using evaluation outcomes. Calibration must still be checked in the later population.
+- **Reject inference:** repayment under a loan that was never granted is counterfactual. The simulation tests a controlled mechanism and cannot recover genuine rejected-applicant labels.
+- **Target population:** the outcome is historical charge-off among accepted, resolved loans. Genuine rejected outcomes, historical as-of features and a mature prospective outcome window are not established.
+- **Geography:** state rates are descriptive aggregates with different populations and confounding factors. A fairness analysis would require a separately defined question, appropriate data and uncertainty assessment.
+- **Deployment:** nothing here is deployed. Production use would require monitoring of data quality, feature drift, score distribution, matured performance, calibration, stability and workload, with applicable governance.
 
-### 9. Use the remaining interview preparation time
+Mature outcome windows, temporal feature validation, borrower grouping and a new untouched evaluation remain deferred Phase 3 research. They are not claims about the present release.
 
-- First pass: deliver the project summary aloud. Explain the original benchmark and the registered selective-label experiment separately.
-- Second pass: work through the confusion matrix, Brier and WoE examples without reading the answers.
-- Third pass: practice temporal label availability, selection bias, reproducibility and limitations. Review the original executive and technical decks with their speaker notes.
-- Final pass: use accepted Tableau Public views when available. Until then, the scientific evidence and the executed notebooks already provide material for a credible technical discussion.
+## Authorship and AI assistance
 
-Do not describe the dashboards as published until verified links exist. Use the interview time to demonstrate understanding rather than narrate the lengthy interface-testing ledger.
+Sileshi T. Hirpa specified the research question and scope and remains responsible for assumptions and interpretation. AI assisted with conceptual review, implementation, testing, documentation and figures, as disclosed in the [README](../README.md#ai-assistance-and-independent-research-status).
+
+## Suggested reading order
+
+1. The executive summary above and the three public dashboards.
+2. The period table and [protocol allowlists](ATLAS_MODEL_PROTOCOLS.md).
+3. The [registered results](PART_C_RESULTS.md) and their limitations.
+4. The [method audit](ATLAS_METHOD_AUDIT.md) and [reproduction guide](REPRODUCIBILITY.md).
+5. The [executive](../reports/Executive_Walkthrough_Release_Edition.pptx) and [technical](../reports/CreditRisk_Atlas_Technical_Walkthrough_Release_Edition.pptx) walkthrough decks.

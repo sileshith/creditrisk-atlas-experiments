@@ -1,6 +1,6 @@
 # Documentation guide
 
-Start with the [project README](../README.md), then use the [interview review guide](INTERVIEW_REVIEW.md) for an executive introduction and technical questions grounded in the completed research.
+Start with the [project README](../README.md), then use the [technical walkthrough](INTERVIEW_REVIEW.md) for an executive summary, methods, worked examples and limitations.
 
 ## Populations and methods
 

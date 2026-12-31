@@ -44,4 +44,4 @@ Notebook additions are Markdown explanations only. Original cells, code, outputs
 
 Both release walkthrough decks use the same dashboard images as the README. Slide text, speaker notes and editable charts did not change with that image update.
 
-Phase 3 research is deferred. The [interview guide](INTERVIEW_REVIEW.md) explains how to read the results.
+Phase 3 research is deferred. The [technical walkthrough](INTERVIEW_REVIEW.md) explains how to read the results.
