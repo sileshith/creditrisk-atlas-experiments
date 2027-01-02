@@ -1,8 +1,10 @@
 """Verify explicitly authorized editorial changes against immutable Git evidence."""
 import hashlib
+import io
 import json
 from pathlib import Path
 import subprocess
+import tokenize
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'reports/tables/tableau_release/editorial_authorization.json'
@@ -10,6 +12,39 @@ MANIFEST = ROOT / 'reports/tables/tableau_release/editorial_authorization.json'
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def executable_tokens(cell):
+    """Return the code tokens of a cell, leaving out comments and blank lines."""
+    source = ''.join(cell['source'])
+    tokens = tokenize.generate_tokens(io.StringIO(source).readline)
+    return [(t.type, '' if t.type == tokenize.NEWLINE else t.string) for t in tokens
+            if t.type not in (tokenize.COMMENT, tokenize.NL)]
+
+
+def restore_replaced_cells(base, cells, rules):
+    """Check each individually authorized replacement, then put the baseline cell back."""
+    ids = [rule['id'] for rule in rules]
+    assert len(set(ids)) == len(ids), 'Duplicate replacement authorization'
+    originals = {c['id']: c for c in base['cells'] if c.get('id') in ids}
+    restored = list(cells)
+    for rule in rules:
+        found = [(i, c) for i, c in enumerate(cells) if c.get('id') == rule['id']]
+        assert len(found) == 1 and rule['id'] in originals, 'Unauthorized cell replacement'
+        position, cell = found[0]
+        original = originals[rule['id']]
+        assert position == rule['position'], 'Editorial cell position changed'
+        assert digest(json.dumps(original, sort_keys=True).encode()) == rule['baseline_sha256'], 'Replacement baseline mismatch'
+        assert digest(json.dumps(cell, sort_keys=True).encode()) == rule['replacement_sha256'], 'Unreviewed cell replacement'
+        # Only the source may differ. This holds even if a digest was recorded for other changes.
+        assert {k: v for k, v in cell.items() if k != 'source'} == {k: v for k, v in original.items() if k != 'source'}, \
+            'Replacement changed outputs, execution count or metadata'
+        if rule['kind'] == 'comment_only':
+            assert cell['cell_type'] == 'code' and executable_tokens(cell) == executable_tokens(original), 'Executable code changed'
+        else:
+            assert rule['kind'] == 'markdown' and cell['cell_type'] == 'markdown', 'Unauthorized replacement kind'
+        restored[position] = original
+    return restored
 
 
 def verify_notebook(base_bytes, candidate_bytes, rule):
@@ -28,9 +63,12 @@ def verify_notebook(base_bytes, candidate_bytes, rule):
         if 'position' in item:
             assert added[0][0] == item['position'], 'Editorial cell position changed'
     original = dict(candidate)
-    original['cells'] = [c for c in candidate['cells'] if c.get('id') not in ids]
+    replacements = rule.get('replaced_cells', [])
+    assert not set(ids) & {item['id'] for item in replacements}, 'Cell authorized as both addition and replacement'
+    cells = restore_replaced_cells(base, candidate['cells'], replacements)
+    original['cells'] = [c for c in cells if c.get('id') not in ids]
     assert original == base, 'Existing notebook content, code, outputs or metadata changed'
-    return 'authorized_markdown_only'
+    return 'authorized_editorial_cells' if replacements else 'authorized_markdown_only'
 
 
 def verify_dashboard_claims(rows, approved):

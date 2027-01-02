@@ -10,7 +10,47 @@
         {
           "id": "atlas-interview-reading-guide",
           "sha256": "08ac17747da78f078b260d5e454429d04c652b63c3ae40e2b993f05b10143af3",
-          "position": 13
+          "position": 14
+        },
+        {
+          "id": "atlas-note-population-mixture",
+          "sha256": "0bcefd098379b0a2112597f8d8242275a5788cac649890cdf6c060cd430504f6",
+          "position": 11,
+          "label": "N02-A1"
+        }
+      ],
+      "replaced_cells": [
+        {
+          "id": "5c3e842d",
+          "kind": "comment_only",
+          "position": 1,
+          "baseline_sha256": "4b5a1461c795693920f9fd500d63d49c14b6b5e4f4a65518dce40377257c6ac4",
+          "replacement_sha256": "2d05555206263e100234b4553ff05d81f41a5289b9b476b0375ce05d4cfc1bc5",
+          "reason": "comments restored"
+        },
+        {
+          "id": "58b84cb3",
+          "kind": "comment_only",
+          "position": 3,
+          "baseline_sha256": "8cf2c14f7e4f3a1ee12d83109546db130954947cf4d7f6d97a4e1b37b0d722fe",
+          "replacement_sha256": "353597431b5be624c9e11f8e77ca2e886c3dd8bfa8540e2a1f112876aa99f265",
+          "reason": "comments restored"
+        },
+        {
+          "id": "4f137303",
+          "kind": "comment_only",
+          "position": 6,
+          "baseline_sha256": "15aa25df11d414d1ae36e59a534c6099eae38126a7fa83e47a37d4548b6ba96b",
+          "replacement_sha256": "0dfa97c0b4e23f1c9d23ce7c5ddcb80367bb6b49206b3fcd364405d20f0ba115",
+          "reason": "comments restored"
+        },
+        {
+          "id": "36b273c4",
+          "kind": "comment_only",
+          "position": 9,
+          "baseline_sha256": "3b14ea6c9aa851f7a79e8662ce7028e6636bf7b08392f6982e1ddfc7e4992f96",
+          "replacement_sha256": "1e8a65368282d537c141a626a2e6b1b190bf3a6634f0188a476097c7cbf83443",
+          "reason": "comments restored"
         }
       ]
     },
@@ -22,7 +62,167 @@
         {
           "id": "atlas-interview-reading-guide",
           "sha256": "64dca5a8f4ba2ff31ddbb657acd5edbc30dc086e4031a6768310fb5c63b2dcba",
-          "position": 26
+          "position": 27
+        },
+        {
+          "id": "atlas-note-ipw-identification",
+          "sha256": "8578e5636811a234bf599831fd270dd592e82beb14f84403cee9c35c2741828b",
+          "position": 11,
+          "label": "N03-A1"
+        }
+      ],
+      "replaced_cells": [
+        {
+          "id": "2a1a1c1c",
+          "kind": "comment_only",
+          "position": 1,
+          "baseline_sha256": "9c34ebfb30debec6d1b67a3ad4d82208790b1079a7af344bb27478bf7ba37026",
+          "replacement_sha256": "95f0d02b72ea304b36aaace9d6519749527737a2d4a09261ef1957571009997d",
+          "reason": "comments restored"
+        },
+        {
+          "id": "06cc62ba",
+          "kind": "comment_only",
+          "position": 3,
+          "baseline_sha256": "3eabbae3041045eb301996298cb7c3a09d7cb18942362b4cae73f56f48d6e1e0",
+          "replacement_sha256": "0264d84db075e6df80f3ea250bacdbaa615f27f5867c1fb3f768094f66e2d6bd",
+          "reason": "comments restored"
+        },
+        {
+          "id": "cb1e0dac",
+          "kind": "markdown",
+          "position": 5,
+          "baseline_sha256": "7da40675f51cb343b3f26df7c3109a480de76eda58abb7e8d2802ac4f14f1fac",
+          "replacement_sha256": "9e8b5696230c141899318eb55db49471b20dfc476502314ef7b785e1c0aff90f",
+          "reason": "M03-median"
+        },
+        {
+          "id": "3a246406",
+          "kind": "comment_only",
+          "position": 6,
+          "baseline_sha256": "30497ff79cbad713a31fd104cc696a2fa88c5a73f986d6c201d279182179831f",
+          "replacement_sha256": "b76fb83c1d76c7bee0d056f76fe2d7b0c99b04e71d938a754df658d5d104d449",
+          "reason": "comments restored"
+        },
+        {
+          "id": "e5447910",
+          "kind": "markdown",
+          "position": 8,
+          "baseline_sha256": "5403439ffc7293d20ea2260d87f11e03e0a0d81c242021f974cad1194546974b",
+          "replacement_sha256": "7ca8d53549b52f1234589e9e6bb11f4c42dc0c187fdeaca4c343abdd85721063",
+          "reason": "M03-rules"
+        },
+        {
+          "id": "6e27016d",
+          "kind": "comment_only",
+          "position": 9,
+          "baseline_sha256": "a800ae3164cbfb16a38428fc6b1b93c6604a9bd660088e6862820d72a093593c",
+          "replacement_sha256": "bcba197e2a37291f8ac35d4885e91e4726a9973edaa8d9bb179e599bb99008cf",
+          "reason": "comments restored"
+        },
+        {
+          "id": "f9ea7ca6",
+          "kind": "markdown",
+          "position": 10,
+          "baseline_sha256": "f9f467ff03d09e0d438b3a93706d52a01cadf04251177a7d4c694b1fdf6eb0e1",
+          "replacement_sha256": "660cddb107b85457b64aafb17563cb14de17c2a179bf2ec20b9f02e614e68051",
+          "reason": "M03-weights"
+        },
+        {
+          "id": "32de2274",
+          "kind": "markdown",
+          "position": 12,
+          "baseline_sha256": "703beb549b50abc7bf56dad6651781a4d26e4bef904a9d7091d50105cbbd8a0c",
+          "replacement_sha256": "c96872f9e3cdc2050f6aefb6a1d30a334ed111b91eb4b91642374a628721a1b5",
+          "reason": "M03-woe"
+        },
+        {
+          "id": "21827edd",
+          "kind": "comment_only",
+          "position": 13,
+          "baseline_sha256": "205d9ba3b2825dd4b04933f781d67401f63ce1f2bd3d4456cb1f88a512193a3f",
+          "replacement_sha256": "502c0ffae9beb85b901887da2185783b7eb5c37dd267950d401d33361e86b289",
+          "reason": "comments restored"
+        },
+        {
+          "id": "0cb578d6",
+          "kind": "markdown",
+          "position": 15,
+          "baseline_sha256": "125d2da5a2aa2c8d85c77a68963df1652678b0588c2cfaa9097f1113bf8c5ebe",
+          "replacement_sha256": "f1a495737258895c57f7ca0ac5814fcf17f18a8cab0baeb5438ddecb7ba4c7eb",
+          "reason": "M03-brier"
+        },
+        {
+          "id": "de373686",
+          "kind": "comment_only",
+          "position": 16,
+          "baseline_sha256": "ed92f5e1a798269144c71cd131cc91f8d149ea7014393430f04204ed40509ba3",
+          "replacement_sha256": "1da034030a1fb161eb4b5a3deacae16967caae75e47da6f0de5a6937c0b9c0b1",
+          "reason": "comments restored"
+        },
+        {
+          "id": "698f37d3",
+          "kind": "comment_only",
+          "position": 18,
+          "baseline_sha256": "c70e3284cd4547d7db13fb49096c7ae69fc5c051d5c6762284c0c8770c3e77d6",
+          "replacement_sha256": "e0e616b60629f37e0742afae09de0a207976505d224a3595388233f9316b4262",
+          "reason": "comments restored"
+        },
+        {
+          "id": "35eba401",
+          "kind": "markdown",
+          "position": 19,
+          "baseline_sha256": "dea18c620a5f76a784fefd43773ef33f0dfa226f3769e0b736383cb9f579c707",
+          "replacement_sha256": "1e369964ea4a57e7f0b6ab17734836c38d07ee69306e0719be1d98bea66b4885",
+          "reason": "M03-practical"
+        },
+        {
+          "id": "6371085e",
+          "kind": "comment_only",
+          "position": 21,
+          "baseline_sha256": "4d0e507f071d55b247624c506c713f86eaeb16b737786460f327385e86e2b182",
+          "replacement_sha256": "1f45c320c83e0dafd7f8f0b83973a9a52e0f59d80cc01a3eff569088fda50d44",
+          "reason": "comments restored"
+        },
+        {
+          "id": "82a7eeb8",
+          "kind": "markdown",
+          "position": 22,
+          "baseline_sha256": "b402c729e5b2cc438f77b5af9f996e0c8caee42894da6d08cead51ab89f2f067",
+          "replacement_sha256": "11b463ad10939687fe4bcacc66e2c0f1f8e95d5f8b330027eedc605369fa3a98",
+          "reason": "M03-gap, M03-cal, C03-3, M03-auc"
+        },
+        {
+          "id": "b9bf54b1",
+          "kind": "markdown",
+          "position": 23,
+          "baseline_sha256": "dd065c280f536acd56c929882440eac0d3fac2e3a28b73daa477afe19463124f",
+          "replacement_sha256": "93c68d141d3b038736ffb492a432a8d519b8365baec10aaa57b14c5d8d503e49",
+          "reason": "M03-paired"
+        },
+        {
+          "id": "f864f84b",
+          "kind": "comment_only",
+          "position": 24,
+          "baseline_sha256": "5ef220a84968e8a66e4c031ae8dce12b440f4c8ef5ab00339dc9f9a792a839ec",
+          "replacement_sha256": "26a4218c0477ebab901a7c9bbe8eb331a234c543bd9411e1e05954325d34bb26",
+          "reason": "comments restored"
+        },
+        {
+          "id": "b3ba8b96",
+          "kind": "markdown",
+          "position": 25,
+          "baseline_sha256": "e74cc51a0003aa59c85644652bb92242506cb902374810861095763165232421",
+          "replacement_sha256": "269bbf6d94518cd03de512f511c5ef030f6c05d4102caa561f1d7ab8dd52aca1",
+          "reason": "C03-2"
+        },
+        {
+          "id": "c4b4b2f5",
+          "kind": "markdown",
+          "position": 28,
+          "baseline_sha256": "15ba3bb6384aac89715933f430ae13ceb7c39267f90f2b606b8623822a15d55b",
+          "replacement_sha256": "67d2f4842f022bbeaab7d162c3dcd2953a56ca05b5c06f295f94b01ddc9078e7",
+          "reason": "C03-1"
         }
       ]
     },
@@ -30,7 +230,41 @@
       "baseline_sha256": "050ba2f3a30a0d7525eb2795c26c433d716761162cd033b352db151ffa97cb90",
       "added_markdown_id": "atlas-interview-reading-guide",
       "added_markdown_sha256": "76b5c29383ff7ff2617a92ed57ede5f4c84d3af7ee802f8069515df0ea1da1a5",
-      "added_markdown_position": 24
+      "added_markdown_position": 25,
+      "additional_markdown_cells": [
+        {
+          "id": "atlas-note-joint-overlap",
+          "sha256": "1382e07c4b71ba9a739c028a27603bbfb367a42232ebd6385ac92e30e8b26df0",
+          "position": 18,
+          "label": "N01-A1"
+        }
+      ],
+      "replaced_cells": [
+        {
+          "id": "7a9bd512",
+          "kind": "markdown",
+          "position": 13,
+          "baseline_sha256": "5d82c06e1f8e45fb3a1cf713ccdf32679ac0a5a7bfc4d32a3b9bb8c9b7e7c166",
+          "replacement_sha256": "d13c1bc4791c9ab361ab3cd365af063a6b0d5c14ad616c444b592f0ccb552f50",
+          "reason": "M01-pp"
+        },
+        {
+          "id": "381c2c45",
+          "kind": "markdown",
+          "position": 20,
+          "baseline_sha256": "8d9d22bd8543776fa042dce572e20f897919f061a75e248dc1a22ab6de118981",
+          "replacement_sha256": "8e02f86a3020a7349bca48a06d02e86afa6fbe01befbefb292eca53381b764c3",
+          "reason": "C01-1"
+        },
+        {
+          "id": "88145fec",
+          "kind": "markdown",
+          "position": 24,
+          "baseline_sha256": "98b0bdc4ea563ac24f20012f86459246bb71f67174cfa782b7a38dd55691a87d",
+          "replacement_sha256": "e286d276c9972c63f3d4245b96de3c0326157d34b2c539fec6b717abe4905941",
+          "reason": "C01-vintage, C01-2"
+        }
+      ]
     }
   },
   "verifier_adapters": {
@@ -85,5 +319,9 @@
     "README_dash_scorecard_recall": "0c611f01d8efcc3d3c0fbe676161fba3f2c861bed0ace81128252fbf258b3678",
     "README_dash_scorecard_precision": "3f324366fb793ddf890ab877d85ad50f351e8dc0b61735790ccfc40a04464e5a",
     "README_dash_boosting_b_auc": "0ca5877bb8e07a5053921351e0f671229875343adc5930ff4fe3a45d84c2e714"
+  },
+  "mathematical_editorial_integration": {
+    "reviewed_commit": "73fc54c14f69317929806a7b0c6617e99af63471",
+    "scope": "Individually authorized Markdown additions, Markdown replacements and comment-only code edits. Baseline digests are checked against the immutable baseline commit. Outputs, execution counts, metadata and executable tokens must equal the baseline. Earlier additions keep their digests; only their positions shift."
   }
 }

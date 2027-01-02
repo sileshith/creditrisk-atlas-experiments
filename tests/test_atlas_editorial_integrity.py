@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 import pytest
-from scripts.atlas_editorial_integrity import ROOT, digest, verify_dashboard_claims, verify_notebook
+from scripts.atlas_editorial_integrity import MANIFEST, ROOT, digest, verify_baseline_file, verify_dashboard_claims, verify_notebook
 
 
 def fixture():
@@ -50,6 +50,62 @@ def test_added_cell_reordering_is_not_authorized():
     rule['added_markdown_position']=1
     candidate['cells'].reverse()
     with pytest.raises(AssertionError,match='position'):verify_notebook(raw,json.dumps(candidate).encode(),rule)
+
+
+def replacement_fixture():
+    base={'cells':[{'id':'code','cell_type':'code','source':['x=1\n','y=2'],'execution_count':1,'outputs':[{'output_type':'stream','text':['1']}],'metadata':{}},
+                   {'id':'prose','cell_type':'markdown','source':['Original text'],'metadata':{}},
+                   {'id':'other','cell_type':'markdown','source':['Protected text'],'metadata':{}}],'metadata':{},'nbformat':4}
+    candidate=copy.deepcopy(base)
+    candidate['cells'][0]['source']=['# Set two values\n','x=1\n','y=2']
+    candidate['cells'][1]['source']=['Reviewed text']
+    added={'id':'approved','cell_type':'markdown','source':['Approved context'],'metadata':{}}
+    candidate['cells'].append(added)
+    raw=json.dumps(base).encode()
+    cell_digest=lambda cell:digest(json.dumps(cell,sort_keys=True).encode())
+    rule={'baseline_sha256':digest(raw),'added_markdown_id':'approved','added_markdown_sha256':cell_digest(added)}
+    rule['replaced_cells']=[{'id':candidate['cells'][i]['id'],'kind':kind,'position':i,'baseline_sha256':cell_digest(base['cells'][i]),
+                             'replacement_sha256':cell_digest(candidate['cells'][i])} for i,kind in enumerate(['comment_only','markdown'])]
+    return raw,candidate,rule,cell_digest
+
+
+def test_individually_authorized_replacements_pass():
+    raw,candidate,rule,_=replacement_fixture()
+    assert verify_notebook(raw,json.dumps(candidate).encode(),rule)=='authorized_editorial_cells'
+
+
+@pytest.mark.parametrize('change',['code','comment','prose','unlisted','output','execution','cell_metadata','notebook_metadata','moved','missing_rule'])
+def test_changes_beyond_an_authorized_replacement_fail(change):
+    raw,candidate,rule,_=replacement_fixture();cells=candidate['cells']
+    if change=='code':cells[0]['source'][1]='x=3\n'
+    if change=='comment':cells[0]['source'][0]='# Unreviewed comment\n'
+    if change=='prose':cells[1]['source']=['Unreviewed text']
+    if change=='unlisted':cells[2]['source']=['Changed text']
+    if change=='output':cells[0]['outputs'][0]['text']=['9']
+    if change=='execution':cells[0]['execution_count']=None
+    if change=='cell_metadata':cells[1]['metadata']={'changed':True}
+    if change=='notebook_metadata':candidate['metadata']={'colab':{}}
+    if change=='moved':cells[1],cells[2]=cells[2],cells[1]
+    if change=='missing_rule':rule['replaced_cells'].pop()
+    with pytest.raises(AssertionError):verify_notebook(raw,json.dumps(candidate).encode(),rule)
+
+
+@pytest.mark.parametrize('change',['code','output','execution','metadata','kind'])
+def test_recorded_digest_cannot_authorize_scientific_changes(change):
+    """A replacement stays limited to comments or prose even when its digest is recorded."""
+    raw,candidate,rule,cell_digest=replacement_fixture();cell=candidate['cells'][0]
+    if change=='code':cell['source'][1]='x=3\n'
+    if change=='output':cell['outputs'][0]['text']=['9']
+    if change=='execution':cell['execution_count']=2
+    if change=='metadata':cell['metadata']={'changed':True}
+    if change=='kind':rule['replaced_cells'][0]['kind']='markdown'
+    rule['replaced_cells'][0]['replacement_sha256']=cell_digest(cell)
+    with pytest.raises(AssertionError):verify_notebook(raw,json.dumps(candidate).encode(),rule)
+
+
+def test_current_notebooks_match_their_editorial_authorization():
+    for name,rule in json.loads(MANIFEST.read_text())['notebooks'].items():
+        assert verify_baseline_file(ROOT,name,rule['baseline_sha256'])=='authorized_editorial_cells'
 
 
 def test_dashboard_claims_reject_unapproved_or_changed_rows():
